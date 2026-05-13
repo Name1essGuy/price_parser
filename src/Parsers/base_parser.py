@@ -53,8 +53,10 @@ class BaseParser(ABC):
             if denominator in ('1', '2') and 'TB'.lower() not in denominator.lower():
                 memory = f"{memory}TB"
             # Добавляем суффикс Gb к тем моделямЮ у которых её нет
-            if len(denominator) > 1 and "TB" not in denominator and "Gb" not in denominator:
+            if len(denominator) > 1 and "TB" not in denominator and "Gb".lower() not in denominator.lower():
                 memory = f"{memory}Gb"
+            elif 'gb' in denominator.lower():
+                memory = memory.replace('gb', 'Gb')
 
             return model_clean, memory
 
@@ -275,69 +277,64 @@ class BaseParser(ABC):
     def determine_color(self, line: str, color_pool: dict) -> tuple[str, tuple[str] | str | None]:
         """Определяет цвет из строки и возвращает (цвет, оставшаяся_строка)"""
 
-        # Нормализованная версия строки для поиска (без пробелов, нижний регистр)
         normalized_line = line.lower().replace(' ', '')
 
-        # Сбор всех возможных вариантов (ключи + синонимы) с их оригинальными названиями
-        candidates = []  # (длина_в_нормализованном_виде, нормализованный_вариант, оригинальный_текст, является_ли_ключом, ключ_цвета)
-
+        candidates = []
         for color_key, synonyms in color_pool.items():
-            # Нормализованный ключ
             norm_key = color_key.lower().replace(' ', '')
             if norm_key:
                 candidates.append((len(norm_key), norm_key, color_key, True, color_key))
 
-            # Нормализованные синонимы
             for synonym in synonyms:
                 norm_syn = synonym.lower().replace(' ', '')
                 if norm_syn:
                     candidates.append((len(norm_syn), norm_syn, synonym, False, color_key))
 
-        # Сортируем кандидатов по длине (от самых длинных к коротким) для приоритета составных цветов
         candidates.sort(key=lambda x: x[0], reverse=True)
 
-        # Поиск наилучшего совпадения
         best_match = None
         best_match_original = None
         best_color_key = None
         best_start = None
         best_end = None
 
-        # Сохраняем оригинальную строку для работы с индексами
         original_line = line
 
-        # Для каждого кандидата ищем его вхождение в исходной строке с учётом границ слов
         for length, norm_candidate, original_candidate, is_key, color_key in candidates:
-            # Ищем нормализованного кандидата в нормализованной строке
-            pos = normalized_line.find(norm_candidate)
-            if pos != -1:
-                # Нашли совпадение, теперь нужно найти оригинальный фрагмент в исходной строке
-                # Это сложно из-за пробелов, поэтому ищем приблизительно
-                # Создаём паттерн для поиска оригинального вхождения с учётом возможных пробелов
-                pattern_parts = []
-                for char in original_candidate:
-                    if char == ' ':
-                        pattern_parts.append(r'\s+')
-                    else:
-                        pattern_parts.append(re.escape(char))
-                pattern = r'(?<!\w)' + r''.join(pattern_parts) + r'(?!\w)'
+            # Сначала пробуем искать как отдельное слово (с границами)
+            pattern_parts = []
+            for char in original_candidate:
+                if char == ' ':
+                    pattern_parts.append(r'\s+')
+                else:
+                    pattern_parts.append(re.escape(char))
+            pattern_word = r'(?<!\w)' + r''.join(pattern_parts) + r'(?!\w)'
 
-                match = re.search(pattern, original_line, re.IGNORECASE)
-                if match:
-                    best_match = match.group()
-                    best_match_original = original_candidate
-                    best_color_key = color_key
-                    best_start = match.start()
-                    best_end = match.end()
-                    break  # Берём первое (самое длинное) совпадение
+            match = re.search(pattern_word, original_line, re.IGNORECASE)
 
-        # Если ничего не нашли, возвращаем None и исходную строку
+            # Если не нашли как слово, пробуем искать в любом месте (без границ)
+            if not match:
+                pattern_anywhere = r''.join(pattern_parts)
+                match = re.search(pattern_anywhere, original_line, re.IGNORECASE)
+
+            if match:
+                best_match = match.group()
+                best_match_original = original_candidate
+                best_color_key = color_key
+                best_start = match.start()
+                best_end = match.end()
+                break
+
         if not best_match:
             return line, None
 
         # Удаляем найденный цвет из строки
-        cleaned_line = line[:best_start] + line[best_end:].strip()
-        # Убираем лишние пробелы
+        cleaned_line = line[:best_start] + line[best_end:]
+
+        # Если после удаления цвета остались артефакты (например, "128gbPurple" -> "128gb")
+        # и перед удалённым цветом не было пробела, но была буква/цифра — ничего не делаем
+        # просто чистим пробелы
+
         cleaned_line = re.sub(r'\s+', ' ', cleaned_line).strip()
 
         return cleaned_line, best_color_key

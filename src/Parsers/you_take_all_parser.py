@@ -1,11 +1,6 @@
-# TODO Отладить цвета (добавить в список недостающие)
-
 from abc import ABC
 from base_parser import BaseParser
-import csv
-import re
 import variables
-import base_item
 
 
 class YouTakeAllParser(BaseParser, ABC):
@@ -17,16 +12,19 @@ class YouTakeAllParser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['Roborock', 'Dreame', 'Vivo', 'Vacuum', 'Power Adapter']
+    SKIP_PATTERNS = ['Roborock', 'Dreame', 'Vivo', 'Vacuum', 'Power Adapter', 'Intel Core', 'мятая коробка']
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['•']
-    EXCLUDED_SUBSTRINGS = ['От 1 шт - ']
+    EXCLUDED_SUBSTRINGS = ['От 1 шт - ', 'SM-L705F']
 
     def line_validation(self, line) -> bool:
         if line == '':
             return False
         if '•' not in line and 'От 1 шт' not in line:
+            return False
+        if 'slim' in line.lower() \
+                and not any(item in line.lower() for item in ['spark slim', 'note 14 pro']):
             return False
         return True
 
@@ -37,6 +35,8 @@ class YouTakeAllParser(BaseParser, ABC):
                 clean_line = clean_line.replace(region, '').strip()
             for emoji in self.EXCLUDED_EMOJIS:
                 clean_line = clean_line.replace(emoji, '').strip()
+            for substring in self.EXCLUDED_SUBSTRINGS:
+                clean_line = clean_line.replace(substring, '').strip()
         else:
             for substring in self.EXCLUDED_SUBSTRINGS:
                 clean_line = clean_line.replace(substring, '').strip()

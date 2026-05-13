@@ -1,11 +1,7 @@
-# TODO Отладить цвета
-
 from abc import ABC
 from base_parser import BaseParser
-import csv
 import re
 import variables
-import base_item
 
 
 class LexMagParser(BaseParser, ABC):
@@ -16,16 +12,10 @@ class LexMagParser(BaseParser, ABC):
     # Константы для сбора цвета
     COLOR = variables.COLORS
 
-    # Константы для пропуска позиций
-    SKIP_PATTERNS = []
-    SKIP_EMOJIS = []
-
     def line_validation(self, line) -> bool:
         if not any(char.isdigit() for char in line):
             return False
 
-        if any(emoji in line for emoji in self.SKIP_EMOJIS):
-            return False
         return True
 
     def line_cleaner(self, line) -> str:
@@ -41,8 +31,8 @@ class LexMagParser(BaseParser, ABC):
         # Выделение цвета/цветов позиции
         line, color = self.determine_color(line, self.COLOR)
 
-        print(f'                     {line}')
         # Выделение цены и модели
+        price_int = 0
         match = re.search(r'(\d+)$', line)  # Ищет цифры в конце строки
         if match:
             price_int = int(match.group(1))

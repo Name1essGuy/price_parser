@@ -1,11 +1,6 @@
-# TODO Отладить цвета
-
 from abc import ABC
 from base_parser import BaseParser
-import csv
-import re
 import variables
-import base_item
 
 
 class MiOptParser(BaseParser, ABC):
@@ -18,7 +13,6 @@ class MiOptParser(BaseParser, ABC):
 
     # Константы для пропуска позиций
     SKIP_PATTERNS = ['NFC']
-    SKIP_EMOJIS = []
 
     def line_validation(self, line) -> bool:
         if '₽' in line:

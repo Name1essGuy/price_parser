@@ -1,11 +1,7 @@
-# TODO Отладить цвета
-
 from abc import ABC
 from base_parser import BaseParser
-import csv
 import re
 import variables
-import base_item
 
 
 class ShukhratParser(BaseParser, ABC):
@@ -41,8 +37,8 @@ class ShukhratParser(BaseParser, ABC):
         # Выделение цвета/цветов позиции
         line, color = self.determine_color(line, self.COLOR)
 
-        print(f'                     {line}')
         # Выделение цены и модели
+        price_int = 0
         match = re.search(r'(\d+)$', line)  # Ищет цифры в конце строки
         if match:
             price_int = int(match.group(1))

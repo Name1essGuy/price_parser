@@ -1,10 +1,7 @@
 from abc import ABC
 from base_parser import BaseParser
-import csv
 import re
 import variables
-import base_item
-from typing import Dict, List
 
 
 class MitinoParser(BaseParser, ABC):
@@ -119,10 +116,6 @@ class MitinoParser(BaseParser, ABC):
 
         # Сбор всех цветов позиции
         colors = []
-        # for color_emoji in self.COLOR_EMOJIS:
-        #     if color_emoji in line:
-        #         colors.append(color_emoji)
-        #         line = line.replace(color_emoji, '')
 
         for color_emoji, color in self.EMOJI_TO_COLOR.items():
             if color_emoji in line:
