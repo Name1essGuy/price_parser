@@ -19,6 +19,34 @@ class RustamParser(BaseParser, ABC):
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['▫', '️']
 
+    def remove_price(self, line: str) -> tuple[str, int]:
+        """
+        Извлекает цену из строки с товаром.
+        Цена: число с возможными пробелами внутри (например, 38 500) и опциональным ₽
+        """
+        # Ищем цену как число с пробелами внутри (например, 38 500) или без
+        # Паттерн ищет цифры, между которыми могут быть пробелы
+        price_pattern = r'(\d{1,3}(?:\s\d{3})*(?:\.\d+)?)\s?₽?'
+
+        # Находим все потенциальные цены в строке
+        matches = re.findall(price_pattern, line)
+        if not matches:
+            raise ValueError(f"Не удалось найти цену в строке: {line}")
+
+        # Берём последнее найденное число (цена обычно в конце)
+        price_str = matches[-1]
+        # Удаляем пробелы из числа
+        price = int(price_str.replace(' ', ''))
+
+        # Удаляем цену из строки
+        line_without_price = re.sub(rf'{re.escape(price_str)}\s?₽?\s*', '', line).strip()
+        # Убираем лишние пробелы и тире
+        line_without_price = re.sub(r'\s+', ' ', line_without_price)
+        line_without_price = line_without_price.rstrip('-–').strip()
+
+        print(f'{line_without_price} | {price}')
+        return (line_without_price, price)
+
     def line_validation(self, line) -> bool:
         """Валидация строки"""
         if any(pattern in line for pattern in self.SKIP_PATTERNS):
@@ -45,11 +73,10 @@ class RustamParser(BaseParser, ABC):
         # Сбор всех регионов позиции
         line, flags = self.determine_regions(line, self.EMOJI_TO_COUNTRY)
 
-
         # Выделение цвета/цветов позиции
         line, color = self.determine_color(line, self.COLOR)
 
-        model_part, price_part = line.rsplit('', 1)
+        model_part, price_part = line.rsplit('–', 1)
         price_digits = re.sub(r'\D', '', price_part)
         price_int = int(price_digits)
         model = ' '.join(model_part.split()).strip()

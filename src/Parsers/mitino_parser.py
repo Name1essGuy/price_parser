@@ -26,7 +26,12 @@ class MitinoParser(BaseParser, ABC):
         '❤': 'red',
         '🔴': 'red',
         '🟤': 'brown',
-        '\U0001fa76': 'grey'
+        '\U0001fa76': 'grey',
+        'Black Milanese Loop': 'Black Milanese Loop',
+        'Black Ti Green': 'Black Ti Green',
+        'Black Ocean Band': 'Black Ocean Band',
+        'Natural Milanese Loop': 'Natural Milanese Loop',
+        'Black Ti Black': 'Black Ti Black'
     }
 
     # Константы для поиска цвета
@@ -72,36 +77,31 @@ class MitinoParser(BaseParser, ABC):
             result = result.replace(word, '')
         return result.strip()
 
-    def determine_manufacturer(self, manufacturers: dict, model: str, memory: str):
-        manufacturer = None
-        standardized_model_name = ''
-        if 'Apple' in manufacturers.keys():
-            if memory and '/' not in memory:
-                for element in sorted(manufacturers['Apple'], key=len, reverse=True):
-                    if element.lower().replace(' ', '') in model.lower().replace(' ', ''):
-                        manufacturer = 'Apple'
-                        # standardized_model_name = element
-        elif 'Apple' in manufacturers.keys() and not memory:
-            for element in sorted(manufacturers['Apple'], key=len, reverse=True):
-                if element.lower().replace(' ', '') in model.lower().replace(' ', ''):
-                    manufacturer = 'Apple'
-        elif 'Apple' in manufacturers:
-            manufacturers.pop('Apple')
+    def remove_price(self, line: str) -> tuple[str, int]:
+        """
+        Извлекает цену из строки с товаром.
+        Цена находится после последнего дефиса '-'.
+        Возвращает (строка_без_цены_и_дефиса, цена)
+        """
+        if '-' not in line:
+            raise ValueError(f"Не удалось найти цену в строке: {line}")
 
-        if not manufacturer:
-            if self.headline_manufacturer in manufacturers.keys() and \
-                    model in manufacturers[self.headline_manufacturer]:
-                manufacturer = self.headline_manufacturer
-            else:
-                for manufacturer_name, model_list in manufacturers.items():
-                    for model_name in model_list:
-                        if len(model_name) > len(standardized_model_name):
-                            manufacturer = manufacturer_name
-                            standardized_model_name = model_name
+        # Разделяем по последнему дефису
+        model_part, price_part = line.rsplit('-', 1)
+        model_part = model_part.strip()
+        price_part = price_part.strip()
 
-        print(f'        standardized_model_name = {standardized_model_name} model = {model}')
+        # Извлекаем цифры из цены
+        price_digits = re.sub(r'\D', '', price_part)
+        if not price_digits:
+            raise ValueError(f"Не удалось найти цифры в цене: {line}")
 
-        return manufacturer if manufacturer else f'Unknown_manufacturer'
+        price = int(price_digits)
+
+        # Очищаем модель от лишних пробелов
+        model_part = re.sub(r'\s+', ' ', model_part).strip()
+
+        return model_part, price
 
     def line_parser(self, line):
         """Генератор комбинаций региона и цвета для позиции"""
@@ -138,26 +138,6 @@ class MitinoParser(BaseParser, ABC):
             for flag in flags:
                 for color in colors:
                     yield [model, memory, color, flag, price_int]
-
-    def parse(self) -> list[list[str | int]]:
-        self.parsed_data = []
-        for item in self.raw_data:
-            if self.line_validation(item):
-                clean_item = self.line_cleaner(item)
-                # TODO УДАЛИТЬ ПОСЛЕ ОТЛАДКИ
-                self.parsed_data.append([item])
-                # ==========================
-                print(f"Обрабатываем: {clean_item}")
-                for model, memory, color, region, price in self.line_parser(clean_item):
-                    if 'с клавиатурой' in item.lower():
-                        model = f'{model} (С клавиатурой)'
-                    manufacturer, model = self.standardize_model_name(model, memory)
-                    self.parsed_data.append(self.csv_list_crafter(manufacturer, model, memory, color, region, price))
-                # TODO УДАЛИТЬ ПОСЛЕ ОТЛАДКИ
-                self.parsed_data.append([])
-                # ==========================
-        return self.parsed_data
-        pass
 
 
 raw_data_path = '../Raw_Data/Митино.txt'

@@ -29,6 +29,40 @@ class ShukhratParser(BaseParser, ABC):
         result = line
         return result
 
+    def remove_price(self, line: str) -> tuple[str, int]:
+        """
+        Удаляет цену из строки, оставляя флаг.
+
+        Args:
+            line: Исходная строка вида "Galaxy A57 8/256 Lilac 31500🇰🇿"
+
+        Returns:
+            tuple[str, int]: (строка без цены, цена)
+        """
+        if not line or not line.strip():
+            return line, 0
+
+        original = line.strip()
+
+        # Паттерн для поиска цены и флага в конце строки
+        # Ищем: пробелы (опционально) + цифры + флаги (2+ символов эмодзи) в конце
+        # Используем \S для захвата флагов как non-whitespace символы
+        pattern = r'\s*(\d+)([\U0001F1E6-\U0001F1FF]{2,})$'
+
+        match = re.search(pattern, original)
+
+        if match:
+            price = int(match.group(1))
+            flags = match.group(2)
+
+            # Удаляем цену, оставляя флаги
+            cleaned = re.sub(pattern, f' {flags}', original)
+            cleaned = re.sub(r'\s+', ' ', cleaned).strip()
+
+            return cleaned, price
+
+        return original, 0
+
     def line_parser(self, line):
         """Генератор комбинаций региона и цвета для позиции"""
         # Сбор всех регионов позиции

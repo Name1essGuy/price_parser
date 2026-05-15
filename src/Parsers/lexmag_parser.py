@@ -23,6 +23,42 @@ class LexMagParser(BaseParser, ABC):
         result = line
         return result
 
+    def remove_price(self, line: str) -> tuple[str, int]:
+        """
+        Выделяет цену из строки и возвращает очищенную строку и цену.
+
+        Args:
+            line: Строка вида "S26 Ultra s948 12/512Gb Black🇰🇼86500"
+
+        Returns:
+            Кортеж (очищенная_строка, цена)
+        """
+        # Ищем позицию, где начинается цена (цифры в конце строки)
+        # Идем с конца строки и ищем первую цифру
+        price_start = -1
+
+        for i in range(len(line) - 1, -1, -1):
+            if line[i].isdigit():
+                price_start = i
+            elif price_start != -1:
+                # Нашли конец цены (первый нецифровой символ после цифр)
+                break
+
+        if price_start == -1:
+            # Если цифры не найдены, возвращаем исходную строку и 0
+            return line, 0
+
+        # Извлекаем цену
+        price_str = line[price_start:]
+
+        # Преобразуем в число
+        price = int(price_str) if price_str.isdigit() else 0
+
+        # Очищаем строку: удаляем цену
+        cleaned_line = line[:price_start].strip()
+
+        return cleaned_line, price
+
     def line_parser(self, line):
         """Генератор комбинаций региона и цвета для позиции"""
         # Сбор всех регионов позиции

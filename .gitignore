@@ -2,3 +2,5 @@ src/Raw_Data/*
 src/Parsed_Data/*
 .idea/*
 __pycache__/*
+src/Data/Dictionaries/New/*
+Результат.csv

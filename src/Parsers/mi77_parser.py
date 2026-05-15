@@ -19,6 +19,37 @@ class Mi77Parser(BaseParser, ABC):
     def line_cleaner(self, line) -> str:
         return line
 
+    def remove_price(self, line: str) -> tuple[str, int]:
+        """
+        Выделяет цену из строки и возвращает очищенную строку и цену.
+
+        Args:
+            line: Строка вида "🇪🇺Note 15 8/256 Blue - 14.200"
+
+        Returns:
+            Кортеж (очищенная_строка, цена)
+        """
+        # Находим позицию дефиса (разделитель перед ценой)
+        dash_pos = line.find('-')
+
+        if dash_pos == -1:
+            # Если дефис не найден, возвращаем исходную строку и 0
+            return line, 0
+
+        # Извлекаем цену после дефиса
+        price_str = line[dash_pos + 1:].strip()
+
+        # Убираем точку из цены
+        price_str_cleaned = price_str.replace('.', '')
+
+        # Преобразуем в число
+        price = int(price_str_cleaned) if price_str_cleaned.isdigit() else 0
+
+        # Очищаем строку: удаляем дефис и цену
+        cleaned_line = line[:dash_pos].strip()
+
+        return cleaned_line, price
+
     def line_parser(self, line):
         """Генератор комбинаций региона и цвета для позиции"""
         # Сбор всех регионов позиции

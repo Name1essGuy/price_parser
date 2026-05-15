@@ -22,26 +22,36 @@ EMOJI_TO_COUNTRY = {
     '🇨🇱': 'CL',
     '🇨🇳': 'CN',
     '🇹🇼': 'TW',
-    '🇰🇼': 'KW'
+    '🇰🇼': 'KW',
+}
+
+OUR_NOMENCLATURE_REGIONS = {
+    'IN': 'IN',
+    'РСТ': 'RU',
+    'Европа': 'EU',
+    'Global': 'Global',
+    'Uk': 'GB',
+    'UK': 'GB'
 }
 
 COLORS = {
-    'black': ['charcoal', 'shadow', 'Чёрный', 'Черный', 'Obsidian', 'Midnight Black', 'Nebula Noir'],
-    'white': ['Titanium White', 'TitaniumWhite', 'Керамический Белый', 'Marble Mist', 'Blanco'],
-    'pink': [],
+    'black': ['charcoal', 'shadow', 'Чёрный', 'Черный', 'Obsidian', 'Midnight Black', 'Nebula Noir', 'Blаск'],
+    'white': ['Titanium White', 'TitaniumWhite', 'Керамический Белый', 'Marble Mist', 'Blanco', 'Whte', 'Milk'],
+    'pink': ['Peach'],
     'green': ['Mint', 'Lime', 'Olive', 'GREY GREEN', 'Мятный', 'Зеленый'],
     'blue': ['Icyblue', 'Sky Blue', 'IceBlue', 'Ice Blue', 'Titanium Blue', 'TitaniumBlue', 'Sky Blue', 'Sky Cyan',
              'Blue Shadow', 'Синий', 'Indigo'],
     'grey': ['LightGray', 'Light Gray', 'LightGrey', 'Light Grey', 'Lighttray', 'Titanium Grey', 'TitaniumGrey',
-             'Titanium Gray', 'TitaniumGray', 'Gray', 'Gray', 'Racing Edition', 'Стальной', 'Gris'],
-    'violet': ['Lavender', 'Lavander', 'Levender', 'Lilac', 'Cobalt Violet', 'Purple', 'Purle', 'Fog'],
-    'yellow': [],
+             'Titanium Gray', 'TitaniumGray', 'Gray', 'Gray', 'Racing Edition', 'Стальной', 'Gris', 'Gay'],
+    'violet': ['Lavender', 'Lavander', 'Levender', 'Lilac', 'Cobalt Violet', 'Purple', 'Purle', 'Fog', 'Lavanda',
+               'Lavandre'],
+    'yellow': ['Lemon'],
     'gold': ['Бежевый', 'Sand Storm'],
     'orange': [],
     'red': ['CoralRed', 'Coraled'],
     'brown': ['MochaBrown', 'Mocha Brown', 'Mocha', 'Терракотовый'],
     'graphite': ['Graphite Grey'],
-    'silver': ['Titanium Silver', 'Silver Shadow', 'Astral Trail'],
+    'silver': ['Titanium Silver', 'Silver Shadow', 'Astral Trail', 'Sillver', 'SILVER-SHADOW'],
     'titanium': ['Titan'],
     'beige': [],
 
@@ -53,21 +63,88 @@ COLORS = {
     'PinkGold': ['Pink Gold'],
 
     'Midnight': [],
-    'Starlight': [],
+    'Starlight': ['Sarlight'],
     'Desert': [],
     'Natural': [],
     'Teal': [],
     'Ultramarine': [],
     'Sage': [],
 
-    'Silver Shadow': ['SILVER-SHADOW', 'Silver Shadow'],
+    # 'Silver Shadow': ['SILVER-SHADOW', 'Silver Shadow'],
 
-    'Бирюзовый': ['Берюзовый'],
-    'Фиолетовый': [],
-    'Чёрный': [],
+    'Copper': [],
+
+    # Pova 7
+    'NeonCyan': ['Neon Cyan'],
+
+    # Pixel
+    'Seafoam': [],
+    'Coral': [],
+    'Sunny': [],
+    'Snow': [],
+    'Sea': [],
+    'Lemongrass': [],
+    'Hazel': [],
+    'Porcelain': [],
+    'Bay': [],
+    'Aloe': [],
+    'Rose': [],
+    'Whitegreen': [],
+    'Peony': [],
+
+    # CMF
+    'DarkGrey': ['Dark Grey'],
+    'MetallicGrey': ['Metallic Grey'],
+
+    # Samsung Watch
+    'Saphire': [],
+
+    # Nokia
+    'GreenGold': ['Green Gold'],
+
+    'DarkBlue': ['Dark Blue'],
+    'LightBlue': ['Light Blue'],
+    'Burgundy': [],
+    'Cream': [],  # TODO Задать вопросик
+
+    # Яндекс Станции
+    'Бирюзовый': ['Берюзовый', 'Бирюзовая'],
+    'Фиолетовый': ['Фиолетовая'],
+    'Чёрный': ['Черная', 'Чёрная'],
     'Изумрудный': ['Изумруд'],
+    'Зелёный': ['Зелёная', 'Зеленая'],
+    'Коралловый': ['Коралловая'],
+    'Розовый': ['Розовая'],
+    'Серый': ['Серая'],
+    'Синий': ['Синяя'],
+    'Бежевый': ['Бежевая'],
+    'Желтый': ['Желтая'],
+    'Красная': ['Красный'],
+    'Оранжевый': ['Оранжевая'],
+    'Малиновый': ['Малиновая'],
+    'Антрацит': [],
+    'Песочный': ['Песочная'],
+    'Медный': ['Медная'],
+    'Кобальт': [],
 
-    'Black Ti Black Ocean Band': []
+
+    # Watch Ultra
+    'Black Ti Black Ocean Band': [],
+    'Black/Grey Trail Loop': [],
+    'Green Alpine Loop': [],
+    'Starlight Alpine Loop': [],
+    'Starlight Loop': [],
+    'Blue/Grey Trail Loop': [],
+    'Yellow Ocean Band': [],
+    'Yellow Beige Trail Loop': [],
+    'Midnight Ocean Band': [],
+    'Blue Black Ocean Band': [],
+    'Blue Alpine Loop': [],
+    'Olive Alpine Loop': [],
+    'Orange Ocean': [],
+    'White Ocean Band': [],
+    'Orange Alpine Loop': [],
+    'Blue Ocean Band': []
 }
 
 SAMSUNG_MODEL_MAPPING = {
@@ -80,26 +157,54 @@ SAMSUNG_MODEL_MAPPING = {
     'Buds 3 Pro': ['Galaxy Buds 3 Pro'],
     'Buds 4': ['Galaxy Buds 4'],
     'Buds 4 Pro': ['Galaxy Buds 4 Pro'],
-    'Tab S9 FE Wi-Fi': ['Tab S9 FE WiFi'],
+    'Tab A7 Lite Wi-Fi': ['Tab A7 Lite T220'],
+    'Tab A7 Lite LTE': ['Tab A7 Lite T225'],
+    'Tab S8 LTE': ['Tab S8 5G'],
+    'Tab S8 Plus LTE': ['Tab S8 Plus 5G'],
+    'Tab S9 Wi-Fi': ['Tab S9 X710'],
+    'Tab S9 LTE': ['Tab S9 5G', 'Tab S9 X716'],
+    'Tab S9 FE Wi-Fi': ['Tab S9 FE WiFi', 'Tab S9 FE X510'],
     'Tab S9 FE LTE': ['Tab S9 Fe 5G'],
-    'Tab S9 Plus Wi-Fi': [],
-    'Tab S9 Plus LTE': [],
+    'Tab S9 Plus Wi-Fi': ['Tab S9 Plus X810B'],
+    'Tab S9 Plus LTE': ['Tab S9 Plus 5G', 'Tab S9 Plus X816B'],
+    'Tab S9 FE Plus Wi-Fi': ['Tab S9 FE Plus X610'],
+    'Tab S9 FE Plus LTE': ['Tab S9 FE+ 5G'],
+    'Tab S9 Ultra Wi-Fi': ['Tab S9 Ultra X910B'],
+    'Tab S9 Ultra LTE': ['Tab S9 Ultra 5G'],
     'Tab S10 FE Wi-Fi': [],
     'Tab S10 FE LTE': ['Tab S10 Fe 5G'],
+    'Tab S10 Ultra Wi-Fi': [''],
+    'Tab S10 Ultra LTE': [' Tab S10 Ultra 5G'],
     'Tab S11 Ultra LTE': ['Tab S11 Ultra 5G'],
-    'Tab A9 Wi-Fi': ['Tab A9 WiFi'],
-    'Tab A9 LTE': [],
-    'Tab A11 LTE': ['Tab A11 5G', 'Tab A11 LTE'],
+    'Tab A9 Wi-Fi': ['Tab A9 WiFi', 'Tab A9 X110'],
+    'Tab A9 LTE': ['Tab A9 X115'],
+    'Tab A9 Plus Wi-Fi': ['Tab A9 Plus X210'],
+    'Tab A9 Plus LTE': [],
+    'Tab A11 Wi-Fi': ['Tab A11', 'Tab A11 X130'],
+    'Tab A11 LTE': ['Tab A11 5G', 'Tab A11 LTE', 'Tab A11 X135'],
     'Tab A11 Plus LTE': ['Tab A11+ 5G'],
-    'Tab A11 Wi-Fi': ['Tab A11'],
     'Fit 3 40mm': ['Fit 3 40”', 'Fit 3 40', 'Fit 3'],
+    'Watch Ultra 7 47mm LTE': [],
+    'Watch Ultra 47mm 2024' : [],
     'Watch Ultra 47mm LTE 2025': ['Watch 8 Ultra 47”', 'Watch Ultra 47', 'Watch 8 Ultra 2025 47',
                                   'Galaxy Watch Ultra 2025 47mm', 'Watch Ultra (2025) 47mm LTE'],
+    'Watch 4 40mm': [],
+    'Watch 4 46mm': [],
+    'Watch 5 40mm': [],
+    'Watch 5 44mm': [],
+    'Watch 5 Pro 45mm': [],
+    'Watch 6 40mm': [],
+    'Watch 6 43mm': [],
+    'Watch 6 44mm': [],
+    'Watch 6 47mm': [],
+    'Watch 7 40mm': [],
     'Watch 7 44mm': ['Watch 7 44'],
     'Watch 8 40mm': ['Watch 8 40'],
     'Watch 8 44mm': ['Watch 8 44'],
+    'Watch 8 46mm': [],
     'Watch 8 Classic 46mm': ['Watch 8 Classic 46'],
     'Watch 8 Classic 46mm LTE': ['Watch 8 Classic LTE 46'],
+    'Watch FE 40mm': [],
     'SmartTag2': [],
     'A04': [],
     'A04E': [],
@@ -169,6 +274,26 @@ SAMSUNG_MODEL_MAPPING = {
     'Flip 6': ['Z Flip 6'],
     'Flip 7': ['Z Flip 7'],
     'Flip 7 FE': ['Z Flip 7 FE'],
+    'Original Adapter 25W (USB-C)': [],
+    'Original Adapter 25W+Cable USB-C to USB-C': [],
+    'Original Power Adapter 25W Low Standby': [],
+    'Original Adapter 35W (USB-C,USB-A)': [],
+    'Original Power Adapter 35W PD +Cable USB-C to USB-A': [],
+    'Original Adapter 45W (USB-C)': [],
+    'Original Adapter 45W+Cable USB-C to USB-C': [],
+    'Original Power Adapter 45W PD-USB-C': [],
+    'Original Power Adapter 45W Low Standby': [],
+    'Original Power Adapter 45W Low Standby +Cable USB-C to USB-C (5A/1.8m)': [],
+    'Original Power Adapter 45W PD Compact Design+Cable USB-C to USB-C (5A/1.8m)': [],
+    'Original Power Adapter Duo 50W Low Standby': [],
+    'Original Power Adapter Duo 50W Low Standby +Cable USB-C to USB-C (5A/1.8m)': [],
+    'Original 65W PD Power Adapter Trio USB-C X2, USB-A': [],
+    'Original 65W PD Power Adapter Trio+Cable USB-C X2 Ports, USB-A Port': [
+        'Original 65W PD Power Adapter Trio+Cabl USB-C X2 Ports, USB-A Port'],
+    'Original Cable USB-C to USB-C 5A 1.8m': [],
+    'B310': [],
+    'B315': []
+
 }
 
 APPLE_MODEL_MAPPING = {
@@ -209,11 +334,26 @@ APPLE_MODEL_MAPPING = {
     'AirPods Max 2': [],
     'AirPods Max 2 2026': ['AirPods Max 2 (2026)'],
     'AirPods Max 2024': ['AirPods Max (2024)'],
+    'Watch SE 40mm 2022': ['Watch SE 40'],
+    'Watch SE 40mm 2022 LTE': ['Watch SE 40 LTE'],
+    'Watch SE 40mm 2023': ['Watch SE 40 2023'],
+    'Watch SE 40mm 2024': ['Watch SE 40 2024'],
+    'Watch SE 44mm 2022': ['Watch SE 44 2022'],
+    'Watch SE 44mm 2023': ['Watch SE 44 2023'],
+    'Watch SE 44mm 2024': ['Watch SE 44 (2024)', 'Watch SE 44 2024'],
     'Watch SE2 40mm': ['Se 2 40'],
     'Watch SE2 44mm': ['Se 2 44'],
-    'Watch SE 44mm 2024': ['Watch SE 44 (2024)'],
     'Watch SE3 40mm 2025': ['Watch SE3 40 (2025)', 'Se 3 40'],
     'Watch SE3 44mm 2025': ['Watch SE3 44 (2025)', 'Se 3 44'],
+    'Watch S8 41mm': ['Watch S8 41'],
+    'Watch S8 41mm LTE': ['Watch S8 41 LTE'],
+    'Watch S8 45mm': ['Watch S8 45'],
+    'Watch S8 45mm LTE': ['Watch S8 45 LTE'],
+    'Watch S9 41mm': ['Watch S9 41'],
+    'Watch S9 41mm LTE': ['Watch S9 41 LTE'],
+    'Watch S9 41mm M/L': ['Watch S9 41 M/L'],
+    'Watch S9 45mm': ['Watch S9 45'],
+    'Watch S9 45mm LTE': ['Watch S9 45 LTE'],
     'Watch S10 42mm': ['S10 42'],
     'Watch S10 46mm': ['S10 46'],
     'Watch S10 42mm LTE': ['S10 42” (sim)'],
@@ -221,20 +361,40 @@ APPLE_MODEL_MAPPING = {
     'Watch S11 42mm': ['S11 42'],
     'Watch S11 42mm LTE': ['S11 42” (+Sim)'],
     'Watch S11 46mm': ['S11 46'],
+    'Watch Ultra 49mm': ['Watch Ultra 49'],
+    'Watch Ultra 49mm S/M': ['Watch Ultra 49 S/M'],
+    'Watch Ultra 49mm M': ['Watch Ultra 49 M'],
+    'Watch Ultra 49mm L': ['Watch Ultra 49 L'],
     'Watch Ultra2 49mm': ['Ultra 2 49'],
+    'Watch Ultra2 49mm M L': ['Ultra 2 49 M L'],
+    'Watch Ultra2 49mm S/M M/L': ['Ultra 2 49 S/M M/L'],
+    'Watch Ultra2 49mm L': ['Ultra 2 49 L'],
     'Watch Ultra3 49mm': ['Ultra 3 49'],
     'EarPods Lightning': [],
     'EarPods USB-C': [],
+    'iPad Mini Wi-Fi': ['iPad Mini WiFi'],
+    'iPad Mini LTE': [''],
     'iPad Mini 7 Wi-Fi': [],
     'iPad Mini 7 LTE': ['iPad Mini 7 5G'],
+    'iPad 9 Wi-Fi': ['iPad 9 WiFI'],
+    'iPad 9 LTE': [],
+    'iPad 10 Wi-Fi': ['iPad 10 WiFi'],
+    'iPad 10 LTE': [],
     'iPad 11 LTE': ['iPad 11 A16 5G'],
     'iPad 11 Wi-Fi': ['iPad 11 A16 Wi-Fi', 'iPad 11 A16'],
+    'iPad Air 5 Wi-Fi': ['iPad Air 5 WiFI'],
+    'iPad Air 5 LTE': [],
+    'iPad Air 6 11” Wi-Fi': ['Air 6 11\" 2024 WiFi'],
     'iPad Air 6 11” LTE': ['iPad Air 6 11 M2 5G'],
     'iPad Air 7 11” Wi-Fi': ['iPad Air 7 11 M3 Wi-Fi', 'iPad Air 7 11'],
     'iPad Air 8 11” Wi-Fi': ['iPad Air 8 11 M4 Wi-Fi', 'iPad Air 8 11'],
     'iPad Air 6 13” LTE': ['iPad Air 6 13 M2 5G'],
     'iPad Air 7 13” Wi-Fi': ['iPad Air 7 13 M3 Wi-Fi', 'iPad Air 7 13'],
     'iPad Air 8 13” Wi-Fi': ['iPad Air 8 13 M4 Wi-Fi', 'iPad Air 8 13'],
+    'iPad Pro 11 Wi-Fi': ['iPad Pro 11 WiFi'],
+    'iPad Pro 11 LTE': [],
+    'iPad Pro 12.9 Wi-Fi': ['iPad Pro 12.9 WiFi'],
+    'iPad Pro 12.9 LTE': [],
     'iPad Pro 11” M4 Wi-Fi': ['iPad Pro 11 M4 Wi-Fi'],
     'iPad Pro 11” M4 LTE': ['iPad Pro 11 M4 5G'],
     'iPad Pro 11” M5 Wi-Fi': ['iPad Pro 11 M5 Wi-Fi'],
@@ -285,7 +445,7 @@ TECNO_MODEL_MAPPING = {
     'Spark 40': [],
     'Spark 40 Pro': [],
     'Spark 40 Pro Plus': ['Spark 40 Pro +'],
-    'Spark GO 1': [],
+    'Spark GO 1': ['Spark Go'],
     'Spark GO 2': [],
     'Spark GO 3': [],
     'Spark GO 4': [],
@@ -351,15 +511,16 @@ HONOR_MODEL_MAPPING = {
     'EarBuds X5 Pro': [],
     'Pad X7 Wi-Fi': ['Pad X7'],
     'Pad X7 LTE': [],
-    'Pad X8A 11”': [],
-    'Pad X8 10.1”': [],
-    'Pad X9A 11.5”': [],
-    'Pad X9': [],
-    'Pad X9A Wi-Fi': [],
-    'Pad 9 12.1”': [],
-    'Pad 9': [],
-    'Pad X8': [],
+    'Pad X8A 11” Wi-Fi': ['Pad X8A 11\" WiFi'],
+    'Pad X8A 11” LTE': ['Pad X8A 11\" LTE'],
     'Pad X8B Wi-Fi': [],
+    'Pad X8 10.1” Wi-Fi': ['Pad X8'],
+    'Pad X8 10.1” LTE': ['Pad X8 10.1\" 4G'],
+    'Pad X9A 11.5” Wi-Fi': ['Pad X9A Wi-Fi', 'Pad X9A 11.5\" WiFi'],
+    'Pad X9A 11.5” LTE': [],
+    'Pad X9': [],
+    'Pad 9 12.1” Wi-Fi': ['Pad 9', 'Pad 9 12.1\" WiFi'],
+    'Pad 9 12.1” LTE': [],
     'Magic Pad 3 Wi-Fi': [],
     'MagicBook X14': []
 }
@@ -388,6 +549,7 @@ HUAWEI_MODEL_MAPPING = {
     'Nova 10': [],
     'Nova 10 Pro': [],
     'Nova 11': [],
+    'Nova 11 Pro': [],
     'Nova 12 SE': [],
     'Nova 12i': [],
     'Nova 13i': [],
@@ -406,7 +568,7 @@ HUAWEI_MODEL_MAPPING = {
     'FreeBuds Pro 5': [],
     'Watch GT 4 41mm': [],
     'Watch GT 4 46mm': [],
-    'Watch GT 5 41mm LTE': [],
+    'Watch GT 5 41mm LTE': ['Watch GT 5 41'],
     'Watch GT 5 42mm LTE': ['Watch 5 42mm LTE'],
     'Watch GT 5 46mm': ['Watch GT5 46'],
     'Watch GT 5 Pro 46mm': ['Watch 5 Pro 46', 'WATCH GT 5 Pro 46'],
@@ -414,16 +576,18 @@ HUAWEI_MODEL_MAPPING = {
     'Watch GT 6 41mm': [],
     'Watch GT 6 46mm': [],
     'Watch GT 6 Pro 46mm': ['Watch GT6 Pro 46'],
+    'Watch GT Runner 2': [],
     'Watch 3': [],
     'Watch 4 Pro': [],
     'Fit 4 Pro': [],
     'MatePad 11.5” Wi-Fi': ['Mate Pad 11.5', 'MatePad 11,5 WIFI'],
     'MatePad 11.5” (С клавиатурой) Wi-Fi': ['Mate Pad 11.5” (С клавиатурой)'],
-    'MatePad SE 11” Wi-Fi': ['Mate Pad Se Wi-Fi', 'MatePad SE WIFI', 'MatePad SE 11” WiFi', 'Mate Pad SE 11 WiFi'],
-    'MatePad SE 11” LTE': ['MATE PAD SE'],
+    'MatePad SE 11” Wi-Fi': ['Mate Pad Se Wi-Fi', 'MatePad SE WIFI', 'MatePad SE 11” WiFi', 'Mate Pad SE 11 WiFi', 'MatePad SE'],
+    'MatePad SE 11” LTE': ['MATE PAD SE LTE'],
+    'MatePad SE 11” Wi-Fi + Стилус': ['MatePad SE 11 WiFi + Стилус', 'MatePad SE 11” WiFi + Стилус'],
     'MatePad 12X Wi-Fi': ['Mate Pad 12X'],
     'MatePad 12X (С клавиатурой) Wi-Fi': ['Mate Pad 12X (С клавиатурой)'],
-    'MatePad Pro 12.2” Wi-Fi': ['Mate Pad Pro 12.2” Wi-Fi'],
+    'MatePad Pro 12.2” Wi-Fi': ['Mate Pad Pro 12.2” Wi-Fi', 'MatePad Pro 12.2 WiFi'],
     'MatePad Pro 12.2” (С клавиатурой) Wi-Fi': ['Mate Pad Pro 12.2” Wi-Fi (С клавиатурой)'],
     'MatePad Pro 13.2” Wi-Fi': ['Mate Pad Pro 13.2” Wi-Fi'],
     'MatePad Pro 13.2” (С клавиатурой) Wi-Fi': ['Mate Pad Pro 13.2” Wi-Fi (С клавиатурой)'],
@@ -484,6 +648,7 @@ REALME_MODEL_MAPPING = {
     'GT8 Pro': [],
     '16 Pro Plus': ['16 Pro+'],
     '8i': [],
+    '9i': [],
     '10': [],
     '10 Pro Plus': [],
     '11': [],
@@ -529,7 +694,8 @@ REALME_MODEL_MAPPING = {
 
 META_MODEL_MAPPING = {
     'Quest 3': [],
-    'Quest 3S': ['Quest 3s']
+    'Quest 3S': ['Quest 3s'],
+    'Quest 2': ['Oculus Quest 2']
 }
 
 INSTA_MODEL_MAPPING = {
@@ -545,13 +711,18 @@ INSTA_MODEL_MAPPING = {
 XIAOMI_MODEL_MAPPING = {
     'Pad 5': [],
     'Pad 6': [],
-    'Pad 6S Pro': [],
+    'Pad 6S Pro 12.4”': ['Pad 6S Pro'],
     'Pad 7': [],
     'Pad 7 Pro': [],
     'Pad 8': [],
     'Pad 8 Pro': [],
+    'Mi 12': [],
+    'Mi 12 Pro': [],
+    'Mi 12 Lite': [],
     'Mi 13T Pro': ['13T Pro'],
     'Mi 13': ['13'],
+    'Mi 13T': [],
+    'Mi 13 Lite': [],
     'Mi 13 Ultra': ['13 Ultra'],
     'Mi 14T': ['14T'],
     'Mi 14T Pro': ['14 Pro'],
@@ -570,6 +741,8 @@ XIAOMI_MODEL_MAPPING = {
     'Mi Pad 8': [],
     'Mi Pad 8 Pro': [],
     'Mi Pad 7 Pro': [],
+    'Mi Note 10 Pro': [],
+    'Mi Note 10': [],
     'Note 8': [],
     'Note 8T': [],
     'Note 8 Pro': [],
@@ -580,6 +753,7 @@ XIAOMI_MODEL_MAPPING = {
     'Note 11 Pro Plus': [],
     'Note 12': [],
     'Note 12 Pro': [],
+    'Note 12 Pro 5G': [],
     'Note 12 Pro Plus': [],
     'Note 12S': [],
     'Note 13': ['Note 13 4G'],
@@ -589,6 +763,7 @@ XIAOMI_MODEL_MAPPING = {
     'Note 14': [],
     'Note 14S': [],
     'Note 14 Pro': [],
+    'Note 14 Pro Slim': [],
     'Note 14 Pro 5G': [],
     'Note 14 Pro Plus': [],
     'Note 14 Pro Plus 5G': ['Note 14 Pro+ 5G'],
@@ -635,7 +810,9 @@ XIAOMI_MODEL_MAPPING = {
     'Redmi Watch 4': ['Watch 4'],
     'Redmi Watch 5 Active': [],
     'Redmi Buds 8 Active': ['Buds 8 Active'],
-    'Redmi Pad Pro 12.1': ['Redmi Pad PRO 5G'],
+    'Redmi Pad Pro 12.1” Wi-Fi': ['Redmi Pad Pro 12.1'],
+    'Redmi Pad Pro 12.1” LTE': ['Redmi Pad PRO 5G'],
+    'Redmi Pad Pro 12.1” LTE (С клавиатурой)': ['Redmi Pad Pro 5G 12.1 (с клавиатурой)'],
     'Redmi Pad 2 Wi-Fi': ['Redmi Pad 2'],
     'Redmi Pad 2 LTE': ['Pad 2 4G', 'Redmi Pad 2 4G'],
     'Redmi Pad 2 Pro Wi-Fi': ['Redmi Pad 2 Pro'],
@@ -643,7 +820,9 @@ XIAOMI_MODEL_MAPPING = {
     'Redmi Pad 2 Pro 12.1” LTE': ['Pad 2 Pro 12.1 5G'],
     'Redmi Pad SE Wi-Fi': ['Pad SE'],
     'Redmi Pad SE 8.7” Wi-Fi': ['Pad SE 8.7 Wi-Fi'],
-    'Redmi Pad SE 8.7” LTE': ['Pad SE 8.7 4G']
+    'Redmi Pad SE 8.7” LTE': ['Pad SE 8.7 4G'],
+    'Redmi Pad Keyboard': ['Redmi Pad Keyboard'],
+    'Redmi Smart Pen': ['Redmi Smart Pen']
 }
 
 POCO_MODEL_MAPPING = {
@@ -692,10 +871,10 @@ POCO_MODEL_MAPPING = {
 YANDEX_MODEL_MAPPING = {
     'Станция Лайт 2 Без Часов': [],
     'Станция Лайт 2 С Часами': ['Лайт 2 с Часами'],
-    'Cтанция Лайт': [],
+    'Станция Лайт': [],
     'Станция Мини Без Часов': [],
-    'Станция Мини С Часами': [],
-    'Станция Мини 3 С Часами': [],
+    'Станция Мини С Часами': ['Станция Мини C Часами'],
+    'Станция Мини 3 С Часами': ['Станция Мини 3 C Часами'],
     'Станция Мини 3 Про': ['Станция Мини 3 Pro'],
     'Станция Мини 3': [],
     'Станция Миди': [],
@@ -715,13 +894,16 @@ INFINIX_MODEL_MAPPING = {
     'Smart 8 Plus': [],
     'Smart 9': [],
     'Smart 10': [],
+    'GT10 Pro': [],
     'GT20': [],
     'GT30': [],
     'GT30 Pro': [],
     'Note 30': [],
     'Note 30i': [],
+    'Note 30 Pro': [],
     'Note 40': [],
     'Note 40 Pro': [],
+    'Note 40 Pro Plus': [],
     'Note 50': [],
     'Note 50 Pro': [],
     'Note 60': [],
@@ -755,7 +937,183 @@ INOI_MODEL_MAPPING = {
 }
 
 ITEL_MODEL_MAPPPING = {
-    'P55 Plus': ['P55 +']
+    'P55': [],
+    'P55 Plus': ['P55 +'],
+    'A60S': [],
+    'A70': [],
+    'P40': []
+}
+
+FLY_MODEL_MAPPING = {
+    'F+ SA50': [],
+    'F+ SA55': [],
+    'F+ SH60': [],
+    'F+ SH65': [],
+    'F+ SP65': [],
+    'F+ Pro': [],
+    'F+ Life Tab Plus 10.1” LTE': ['F+ Life Tab Plus 10.1\" LTE']
+}
+
+BLACKVIEW_MODEL_MAPPING = {
+    'Shark': [],
+    'BL8000': [],
+    'Tab 11 Wi-Fi': [],
+    'Tab 11 LTE': [],
+    'Tab 13 Pro Wi-Fi': [],
+    'Tab 13 Pro LTE': [],
+    'Tab 16 Wi-Fi': [],
+    'Tab 16 LTE': [],
+    'Tab 16 Pro Wi-Fi': [],
+    'Tab 16 Pro LTE': [],
+    'Tab 18 Wi-Fi': [],
+    'Tab 18 LTE': [],
+    'Tab 50 Wi-Fi': [],
+    'Tab 50 LTE': [],
+    'Tab 60 Wi-Fi': [],
+    'Tab 60 LTE': [],
+    'Tab 60 Pro Wi-Fi': [],
+    'Tab 60 Pro LTE': [],
+    'Tab 70 Wi-Fi': [],
+    'Tab 70 LTE': [],
+    'Tab Active 8 Pro Wi-Fi': [],
+    'Tab Active 8 Pro LTE': []
+}
+
+SONY_MODEL_MAPPING = {
+    'Xperia 10VI': ['Xperia 10VI XQ-ES72 5G'],
+    'Xperia 1VI': ['Xperia 1VI XQ-EC72 5G'],
+    'Xperia 5V': ['Xperia 5V XQ-DE72 5G'],
+    'WH-ULT900 HeadPhone': [],
+    'WF-1000XM5': [],
+    'PlayStation 4 Slim R3': []
+
+}
+
+OPPO_MODEL_MAPPING = {
+    'A5': [],
+    'A5x': [],
+    'A17K': [],
+    'A17': [],
+    'A18': [],
+    'A34': [],
+    'A38': [],
+    'A57S': [],
+    'A58': [],
+    'A78': [],
+    'Reno 11F': []
+}
+
+VIVO_MODEL_MAPPING = {
+    'Y16': [],
+    'Y17S': [],
+    'Y36': [],
+    'Y55': [],
+    'X100 Pro': []
+}
+
+OUKITEL_MODEL_MAPING = {
+    'WP 12 Pro': []
+}
+
+MEIZU_MODEL_MAPPING = {
+    'Mblu 21': [],
+    'Mblu 22': [],
+    'Note 21': [],
+    'Note 21 Pro': []
+}
+
+NOTHING_MODEL_MAPPING = {
+    'Phone A063': [],
+    'Phone 2 A065': [],
+    'Phone 2A A142': []
+}
+
+ROG_MODEL_MAPPING = {
+    'Phone 6D': []
+}
+
+JBL_MODEL_MAPPING = {
+    'Quantum 100': [],
+    'TUNE 500': [],
+    'TUNE 520': [],
+    'TUNE 720': [],
+    'C135BT': [],
+    'Xtreme 3': []
+}
+
+CMF_MODEL_MAPPING = {
+    'Watch Pro': []
+}
+
+SMARTX_MODEL_MAPPING = {
+    'S70 Pro': [],
+    'S70 Max': [],
+    'S70 Ultra Max': []
+}
+
+UMIIO_MODEL_MAPPING = {
+    'A19 Pro 10”': ['A19 Pro 10'],
+    'I15 10”': ['I15 10'],
+    'I15 Pro 10”': ['I15 10\" Pro'],
+    'P25 8.1”': ['P25 8.1'],
+    'P60 10”': ['P60 10'],
+    'P80 10”': ['P80 10'],
+    'S10 11”': ['S10 11'],
+    'S24 10”': ['S24 10'],
+    'S9 10”': ['S9 10'],
+    'S6 Pro 10”': ['S6 Pro 10']
+}
+
+WO_MODEL_MAPPING = {
+    '12 10”': ['12 10\"'],
+    '9 10”': ['9 10\"']
+}
+
+XPRIME_MODEL_MAPPING = {
+    'A15 Max 10”': ['A15 Max 10\"'],
+    'A73 10”': ['A73 10\"'],
+    'i16 Pro 10”': ['i16 Pro 10\"'],
+    'P70 Ultra 10”': ['P70 Ultra 10\"'],
+    'Pad Pro 11 10”': ['Pad Pro 11 10\"'],
+}
+
+NOKIA_MODEL_MAPPING = {
+    '105': [],
+    '106': [],
+    '110': [],
+    '125': [],
+    '130': [],
+    '150': [],
+    '220': [],
+    '225': [],
+    '235': [],
+    '2660 Flip': [],
+    '3210': [],
+    '3310': [],
+    '5310': [],
+    '5710': [],
+    '6310': [],
+    '7070': [],
+    '8210': []
+}
+
+GOPRO_MODEL_MAPPING = {
+    'Hero 10': [],
+    'Hero 11': [],
+    'Hero 11 Mini': [],
+    'Hero 12': []
+}
+
+PANASONIC_MODEL_MAPPING = {
+    'RP-HJE120EEK': []
+}
+
+STEAM_MODEL_MAPPING = {
+    'Deck Oled': []
+}
+
+XBOX_MODEL_MAPPING = {
+    'Series S': []
 }
 
 # ”
@@ -775,5 +1133,25 @@ MANUFACTURER_MAPPING = {
     'Яндекс': [YANDEX_MODEL_MAPPING],
     'Infinix': [INFINIX_MODEL_MAPPING],
     'Inoi': [INOI_MODEL_MAPPING],
-    'Itel': [ITEL_MODEL_MAPPPING]
+    'Itel': [ITEL_MODEL_MAPPPING],
+    'Fly': [FLY_MODEL_MAPPING],
+    'Blackview': [BLACKVIEW_MODEL_MAPPING],
+    'Sony': [SONY_MODEL_MAPPING],
+    'Oppo': [OPPO_MODEL_MAPPING],
+    'Vivo': [VIVO_MODEL_MAPPING],
+    'Oukitel': [OUKITEL_MODEL_MAPING],
+    'Meizu': [MEIZU_MODEL_MAPPING],
+    'Nothing': [NOTHING_MODEL_MAPPING],
+    'Rog': [ROG_MODEL_MAPPING],
+    'JBL': [JBL_MODEL_MAPPING],
+    'CMF': [CMF_MODEL_MAPPING],
+    'SmartX': [SMARTX_MODEL_MAPPING],
+    'Umiio': [UMIIO_MODEL_MAPPING],
+    'WO': [WO_MODEL_MAPPING],
+    'X-Prime': [XPRIME_MODEL_MAPPING],
+    'Nokia': [NOKIA_MODEL_MAPPING],
+    'GoPro': [GOPRO_MODEL_MAPPING],
+    'Panasonic': [PANASONIC_MODEL_MAPPING],
+    'Steam': [STEAM_MODEL_MAPPING],
+    'Xbox': [XBOX_MODEL_MAPPING]
 }
