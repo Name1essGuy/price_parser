@@ -1,715 +1,1061 @@
 ﻿{
-  "⌚️ S10 42” ⚫️ s/m": "Apple Watch S10 42mm black ",
-  "⌚️ S10 42” 💖 (Sim) sl": "Apple Watch S10 42mm LTE pink ",
-  "⌚️ S10 46” 💖 (Sim) sl": "Apple Watch S10 46mm LTE pink ",
-  "⌚️ S11 42” ⚙️💖 s/m": [ "Apple Watch S11 42mm pink ",
-                         "Apple Watch S11 42mm grey "
-  ],
-  "⌚️ S11 42” ⚫️ s/m": "Apple Watch S11 42mm black ",
-  "⌚️ S11 46” ⚫️💖⚪️⚙️ s/m,m/l": [ "Apple Watch S11 46mm black ",
-                                 "Apple Watch S11 46mm white ",
-                                 "Apple Watch S11 46mm pink ",
-                                 "Apple Watch S11 46mm grey "
-  ],
-  "⌚️ Se 2 40” ⭐️ sl": "Apple Watch SE2 40mm gold ",
-  "⌚️ Se 3 40” ⚫️ s/m": "Apple Watch SE3 40mm 2025 black ",
-  "⌚️ Se 3 40” ⭐️ s/m": "Apple Watch SE3 40mm 2025 gold ",
-  "⌚️ Se 3 44” ⚫️⭐️ s/m,m/l": [ "Apple Watch SE3 44mm 2025 black ",
-                               "Apple Watch SE3 44mm 2025 gold "
-  ],
-  "⌚️ Ultra 2 49” 🖤Black Milanese Loop L": "Apple Watch Ultra2 49mm Black Milanese Loop ",
-  "⌚️ Ultra 2 49” 🖤Black Ti Green": "Apple Watch Ultra2 49mm Black Ti Green ",
-  "⌚️ Ultra 2 49” 🩶Natural": "Apple Watch Ultra2 49mm grey ",
-  "⌚️ Ultra 3 49” 🖤Black Milanese Loop": "Apple Watch Ultra3 49mm Black Milanese Loop ",
-  "⌚️ Ultra 3 49” 🖤Black Ocean Band": "Apple Watch Ultra3 49mm Black Ocean Band ",
-  "⌚️ Ultra 3 49” 🖤Black Ti Black": "Apple Watch Ultra3 49mm Black Ti Black ",
-  "⌚️ Ultra 3 49” 🩶Natural Milanese Loop": [ "Apple Watch Ultra3 49mm grey ",
-                                            "Apple Watch Ultra3 49mm Natural Milanese Loop "
-  ],
-  "⌚️🇪🇺Huawei Watch 5 Pro 46” ⚫️": "Huawei Watch GT 5 Pro 46mm black EU",
-  "⌚️🇪🇺Huawei Watch Band 10 💖": "Huawei Watch Band 10 pink EU",
-  "⌚️🇪🇺Huawei Watch GT6 Pro 46” 🟤": "Huawei Watch GT 6 Pro 46mm brown EU",
-  "⌚️🇷🇺Huawei Watch GT5 46” 🔵": "Huawei Watch GT 5 46mm blue RU",
-  "❗️🇪🇺🎧 Galaxy Buds 4 Pro ⚪️": "Samsung Buds 4 Pro white EU",
-  "❗️🇪🇺🎧 Galaxy Buds 4 Pro ⚫️": "Samsung Buds 4 Pro black EU",
-  "❗️🇷🇺🇪🇺🎧 Galaxy Buds 4 ⚫️⚪️": [ "Samsung Buds 4 black EU",
-                                 "Samsung Buds 4 white EU",
-                                 "Samsung Buds 4 black RU",
-                                 "Samsung Buds 4 white RU"
-  ],
-  "🆕🇪🇺 POCO F8 Pro 12/512⚫️🔵⚪️": [ "Poco F8 Pro 12/512Gb black EU",
-                                  "Poco F8 Pro 12/512Gb white EU",
-                                  "Poco F8 Pro 12/512Gb blue EU"
-  ],
-  "🆕🇪🇺 POCO F8 Ultra 12/256⚫️🔵": [ "Poco F8 Ultra 12/256Gb black EU",
-                                  "Poco F8 Ultra 12/256Gb blue EU"
-  ],
-  "🆕🇪🇺 POCO F8 Ultra 16/512⚫️🔵": [ "Poco F8 Ultra 16/512Gb black EU",
-                                  "Poco F8 Ultra 16/512Gb blue EU"
-  ],
-  "🆕🇪🇺 POCO X8 Pro 12/512🟢": "Poco X8 Pro 12/512Gb green EU",
-  "🆕🇪🇺 POCO X8 Pro Max 12/512 ⚫️🔵": [ "Poco X8 Pro Max 12/512Gb black EU",
-                                     "Poco X8 Pro Max 12/512Gb blue EU"
-  ],
-  "🆕🇷🇺🇪🇺 POCO X8 Pro 8/512⚫️⚪️🟢": [ "Poco X8 Pro 8/512Gb black EU",
-                                   "Poco X8 Pro 8/512Gb white EU",
-                                   "Poco X8 Pro 8/512Gb green EU",
-                                   "Poco X8 Pro 8/512Gb black RU",
-                                   "Poco X8 Pro 8/512Gb white RU",
-                                   "Poco X8 Pro 8/512Gb green RU"
-  ],
-  "🆕🍎 iPad Air 8 11 M4 128 Wi-Fi ⚫️🔵⭐️🟣": [ "Apple iPad Air 8 11” Wi-Fi 128Gb black ",
-                                           "Apple iPad Air 8 11” Wi-Fi 128Gb blue ",
-                                           "Apple iPad Air 8 11” Wi-Fi 128Gb violet ",
-                                           "Apple iPad Air 8 11” Wi-Fi 128Gb gold "
-  ],
-  "🆕🍎 iPad Air 8 11 M4 256 Wi-Fi ⚫️⭐️🔵🟣": [ "Apple iPad Air 8 11” Wi-Fi 256Gb black ",
-                                           "Apple iPad Air 8 11” Wi-Fi 256Gb blue ",
-                                           "Apple iPad Air 8 11” Wi-Fi 256Gb violet ",
-                                           "Apple iPad Air 8 11” Wi-Fi 256Gb gold "
-  ],
-  "🆕🍎 iPad Air 8 11 M4 512 Wi-Fi ⚫️": "Apple iPad Air 8 11” Wi-Fi 512Gb black ",
-  "🆕🍎 iPad Air 8 13 M4 128 Wi-Fi ⚫️": "Apple iPad Air 8 13” Wi-Fi 128Gb black ",
-  "🆕🍎 iPad Air 8 13 M4 256⚫️⭐️🟣": [ "Apple iPad Air 8 13” Wi-Fi 256Gb black ",
-                                   "Apple iPad Air 8 13” Wi-Fi 256Gb violet ",
-                                   "Apple iPad Air 8 13” Wi-Fi 256Gb gold "
-  ],
-  "🆕🍎 iPad Air 8 13 M4 512 Wi-Fi ⚫️⭐️": [ "Apple iPad Air 8 13” Wi-Fi 512Gb black ",
-                                         "Apple iPad Air 8 13” Wi-Fi 512Gb gold "
-  ],
-  "🆕🎧🇪🇺AirPods Max 2 (2026) ⚫️🔵⭐️": [ "Apple AirPods Max 2 2026 black EU",
-                                     "Apple AirPods Max 2 2026 blue EU",
-                                     "Apple AirPods Max 2 2026 gold EU"
-  ],
-  "🇪🇺 A07 6/128 🟣🟢": [ "Samsung A07 6/128Gb green EU",
-                      "Samsung A07 6/128Gb violet EU"
-  ],
-  "🇪🇺 A17 8/256 ⚫️⚙️🔵": [ "Samsung A17 8/256Gb black EU",
-                         "Samsung A17 8/256Gb blue EU",
-                         "Samsung A17 8/256Gb grey EU"
-  ],
-  "🇪🇺 A26 8/256 ⚫️💖⚪️": [ "Samsung A26 8/256Gb black EU",
-                         "Samsung A26 8/256Gb white EU",
-                         "Samsung A26 8/256Gb pink EU"
-  ],
-  "🇪🇺 A35 8/128🟣": "Samsung A35 8/128Gb violet EU",
-  "🇪🇺 A36 12/256⚪️": "Samsung A36 12/256Gb white EU",
-  "🇪🇺 A36 8/256⚫️": "Samsung A36 8/256Gb black EU",
-  "🇪🇺 A56 12/256⚫️⚙️🟢": [ "Samsung A56 12/256Gb black EU",
-                         "Samsung A56 12/256Gb green EU",
-                         "Samsung A56 12/256Gb grey EU"
-  ],
-  "🇪🇺 A56 8/256⚫️💖": [ "Samsung A56 8/256Gb black EU",
-                      "Samsung A56 8/256Gb pink EU"
-  ],
-  "🇪🇺 A57 12/256 ⚙️🔵": [ "Samsung A57 12/256Gb blue EU",
-                        "Samsung A57 12/256Gb grey EU"
-  ],
-  "🇪🇺 A57 8/256 🔵🩵🟣": [ "Samsung A57 8/256Gb blue EU",
-                       "Samsung A57 8/256Gb blue EU",
-                       "Samsung A57 8/256Gb violet EU"
-  ],
-  "🇪🇺 Huawei Mate 80 Pro 16/512🟡🟢": [ "Huawei Mate 80 Pro 16/512Gb green EU",
-                                     "Huawei Mate 80 Pro 16/512Gb yellow EU"
-  ],
-  "🇪🇺 OnePlus 15 12/256 ⚫️": "OnePlus 15 12/256Gb black EU",
-  "🇪🇺 OnePlus 15 16/512 ⚫️⚪️🟣": [ "OnePlus 15 16/512Gb black EU",
-                                 "OnePlus 15 16/512Gb white EU",
-                                 "OnePlus 15 16/512Gb violet EU"
-  ],
-  "🇪🇺 OnePlus Nord 5 12/512⚫️": "OnePlus Nord 5 12/512Gb black EU",
-  "🇪🇺 OnePlus Nord 6 12/512⚫️🟢": [ "OnePlus Nord 6 12/512Gb black EU",
-                                  "OnePlus Nord 6 12/512Gb green EU"
-  ],
-  "🇪🇺 POCO F6 Pro 12/512⚫️⚪️": [ "Poco F6 Pro 12/512Gb black EU",
-                                "Poco F6 Pro 12/512Gb white EU"
-  ],
-  "🇪🇺 POCO M7 6/128⚫️": "Poco M7 6/128Gb black EU",
-  "🇪🇺 POCO M8 8/256⚫️🟢": [ "Poco M8 8/256Gb black EU",
-                          "Poco M8 8/256Gb green EU"
-  ],
-  "🇪🇺 POCO M8 8/512⚫️⚪️🟢": [ "Poco M8 8/512Gb black EU",
-                            "Poco M8 8/512Gb white EU",
-                            "Poco M8 8/512Gb green EU"
-  ],
-  "🇪🇺 Z Flip 7 Fe 8/128⚫️": "Samsung Flip 7 FE 8/128Gb black EU",
-  "🇪🇺 Z Fold 7 12/512 ⚫️⚪️🔵": [ "Samsung Fold 7 12/512Gb black EU",
-                               "Samsung Fold 7 12/512Gb white EU",
-                               "Samsung Fold 7 12/512Gb blue EU"
-  ],
-  "🇪🇺 Z Fold 7 12/512🟢": "Samsung Fold 7 12/512Gb green EU",
-  "🇪🇺Mi 15 12/256 ⚫️🟢⚪️": [ "Xiaomi Mi 15 12/256Gb black EU",
-                           "Xiaomi Mi 15 12/256Gb white EU",
-                           "Xiaomi Mi 15 12/256Gb green EU"
-  ],
-  "🇪🇺Mi 15 12/512 🟢": "Xiaomi Mi 15 12/512Gb green EU",
-  "🇪🇺Mi 15T 12/512⚫️⚙️": [ "Xiaomi Mi 15T 12/512Gb black EU",
-                          "Xiaomi Mi 15T 12/512Gb grey EU"
-  ],
-  "🇪🇺Mi 15T Pro 12/256⚫️⚙️": [ "Xiaomi Mi 15T Pro 12/256Gb black EU",
-                              "Xiaomi Mi 15T Pro 12/256Gb grey EU"
-  ],
-  "🇪🇺Mi 17 12/512 ⚫️🔵": [ "Xiaomi Mi 17 12/512Gb black EU",
-                         "Xiaomi Mi 17 12/512Gb blue EU"
-  ],
-  "🇪🇺Mi 17 Ultra 16/1TB⚫️⚪️🟢": [ "Xiaomi Mi 17 Ultra 16/1TB black EU",
-                                "Xiaomi Mi 17 Ultra 16/1TB white EU",
-                                "Xiaomi Mi 17 Ultra 16/1TB green EU"
-  ],
-  "🇪🇺Mi 17 Ultra 16/512⚫️⚪️🟢": [ "Xiaomi Mi 17 Ultra 16/512Gb black EU",
-                                "Xiaomi Mi 17 Ultra 16/512Gb white EU",
-                                "Xiaomi Mi 17 Ultra 16/512Gb green EU"
-  ],
-  "🇪🇺Note 14S 8/256🟣": "Xiaomi Note 14S 8/256Gb violet EU",
-  "🇪🇺S24 8/256⚫️": "Samsung S24 8/256Gb black EU",
-  "🇪🇺S24 Ultra 12/512 ⚫️": "Samsung S24 Ultra 12/512Gb black EU",
-  "🇪🇺S25 12/256🔵": "Samsung S25 12/256Gb blue EU",
-  "🇪🇺S25 12/256🩵": "Samsung S25 12/256Gb blue EU",
-  "🇪🇺S25 Edge 12/512 ⚫️🩵": [ "Samsung S25 Edge 12/512Gb black EU",
-                            "Samsung S25 Edge 12/512Gb blue EU"
-  ],
-  "🇪🇺S25 Fe 8/128⚫️": "Samsung S25 FE 8/128Gb black EU",
-  "🇪🇺S25 Fe 8/256⚫️⚪️🔵": [ "Samsung S25 FE 8/256Gb black EU",
-                          "Samsung S25 FE 8/256Gb white EU",
-                          "Samsung S25 FE 8/256Gb blue EU"
-  ],
-  "🇪🇺S25 Fe 8/512⚫️🩵": [ "Samsung S25 FE 8/512Gb black EU",
-                        "Samsung S25 FE 8/512Gb blue EU"
-  ],
-  "🇪🇺S25 Ultra 12/1TB ⚫️⚪️": [ "Samsung S25 Ultra 12/1TB black EU",
-                              "Samsung S25 Ultra 12/1TB white EU"
-  ],
-  "🇪🇺S25 Ultra 12/256 ⚙️⚪️": [ "Samsung S25 Ultra 12/256Gb white EU",
-                              "Samsung S25 Ultra 12/256Gb grey EU"
-  ],
-  "🇪🇺S25 Ultra 12/512 ⚫️🩵⚙️": [ "Samsung S25 Ultra 12/512Gb black EU",
-                               "Samsung S25 Ultra 12/512Gb blue EU",
-                               "Samsung S25 Ultra 12/512Gb grey EU"
-  ],
-  "🇪🇺S25 Ultra 12/512 🟢💖": [ "Samsung S25 Ultra 12/512Gb pink EU",
-                            "Samsung S25 Ultra 12/512Gb green EU"
-  ],
-  "🇪🇺S25+ 12/256 🔵": "Samsung S25 Plus 12/256Gb blue EU",
-  "🇪🇺⌚️ OnePlus Watch 3 43” ⚪️": "OnePlus Watch 3 43” white EU",
-  "🇪🇺⌚️ Watch 8 40” ⚫️": "Samsung Watch 8 40mm black EU",
-  "🇪🇺⌚️ Watch 8 Classic 46” ⚪️": "Samsung Watch 8 Classic 46mm white EU",
-  "🇪🇺⌚️ Watch 8 Ultra 2025 47” LTE ⚪️": "Samsung Watch Ultra 47mm LTE 2025 white EU",
-  "🇪🇺⌚️ Watch Fit 3 ⚫️⚪️💖": [ "Samsung Fit 3 40mm black EU",
-                             "Samsung Fit 3 40mm white EU",
-                             "Samsung Fit 3 40mm pink EU"
-  ],
-  "🇪🇺🇷🇺⌚️ Watch 8 Ultra 2025 47” LTE 🔵⚫️": [ "Samsung Watch Ultra 47mm LTE 2025 black EU",
-                                            "Samsung Watch Ultra 47mm LTE 2025 blue EU",
-                                            "Samsung Watch Ultra 47mm LTE 2025 black RU",
-                                            "Samsung Watch Ultra 47mm LTE 2025 blue RU"
-  ],
-  "🇪🇺🇷🇺⌚️ Watch 8 Ultra 2025 47” LTE⚙️": [ "Samsung Watch Ultra 47mm LTE 2025 grey EU",
-                                          "Samsung Watch Ultra 47mm LTE 2025 grey RU"
-  ],
-  "🇪🇺🍎 14 128🔵": "Apple iPhone 14 128Gb blue EU",
-  "🇪🇺🍎 14 512⚫️": "Apple iPhone 14 512Gb black EU",
-  "🇪🇺🍎 14 512❤️": "Apple iPhone 14 512Gb red EU",
-  "🇪🇺🍎 15 128🟡": "Apple iPhone 15 128Gb yellow EU",
-  "🇪🇺🍎 15 256🟡": "Apple iPhone 15 256Gb yellow EU",
-  "🇪🇺🍎 15+ 128💖": "Apple iPhone 15 Plus 128Gb pink EU",
-  "🇪🇺🍎 16 128⚫️⚪️🟢🔵": [ "Apple iPhone 16 128Gb black EU",
-                       "Apple iPhone 16 128Gb white EU",
-                       "Apple iPhone 16 128Gb green EU",
-                       "Apple iPhone 16 128Gb blue EU"
-  ],
-  "🇪🇺🍎 16 128💖": "Apple iPhone 16 128Gb pink EU",
-  "🇪🇺🍎 16 256💖": "Apple iPhone 16 256Gb pink EU",
-  "🇪🇺🍎 16 Plus 128⚫️💖🟢⚪️🔵": [ "Apple iPhone 16 Plus 128Gb black EU",
-                             "Apple iPhone 16 Plus 128Gb white EU",
-                             "Apple iPhone 16 Plus 128Gb pink EU",
-                             "Apple iPhone 16 Plus 128Gb green EU",
-                             "Apple iPhone 16 Plus 128Gb blue EU"
-  ],
-  "🇪🇺🍎 16 Plus 256⚫️🟢⚪️💖": [ "Apple iPhone 16 Plus 256Gb black EU",
-                            "Apple iPhone 16 Plus 256Gb white EU",
-                            "Apple iPhone 16 Plus 256Gb pink EU",
-                            "Apple iPhone 16 Plus 256Gb green EU"
-  ],
-  "🇪🇺🍎 16 Plus 512⚫️": "Apple iPhone 16 Plus 512Gb black EU",
-  "🇪🇺🍎 16 Pro 1TB ⚪️": "Apple iPhone 16 Pro 1TB white EU",
-  "🇪🇺🍎 16 Pro Max 1TB⚙️": "Apple iPhone 16 Pro Max 1TB grey EU",
-  "🇪🇺🍎 16 Pro Max 256⚙️": "Apple iPhone 16 Pro Max 256Gb grey EU",
-  "🇪🇺🍎 16 Pro Max 256🟠": "Apple iPhone 16 Pro Max 256Gb orange EU",
-  "🇪🇺🍎 16 Pro Max 512⚪️": "Apple iPhone 16 Pro Max 512Gb white EU",
-  "🇪🇺🍎 16E 256⚪️": "Apple iPhone 16E 256Gb white EU",
-  "🇪🇺🍎 17 256⚫️⚪️": [ "Apple iPhone 17 256Gb black EU",
-                     "Apple iPhone 17 256Gb white EU"
-  ],
-  "🇪🇺🍎 17 256🔵": "Apple iPhone 17 256Gb blue EU",
-  "🇪🇺🍎 17 256🟢🟣": [ "Apple iPhone 17 256Gb green EU",
-                   "Apple iPhone 17 256Gb violet EU"
-  ],
-  "🇪🇺🍎 17 512 ⚫️🔵": [ "Apple iPhone 17 512Gb black EU",
-                     "Apple iPhone 17 512Gb blue EU"
-  ],
-  "🇪🇺🍎 17 512 🟣🟢": [ "Apple iPhone 17 512Gb green EU",
-                    "Apple iPhone 17 512Gb violet EU"
-  ],
-  "🇪🇺🍎 17 Pro 1TB⚪️": "Apple iPhone 17 Pro 1TB white EU",
-  "🇪🇺🍎 17 Pro 1TB🔵": "Apple iPhone 17 Pro 1TB blue EU",
-  "🇪🇺🍎 17 Pro 1TB🟠": "Apple iPhone 17 Pro 1TB orange EU",
-  "🇪🇺🍎 17 Pro 256 🔵⚪️": [ "Apple iPhone 17 Pro 256Gb white EU",
-                         "Apple iPhone 17 Pro 256Gb blue EU"
-  ],
-  "🇪🇺🍎 17 Pro 256🟠": "Apple iPhone 17 Pro 256Gb orange EU",
-  "🇪🇺🍎 17 Pro 512🔵⚪️": [ "Apple iPhone 17 Pro 512Gb white EU",
-                        "Apple iPhone 17 Pro 512Gb blue EU"
-  ],
-  "🇪🇺🍎 17 Pro 512🟠": "Apple iPhone 17 Pro 512Gb orange EU",
-  "🇪🇺🍎 17 Pro Max 1TB🔵⚪️": [ "Apple iPhone 17 Pro Max 1TB white EU",
-                            "Apple iPhone 17 Pro Max 1TB blue EU"
-  ],
-  "🇪🇺🍎 17 Pro Max 1TB🟠": "Apple iPhone 17 Pro Max 1TB orange EU",
-  "🇪🇺🍎 17 Pro Max 256⚪️": "Apple iPhone 17 Pro Max 256Gb white EU",
-  "🇪🇺🍎 17 Pro Max 256🔵": "Apple iPhone 17 Pro Max 256Gb blue EU",
-  "🇪🇺🍎 17 Pro Max 256🟠": "Apple iPhone 17 Pro Max 256Gb orange EU",
-  "🇪🇺🍎 17 Pro Max 2TB⚪️": "Apple iPhone 17 Pro Max 2TB white EU",
-  "🇪🇺🍎 17 Pro Max 2TB🔵": "Apple iPhone 17 Pro Max 2TB blue EU",
-  "🇪🇺🍎 17 Pro Max 2TB🟠": "Apple iPhone 17 Pro Max 2TB orange EU",
-  "🇪🇺🍎 17 Pro Max 512🔵⚪️": [ "Apple iPhone 17 Pro Max 512Gb white EU",
-                            "Apple iPhone 17 Pro Max 512Gb blue EU"
-  ],
-  "🇪🇺🍎 17 Pro Max 512🟠": "Apple iPhone 17 Pro Max 512Gb orange EU",
-  "🇪🇺🍎 17e 256⚫️💖⚪️": [ "Apple iPhone 17E 256Gb black EU",
-                       "Apple iPhone 17E 256Gb white EU",
-                       "Apple iPhone 17E 256Gb pink EU"
-  ],
-  "🇪🇺🎧 Galaxy Buds 3 Fe ⚫️⚙️": [ "Samsung Buds 3 FE black EU",
-                                "Samsung Buds 3 FE grey EU"
-  ],
-  "🇪🇺🎧 Galaxy Buds 3 Pro ⚙️": "Samsung Buds 3 Pro grey EU",
-  "🇪🇺🎧 Galaxy Buds 3 ⚙️": "Samsung Buds 3 grey EU",
-  "🇪🇺🎧 Galaxy Buds Core ⚫️": "Samsung Buds Core black EU",
-  "🇪🇺🎧 OnePlus Buds 3 Pro ⚫️": "OnePlus Buds 3 Pro black EU",
-  "🇪🇺🎧 OnePlus Buds 4 🟢": "OnePlus Buds 4 green EU",
-  "🇪🇺🎧 OnePlus Buds Nord 4 Pro⚫️⚙️": [ "OnePlus Buds Nord 4 Pro black EU",
-                                      "OnePlus Buds Nord 4 Pro grey EU"
-  ],
-  "🇭🇰 OnePlus 15 12/512⚫️": "OnePlus 15 12/512Gb black HK",
-  "🇭🇰 OnePlus 15 16/1TB ⚫️⚪️🟣": [ "OnePlus 15 16/1TB black HK",
-                                 "OnePlus 15 16/1TB white HK",
-                                 "OnePlus 15 16/1TB violet HK"
-  ],
-  "🇭🇰 OnePlus Ace 6 16/256⚪️": "OnePlus Ace 6 16/256Gb white HK",
-  "🇭🇰 OnePlus Ace 6T 16/256⚫️🟢": [ "OnePlus Ace 6T 16/256Gb black HK",
-                                  "OnePlus Ace 6T 16/256Gb green HK"
-  ],
-  "🇭🇰 OnePlus Turbo 6V 12/512 ⚪️": "OnePlus Turbo 6V 12/512Gb white HK",
-  "🇭🇰 Z Flip 7 12/256🔴": "Samsung Flip 7 12/256Gb red HK",
-  "🇭🇰Z Fold 5 12/1TB⚫️": "Samsung Fold 5 12/1TB black HK",
-  "🇭🇰🍎 16 Pro 128 ⚪️": "Apple iPhone 16 Pro 128Gb white HK",
-  "🇭🇰🍎 16 Pro 128 ⚫️🟠⚙️": [ "Apple iPhone 16 Pro 128Gb black HK",
-                           "Apple iPhone 16 Pro 128Gb grey HK",
-                           "Apple iPhone 16 Pro 128Gb orange HK"
-  ],
-  "🇭🇰🎧 Galaxy Buds 2 Pro 🟣": "Samsung Buds 2 Pro violet HK",
-  "🇯🇵🇪🇺🍎 15 Pro Max 256⚙️": [ "Apple iPhone 15 Pro Max 256Gb grey EU",
-                             "Apple iPhone 15 Pro Max 256Gb grey JP"
-  ],
-  "🇯🇵🍎 15 Pro Max 1TB ⚫️⚙️": [ "Apple iPhone 15 Pro Max 1TB black JP",
-                              "Apple iPhone 15 Pro Max 1TB grey JP"
-  ],
-  "🇯🇵🍎 15 Pro Max 512⚫️": "Apple iPhone 15 Pro Max 512Gb black JP",
-  "🇯🇵🍎 17 256⚫️🔵": [ "Apple iPhone 17 256Gb black JP",
-                    "Apple iPhone 17 256Gb blue JP"
-  ],
-  "🇯🇵🍎 17 256🟢⚪️🟣": [ "Apple iPhone 17 256Gb white JP",
-                     "Apple iPhone 17 256Gb green JP",
-                     "Apple iPhone 17 256Gb violet JP"
-  ],
-  "🇯🇵🍎 17 Air 1TB🔵": "Apple iPhone 17 Air 1TB blue JP",
-  "🇯🇵🍎 17 Air 256 🔵": "Apple iPhone 17 Air 256Gb blue JP",
-  "🇯🇵🍎 17 Air 256 🟡": "Apple iPhone 17 Air 256Gb yellow JP",
-  "🇯🇵🍎 17 Air 256⚫️": "Apple iPhone 17 Air 256Gb black JP",
-  "🇯🇵🍎 17 Air 512🔵": "Apple iPhone 17 Air 512Gb blue JP",
-  "🇯🇵🍎 17 Air 512🟡⚫️": [ "Apple iPhone 17 Air 512Gb black JP",
-                        "Apple iPhone 17 Air 512Gb yellow JP"
-  ],
-  "🇯🇵🍎 17 Pro 1TB🔵⚪️": [ "Apple iPhone 17 Pro 1TB white JP",
-                        "Apple iPhone 17 Pro 1TB blue JP"
-  ],
-  "🇯🇵🍎 17 Pro 1TB🟠": "Apple iPhone 17 Pro 1TB orange JP",
-  "🇯🇵🍎 17 Pro 256 ⚪️": "Apple iPhone 17 Pro 256Gb white JP",
-  "🇯🇵🍎 17 Pro 256 🟠": "Apple iPhone 17 Pro 256Gb orange JP",
-  "🇯🇵🍎 17 Pro 512🔵": "Apple iPhone 17 Pro 512Gb blue JP",
-  "🇯🇵🍎 17 Pro 512🟠": "Apple iPhone 17 Pro 512Gb orange JP",
-  "🇯🇵🍎 17 Pro Max 1TB🔵": "Apple iPhone 17 Pro Max 1TB blue JP",
-  "🇯🇵🍎 17 Pro Max 1TB🟠": "Apple iPhone 17 Pro Max 1TB orange JP",
-  "🇯🇵🍎 17 Pro Max 256🔵⚪️🟠": [ "Apple iPhone 17 Pro Max 256Gb white JP",
-                             "Apple iPhone 17 Pro Max 256Gb blue JP",
-                             "Apple iPhone 17 Pro Max 256Gb orange JP"
-  ],
-  "🇯🇵🍎 17 Pro Max 2TB🔵": "Apple iPhone 17 Pro Max 2TB blue JP",
-  "🇯🇵🍎 17 Pro Max 2TB🟠": "Apple iPhone 17 Pro Max 2TB orange JP",
-  "🇯🇵🍎 17 Pro Max 512🔵": "Apple iPhone 17 Pro Max 512Gb blue JP",
-  "🇯🇵🍎 17 Pro Max 512🟠": "Apple iPhone 17 Pro Max 512Gb orange JP",
-  "🇯🇵🍎 17e 256 ⚪️💖": [ "Apple iPhone 17E 256Gb white JP",
-                      "Apple iPhone 17E 256Gb pink JP"
-  ],
-  "🇯🇵🍎 17e 512 ⚪️": "Apple iPhone 17E 512Gb white JP",
-  "🇷🇺 13 6/128⚫️": "Apple iPhone 13 6/128Gb black RU",
-  "🇷🇺 15 6/128🟣⚙️": [ "Apple iPhone 15 6/128Gb grey RU",
-                     "Apple iPhone 15 6/128Gb violet RU"
-  ],
-  "🇷🇺 15C 4/128⚫️🔵🟡🟢": [ "Xiaomi Redmi 15C 4/128Gb black RU",
-                        "Xiaomi Redmi 15C 4/128Gb green RU",
-                        "Xiaomi Redmi 15C 4/128Gb blue RU",
-                        "Xiaomi Redmi 15C 4/128Gb yellow RU"
-  ],
-  "🇷🇺 15C 4/256⚫️🔵🟢": [ "Xiaomi Redmi 15C 4/256Gb black RU",
-                       "Xiaomi Redmi 15C 4/256Gb green RU",
-                       "Xiaomi Redmi 15C 4/256Gb blue RU"
-  ],
-  "🇷🇺 A07 4/128 ⚫️🟢": [ "Samsung A07 4/128Gb black RU",
-                       "Samsung A07 4/128Gb green RU"
-  ],
-  "🇷🇺 A5 3/64🔵🟢": [ "Xiaomi Redmi A5 3/64Gb green RU",
-                   "Xiaomi Redmi A5 3/64Gb blue RU"
-  ],
-  "🇷🇺 A5 4/128⚫️🟢": [ "Xiaomi Redmi A5 4/128Gb black RU",
-                     "Xiaomi Redmi A5 4/128Gb green RU"
-  ],
-  "🇷🇺 A57 8/128⚙️": "Samsung A57 8/128Gb grey RU",
-  "🇷🇺 Huawei Pura 80 12/256⚪️": "Huawei Pura 80 12/256Gb white RU",
-  "🇷🇺 Note 14 Pro+ 12/512 5G 🟡": "Xiaomi Note 14 Pro Plus 5G 12/512Gb yellow RU",
-  "🇷🇺 Note 15 8/128⚫️🟣🔵": [ "Xiaomi Note 15 8/128Gb black RU",
-                           "Xiaomi Note 15 8/128Gb blue RU",
-                           "Xiaomi Note 15 8/128Gb violet RU"
-  ],
-  "🇷🇺 Note 15 Pro 12/256⚫️🔵⚙️": [ "Xiaomi Note 15 Pro 12/256Gb black RU",
-                                 "Xiaomi Note 15 Pro 12/256Gb blue RU",
-                                 "Xiaomi Note 15 Pro 12/256Gb grey RU"
-  ],
-  "🇷🇺 Note 15 Pro+ 8/256⚫️": "Xiaomi Note 15 Pro Plus 5G 8/256Gb black RU",
-  "🇷🇺 POCO C71 3/64⚫️🟡🔵": [ "Poco C71 3/64Gb black RU",
-                           "Poco C71 3/64Gb blue RU",
-                           "Poco C71 3/64Gb yellow RU"
-  ],
-  "🇷🇺 POCO C71 4/128⚫️": "Poco C71 4/128Gb black RU",
-  "🇷🇺 POCO C85 6/128⚫️🟣🟢": [ "Poco C85 6/128Gb black RU",
-                            "Poco C85 6/128Gb green RU",
-                            "Poco C85 6/128Gb violet RU"
-  ],
-  "🇷🇺 POCO C85 8/256⚫️🟢🟣": [ "Poco C85 8/256Gb black RU",
-                            "Poco C85 8/256Gb green RU",
-                            "Poco C85 8/256Gb violet RU"
-  ],
-  "🇷🇺 POCO M7 8/256🔵⚪️": [ "Poco M7 8/256Gb white RU",
-                          "Poco M7 8/256Gb blue RU"
-  ],
-  "🇷🇺 POCO M8 Pro 5G 12/512🟢": "Poco M8 Pro 12/512Gb green RU",
-  "🇷🇺 Z Flip 7 Fe 8/128⚪️": "Samsung Flip 7 FE 8/128Gb white RU",
-  "🇷🇺 Z Fold 7 12/512 🔵": "Samsung Fold 7 12/512Gb blue RU",
-  "🇷🇺 А3 Pro 4/128⚫️🔵": [ "Xiaomi Redmi A3 Pro 4/128Gb black RU",
-                         "Xiaomi Redmi A3 Pro 4/128Gb blue RU"
-  ],
-  "🇷🇺 🇪🇺Note 15 Pro+ 12/512⚫️🟤🔵": [ "Xiaomi Note 15 Pro Plus 5G 12/512Gb black EU",
-                                   "Xiaomi Note 15 Pro Plus 5G 12/512Gb blue EU",
-                                   "Xiaomi Note 15 Pro Plus 5G 12/512Gb brown EU",
-                                   "Xiaomi Note 15 Pro Plus 5G 12/512Gb black RU",
-                                   "Xiaomi Note 15 Pro Plus 5G 12/512Gb blue RU",
-                                   "Xiaomi Note 15 Pro Plus 5G 12/512Gb brown RU"
-  ],
-  "🇷🇺HONOR 600 Lite 8/256⚫️⚙️": [ "HONOR 600 Lite 8/256Gb black RU",
-                                 "HONOR 600 Lite 8/256Gb grey RU"
-  ],
-  "🇷🇺HONOR X9d 8/256🟢": "HONOR X9D 8/256Gb green RU",
-  "🇷🇺Note 14 6/128🟢": "Xiaomi Note 14 6/128Gb green RU",
-  "🇷🇺Note 14 Pro+ 8/256 5G 🟡": "Xiaomi Note 14 Pro Plus 5G 8/256Gb yellow RU",
-  "🇷🇺Note 14S 8/128🔵🟣": [ "Xiaomi Note 14S 8/128Gb blue RU",
-                         "Xiaomi Note 14S 8/128Gb violet RU"
-  ],
-  "🇷🇺S25 Ultra 12/256 🩵": "Samsung S25 Ultra 12/256Gb blue RU",
-  "🇷🇺⌚️ Watch 8 44” ⚫️": "Samsung Watch 8 44mm black RU",
-  "🇷🇺🇪🇺 A17 6/128⚙️🔵": [ "Samsung A17 6/128Gb blue EU",
-                        "Samsung A17 6/128Gb grey EU",
-                        "Samsung A17 6/128Gb blue RU",
-                        "Samsung A17 6/128Gb grey RU"
-  ],
-  "🇷🇺🇪🇺 A37 8/256⚫️⚪️🟣": [ "Samsung A37 8/256Gb black EU",
-                          "Samsung A37 8/256Gb white EU",
-                          "Samsung A37 8/256Gb violet EU",
-                          "Samsung A37 8/256Gb black RU",
-                          "Samsung A37 8/256Gb white RU",
-                          "Samsung A37 8/256Gb violet RU"
-  ],
-  "🇷🇺🇪🇺 A37 8/256🟢": [ "Samsung A37 8/256Gb green EU",
-                      "Samsung A37 8/256Gb green RU"
-  ],
-  "🇷🇺🇪🇺 Note 15 6/128⚫️🔵🟢🟣": [ "Xiaomi Note 15 6/128Gb black EU",
-                              "Xiaomi Note 15 6/128Gb green EU",
-                              "Xiaomi Note 15 6/128Gb blue EU",
-                              "Xiaomi Note 15 6/128Gb violet EU",
-                              "Xiaomi Note 15 6/128Gb black RU",
-                              "Xiaomi Note 15 6/128Gb green RU",
-                              "Xiaomi Note 15 6/128Gb blue RU",
-                              "Xiaomi Note 15 6/128Gb violet RU"
-  ],
-  "🇷🇺🇪🇺 Note 15 8/256⚫️🔵🟢🟣": [ "Xiaomi Note 15 8/256Gb black EU",
-                              "Xiaomi Note 15 8/256Gb green EU",
-                              "Xiaomi Note 15 8/256Gb blue EU",
-                              "Xiaomi Note 15 8/256Gb violet EU",
-                              "Xiaomi Note 15 8/256Gb black RU",
-                              "Xiaomi Note 15 8/256Gb green RU",
-                              "Xiaomi Note 15 8/256Gb blue RU",
-                              "Xiaomi Note 15 8/256Gb violet RU"
-  ],
-  "🇷🇺🇪🇺 Note 15 Pro 12/512⚫️🔵": [ "Xiaomi Note 15 Pro 12/512Gb black EU",
-                                 "Xiaomi Note 15 Pro 12/512Gb blue EU",
-                                 "Xiaomi Note 15 Pro 12/512Gb black RU",
-                                 "Xiaomi Note 15 Pro 12/512Gb blue RU"
-  ],
-  "🇷🇺🇪🇺 Z Fold 7 12/256 ⚫️⚪️": [ "Samsung Fold 7 12/256Gb black EU",
-                                "Samsung Fold 7 12/256Gb white EU",
-                                "Samsung Fold 7 12/256Gb black RU",
-                                "Samsung Fold 7 12/256Gb white RU"
-  ],
-  "🇷🇺🇪🇺A37 8/128⚫️⚪️🟢🟣": [ "Samsung A37 8/128Gb black EU",
-                          "Samsung A37 8/128Gb white EU",
-                          "Samsung A37 8/128Gb green EU",
-                          "Samsung A37 8/128Gb violet EU",
-                          "Samsung A37 8/128Gb black RU",
-                          "Samsung A37 8/128Gb white RU",
-                          "Samsung A37 8/128Gb green RU",
-                          "Samsung A37 8/128Gb violet RU"
-  ],
-  "🇷🇺🇪🇺Note 14 8/256🟣🟢": [ "Xiaomi Note 14 8/256Gb green EU",
-                          "Xiaomi Note 14 8/256Gb violet EU",
-                          "Xiaomi Note 14 8/256Gb green RU",
-                          "Xiaomi Note 14 8/256Gb violet RU"
-  ],
-  "🇷🇺🎼 Яндекс Станция 3 ⚫️🩶": [ "Яндекс Станция 3 black RU",
-                               "Яндекс Станция 3 grey RU"
-  ],
-  "🇷🇺🎼 Яндекс Станция Миди ⚙️🟢🟠💖": [ "Яндекс Станция Миди pink RU",
-                                    "Яндекс Станция Миди green RU",
-                                    "Яндекс Станция Миди grey RU",
-                                    "Яндекс Станция Миди orange RU"
-  ],
-  "🇷🇺🎼 Яндекс Станция Мини 3 ⚙️🟣🟢": [ "Яндекс Станция Мини 3 green RU",
-                                     "Яндекс Станция Мини 3 grey RU",
-                                     "Яндекс Станция Мини 3 violet RU"
-  ],
-  "🇷🇺🎼 Яндекс Станция Стрит ⚫️🟠🟣🟢": [ "Яндекс Станция Стрит black RU",
-                                     "Яндекс Станция Стрит green RU",
-                                     "Яндекс Станция Стрит violet RU",
-                                     "Яндекс Станция Стрит orange RU"
-  ],
-  "🇺🇸🍎 15 Pro 512⚫️": "Apple iPhone 15 Pro 512Gb black US",
-  "🇺🇸🍎 16 Pro Max 512⚙️": "Apple iPhone 16 Pro Max 512Gb grey US",
-  "🍋🇷🇺Realme 15 Pro 12/512🟢⚪️": [ "Realme 15 Pro 12/512Gb white RU",
-                                 "Realme 15 Pro 12/512Gb green RU"
-  ],
-  "🍋🇷🇺Realme GT8 Pro 12/256 🔵⚪️": [ "Realme GT8 Pro 12/256Gb white RU",
-                                   "Realme GT8 Pro 12/256Gb blue RU"
-  ],
-  "🍋🇷🇺Realme P3 Ultra 12/512 🔵": "Realme P3 Ultra 12/512Gb blue RU",
-  "🍎 iPad 11 A16 128 5G 💖": "Apple iPad 11 Wi-Fi 5Gb pink ",
-  "🍎 iPad 11 A16 128 5G🔵": "Apple iPad 11 Wi-Fi 5Gb blue ",
-  "🍎 iPad 11 A16 128 Wi-Fi 🔵⚪️💖": [ "Apple iPad 11 Wi-Fi 128Gb white ",
-                                   "Apple iPad 11 Wi-Fi 128Gb pink ",
-                                   "Apple iPad 11 Wi-Fi 128Gb blue "
-  ],
-  "🍎 iPad 11 A16 128 Wi-Fi 🟡": "Apple iPad 11 Wi-Fi 128Gb yellow ",
-  "🍎 iPad 11 A16 256 5G 🔵⚪️": [ "Apple iPad 11 Wi-Fi 5Gb white ",
-                               "Apple iPad 11 Wi-Fi 5Gb blue "
-  ],
-  "🍎 iPad 11 A16 256 🔵⚪️🟡💖": [ "Apple iPad 11 Wi-Fi 256Gb white ",
-                              "Apple iPad 11 Wi-Fi 256Gb pink ",
-                              "Apple iPad 11 Wi-Fi 256Gb blue ",
-                              "Apple iPad 11 Wi-Fi 256Gb yellow "
-  ],
-  "🍎 iPad 11 A16 512 Wi-Fi 💖": "Apple iPad 11 Wi-Fi 512Gb pink ",
-  "🍎 iPad Air 6 11 M2 1TB 5G ⚫️⭐️🔵🟣": [ "Apple iPad Air 6 11” LTE 1TB black ",
-                                       "Apple iPad Air 6 11” LTE 1TB blue ",
-                                       "Apple iPad Air 6 11” LTE 1TB violet ",
-                                       "Apple iPad Air 6 11” LTE 1TB gold "
-  ],
-  "🍎 iPad Air 6 11 M2 512 5G 🔵🟣⭐️": [ "Poco Pad 12.1” 5Gb blue ",
-                                     "Poco Pad 12.1” 5Gb violet ",
-                                     "Poco Pad 12.1” 5Gb gold "
-  ],
-  "🍎 iPad Air 6 13 M2 1TB 5G ⚫️⭐️": [ "Apple iPad Air 6 13” LTE 1TB black ",
-                                     "Apple iPad Air 6 13” LTE 1TB gold "
-  ],
-  "🍎 iPad Air 6 13 M2 512 5G ⚫️🟣": [ "Poco Pad 12.1” 5Gb black ",
-                                    "Poco Pad 12.1” 5Gb violet "
-  ],
-  "🍎 iPad Air 7 11 M3 128 Wi-Fi 🔵": "Apple iPad Air 7 11” Wi-Fi 128Gb blue ",
-  "🍎 iPad Air 7 11 M3 256 Wi-Fi ⚫️": "Apple iPad Air 7 11” Wi-Fi 256Gb black ",
-  "🍎 iPad Air 7 13 M3 128 Wi-Fi ⚫️": "Apple iPad Air 7 13” Wi-Fi 128Gb black ",
-  "🍎 iPad Air 7 13 M3 1TB Wi-Fi ⚫️⭐️": [ "Apple iPad Air 7 13” Wi-Fi 1TB black ",
-                                        "Apple iPad Air 7 13” Wi-Fi 1TB gold "
-  ],
-  "🍎 iPad Mini 7 128 5G 🔵": "Poco Pad 12.1” 5Gb blue ",
-  "🍎 iPad Mini 7 256 Wi-Fi ⭐️": "Apple iPad Mini 7 Wi-Fi 256Gb gold ",
-  "🍎 iPad Pro 11 M4 1TB 5G ⚫️⚪️": [ "Apple iPad Pro 11” M4 LTE 1TB black ",
-                                   "Apple iPad Pro 11” M4 LTE 1TB white "
-  ],
-  "🍎 iPad Pro 11 M4 1TB Wi-Fi ⚫️": "Apple iPad Pro 11” M4 Wi-Fi 1TB black ",
-  "🍎 iPad Pro 11 M4 256 5G ⚫️⚪️": [ "Poco Pad 12.1” 5Gb black ",
-                                   "Poco Pad 12.1” 5Gb white "
-  ],
-  "🍎 iPad Pro 11 M4 512 5G ⚫️⚪️": [ "Poco Pad 12.1” 5Gb black ",
-                                   "Poco Pad 12.1” 5Gb white "
-  ],
-  "🍎 iPad Pro 11 M4 512 Wi-Fi ⚫️⚪️": [ "Apple iPad Pro 11” M4 Wi-Fi 512Gb black ",
-                                      "Apple iPad Pro 11” M4 Wi-Fi 512Gb white "
-  ],
-  "🍎 iPad Pro 11 M5 256 5G ⚫️": "Poco Pad 12.1” 5Gb black ",
-  "🍎 iPad Pro 11 M5 256 Wi-Fi ⚪️": "Apple iPad Pro 11” M5 Wi-Fi 256Gb white ",
-  "🍎 iPad Pro 11 M5 256 Wi-Fi ⚫️": "Apple iPad Pro 11” M5 Wi-Fi 256Gb black ",
-  "🍎 iPad Pro 11 M5 512 Wi-Fi ⚫️⚪️": [ "Apple iPad Pro 11” M5 Wi-Fi 512Gb black ",
-                                      "Apple iPad Pro 11” M5 Wi-Fi 512Gb white "
-  ],
-  "🍎 iPad Pro 13 M4 2TB Wi-Fi ⚫️": "Apple iPad Pro 13” M4 Wi-Fi 2TB black ",
-  "🍎 iPad Pro 13 M5 256 5G ⚫️": "Poco Pad 12.1” 5Gb black ",
-  "🍎iPad Pro 13 M5 2TB 5G ⚫️": "Apple iPad Pro 13” M5 LTE 2TB black ",
-  "🍎iPad Pro 13 M5 2TB Wi-Fi ⚫️": "Apple iPad Pro 13” M5 Wi-Fi 2TB black ",
-  "🍎iPad Pro 13 M5 512 Wi-Fi ⚫️⚪️": [ "Apple iPad Pro 13” M5 Wi-Fi 512Gb black ",
-                                     "Apple iPad Pro 13” M5 Wi-Fi 512Gb white "
-  ],
-  "🎧🇪🇺 AirPods 4": "Apple AirPods 4 Unknown_color EU",
-  "🎧🇪🇺 AirPods 4 ANC": "Apple AirPods 4 ANC Unknown_color EU",
-  "🎧🇪🇺 AirPods Pro 2": "Apple AirPods Pro 2 Type-C Unknown_color EU",
-  "🎧🇪🇺 AirPods Pro 3": "Apple AirPods Pro 3 Type-C Unknown_color EU",
-  "🎧🇪🇺 EarPods Lightning": "Apple EarPods Lightning Unknown_color EU",
-  "🎧🇪🇺 EarPods USB-C": "Apple EarPods USB-C Unknown_color EU",
-  "🎧🇪🇺AirPods Max 2 ⚫️": "Apple AirPods Max 2 black EU",
-  "🎧🇪🇺AirPods Max 2 🔵⭐️🟣": [ "Apple AirPods Max 2 blue EU",
-                            "Apple AirPods Max 2 violet EU",
-                            "Apple AirPods Max 2 gold EU"
-  ],
-  "🎧🇪🇺AirPods Max 2 🟠": "Apple AirPods Max 2 orange EU",
-  "👍🇪🇺S26 12/256 💖": "Samsung S26 12/256Gb pink EU",
-  "👍🇪🇺S26 12/256⚪️": "Samsung S26 12/256Gb white EU",
-  "👍🇪🇺S26 12/256🟣": "Samsung S26 12/256Gb violet EU",
-  "👍🇪🇺S26 Ultra 16/1TB ⚫️": "Samsung S26 Ultra 16/1TB black EU",
-  "👍🇪🇺S26 Ultra 16/1TB 🩵": "Samsung S26 Ultra 16/1TB blue EU",
-  "👍🇪🇺🇷🇺S26 Ultra 12/256⚫️🟣🩵⚪️": [ "Samsung S26 Ultra 12/256Gb black EU",
-                                  "Samsung S26 Ultra 12/256Gb white EU",
-                                  "Samsung S26 Ultra 12/256Gb blue EU",
-                                  "Samsung S26 Ultra 12/256Gb violet EU",
-                                  "Samsung S26 Ultra 12/256Gb black RU",
-                                  "Samsung S26 Ultra 12/256Gb white RU",
-                                  "Samsung S26 Ultra 12/256Gb blue RU",
-                                  "Samsung S26 Ultra 12/256Gb violet RU"
-  ],
-  "👍🇪🇺🇷🇺S26 Ultra 12/512⚫️🩵🟣": [ "Samsung S26 Ultra 12/512Gb black EU",
-                                "Samsung S26 Ultra 12/512Gb blue EU",
-                                "Samsung S26 Ultra 12/512Gb violet EU",
-                                "Samsung S26 Ultra 12/512Gb black RU",
-                                "Samsung S26 Ultra 12/512Gb blue RU",
-                                "Samsung S26 Ultra 12/512Gb violet RU"
-  ],
-  "👍🇪🇺🇷🇺S26+ 12/256 ⚫️🩵⚪️🟣": [ "Samsung S26 Plus 12/256Gb black EU",
-                              "Samsung S26 Plus 12/256Gb white EU",
-                              "Samsung S26 Plus 12/256Gb blue EU",
-                              "Samsung S26 Plus 12/256Gb violet EU",
-                              "Samsung S26 Plus 12/256Gb black RU",
-                              "Samsung S26 Plus 12/256Gb white RU",
-                              "Samsung S26 Plus 12/256Gb blue RU",
-                              "Samsung S26 Plus 12/256Gb violet RU"
-  ],
-  "👍🇪🇺🇷🇺S26+ 12/512⚫️": [ "Samsung S26 Plus 12/512Gb black EU",
-                         "Samsung S26 Plus 12/512Gb black RU"
-  ],
-  "👍🇪🇺🇷🇺S26+ 12/512🩵⚪️🟣": [ "Samsung S26 Plus 12/512Gb white EU",
-                           "Samsung S26 Plus 12/512Gb blue EU",
-                           "Samsung S26 Plus 12/512Gb violet EU",
-                           "Samsung S26 Plus 12/512Gb white RU",
-                           "Samsung S26 Plus 12/512Gb blue RU",
-                           "Samsung S26 Plus 12/512Gb violet RU"
-  ],
-  "👍🇷🇺🇪🇺 S26 12/512⚫️🩵⚪️🟣": [ "Samsung S26 12/512Gb black EU",
-                             "Samsung S26 12/512Gb white EU",
-                             "Samsung S26 12/512Gb blue EU",
-                             "Samsung S26 12/512Gb violet EU",
-                             "Samsung S26 12/512Gb black RU",
-                             "Samsung S26 12/512Gb white RU",
-                             "Samsung S26 12/512Gb blue RU",
-                             "Samsung S26 12/512Gb violet RU"
-  ],
-  "💎🇪🇺 Tab A11+ 6/128 5G ⚪️": "Samsung Tab A11 Plus LTE 6/128Gb white EU",
-  "💎🇪🇺 Tab S10 Fe 12/256 Wi-Fi ⚙️": "Samsung Tab S10 FE Wi-Fi 12/256Gb grey EU",
-  "💎🇪🇺 Tab S10 Fe 8/128 Wi-Fi ⚙️": "Samsung Tab S10 FE Wi-Fi 8/128Gb grey EU",
-  "💎🇪🇺 Tab S9 Fe 6/128 5G ⚫️": "Samsung Tab S9 FE LTE 6/128Gb black EU",
-  "💎🇭🇰 Tab S11 Ultra 12/512 5G": "Samsung Tab S11 Ultra LTE 12/512Gb Unknown_color HK",
-  "💎🇷🇺 Tab A11 8/128 5G ⚪️": "Samsung Tab A11 LTE 8/128Gb white RU",
-  "💎🇷🇺 Tab A11 8/128 Wi-Fi ⚙️": "Samsung Tab A11 Wi-Fi 8/128Gb grey RU",
-  "💎🇷🇺 Tab A11+ 8/256 5G ⚪️": "Samsung Tab A11 Plus LTE 8/256Gb white RU",
-  "💎🇷🇺 Tab S10 Fe 8/128 5G ⚙️⚪️": [ "Samsung Tab S10 FE LTE 8/128Gb white RU",
-                                   "Samsung Tab S10 FE LTE 8/128Gb grey RU"
-  ],
-  "📹🇪🇺 Insta 360 Ace Pro 2": "Insta 360 Ace Pro 2 Unknown_color EU",
-  "📹🇪🇺 Insta 360 Go Ultra": "Insta 360 Go Ultra Unknown_color EU",
-  "📹🇪🇺 Insta 360 Go Ultra Creator Bundle": "Insta 360 Go Ultra Unknown_color EU",
-  "🔥🇨🇦 Pixel 10 Pro XL 16/256 ⚫️⚙️": [ "Google Pixel 10 Pro XL 16/256Gb black CA",
-                                      "Google Pixel 10 Pro XL 16/256Gb grey CA"
-  ],
-  "🔥🇪🇺 HONOR Magic 7 Pro 12/512 ⚫️🔵": [ "HONOR Magic 7 Pro 12/512Gb black EU",
-                                       "HONOR Magic 7 Pro 12/512Gb blue EU"
-  ],
-  "🔥🇪🇺 HONOR Magic 8 Lite 8/256⚫️🟢": [ "HONOR Magic 8 Lite 8/256Gb black EU",
-                                      "HONOR Magic 8 Lite 8/256Gb green EU"
-  ],
-  "🔥🇪🇺 HONOR Magic 8 Lite 8/512⚫️🟢": [ "HONOR Magic 8 Lite 8/512Gb black EU",
-                                      "HONOR Magic 8 Lite 8/512Gb green EU"
-  ],
-  "🔥🇪🇺 HONOR Magic 8 Pro 12/512 🟢🟡": [ "HONOR Magic 8 Pro 12/512Gb green EU",
-                                      "HONOR Magic 8 Pro 12/512Gb yellow EU"
-  ],
-  "🔥🇪🇺 HONOR Magic 8 Pro 16/1TB ⚫️": "HONOR Magic 8 Pro 16/1TB black EU",
-  "🔥🇪🇺 HONOR Magic V3 12/512 ⚫️🟤🟢": [ "HONOR Magic V3 12/512Gb black EU",
-                                     "HONOR Magic V3 12/512Gb green EU",
-                                     "HONOR Magic V3 12/512Gb brown EU"
-  ],
-  "🔥🇪🇺 HONOR Magic V5 16/512🟤": "HONOR Magic V5 16/512Gb brown EU",
-  "🔥🇪🇺 Mi Pad 7 12/256⚫️🟢": [ "Xiaomi Mi Pad 7 12/256Gb black EU",
-                             "Xiaomi Mi Pad 7 12/256Gb green EU"
-  ],
-  "🔥🇪🇺 Mi Pad 7 8/256🔵": "Xiaomi Mi Pad 7 8/256Gb blue EU",
-  "🔥🇪🇺 Mi Pad 7 Pro 12/512⚫️": "Xiaomi Mi Pad 7 Pro 12/512Gb black EU",
-  "🔥🇪🇺 Mi Pad 7 Pro 8/256🔵": "Xiaomi Mi Pad 7 Pro 8/256Gb blue EU",
-  "🔥🇪🇺 Poco Pad X1 8/512⚫️🔵": [ "Poco Pad X1 8/512Gb black EU",
-                               "Poco Pad X1 8/512Gb blue EU"
-  ],
-  "🔥🇪🇺 Redmi Pad 2 4/128⚫️🟣🟢": [ "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb black EU",
-                                "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb green EU",
-                                "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb violet EU"
-  ],
-  "🔥🇪🇺 Redmi Pad 2 6/128🟣": "Xiaomi Redmi Pad 2 Wi-Fi 6/128Gb violet EU",
-  "🔥🇪🇺 Планшет HONOR Magic Pad 3 16/512 Wi-Fi ⚙️": "HONOR Magic Pad 3 Wi-Fi 16/512Gb grey EU",
-  "🔥🇪🇺 Планшет HONOR Pad X8b Wi-Fi 4/128 ⚫️": "HONOR Pad X8B Wi-Fi 4/128Gb black EU",
-  "🔥🇪🇺 Планшет HONOR Pad X8b Wi-Fi 4/64 ⚫️": "HONOR Pad X8B Wi-Fi 4/64Gb black EU",
-  "🔥🇪🇺 🇷🇺Mi Pad 8 8/256⚫️🔵": [ "Xiaomi Mi Pad 8 8/256Gb black EU",
-                              "Xiaomi Mi Pad 8 8/256Gb blue EU",
-                              "Xiaomi Mi Pad 8 8/256Gb black RU",
-                              "Xiaomi Mi Pad 8 8/256Gb blue RU"
-  ],
-  "🔥🇷🇺 Mi Pad 8 8/128⚫️🔵🟢": [ "Xiaomi Mi Pad 8 8/128Gb black RU",
-                             "Xiaomi Mi Pad 8 8/128Gb green RU",
-                             "Xiaomi Mi Pad 8 8/128Gb blue RU"
-  ],
-  "🔥🇷🇺 Mi Pad 8 Pro 12/512⚫️": "Xiaomi Mi Pad 8 Pro 12/512Gb black RU",
-  "🔥🇷🇺 Redmi Pad 2 8/256🟢": "Xiaomi Redmi Pad 2 Wi-Fi 8/256Gb green RU",
-  "🔥🇷🇺 Redmi Pad 2 Pro 8/256⚫️": "Xiaomi Redmi Pad 2 Pro Wi-Fi 8/256Gb black RU",
-  "🔥🇷🇺 Планшет Huawei Mate Pad 11.5” дисплей PaperMatte 8/256⚫️🟣": [ "Huawei MatePad 11.5” Wi-Fi 8/256Gb black RU",
-                                                                    "Huawei MatePad 11.5” Wi-Fi 8/256Gb violet RU"
-  ],
-  "🔥🇷🇺 Планшет Huawei Mate Pad 12X 12/256 ⚪️": "Huawei MatePad 12X Wi-Fi 12/256Gb white RU",
-  "🔥🇷🇺 Планшет Huawei Mate Pad Pro 12.2” PaperMatte Wi-Fi 12/512 🟢": "Huawei MatePad Pro 12.2” Wi-Fi 12/512Gb green RU",
-  "🔥🇷🇺 Планшет Huawei Mate Pad Pro 13.2” PaperMatte Wi-Fi 12/512 🟡": "Huawei MatePad Pro 13.2” Wi-Fi 12/512Gb yellow RU",
-  "🔥🇷🇺🇪🇺 Mi Pad 8 Pro 8/256⚫️🔵🟢": [ "Xiaomi Mi Pad 8 Pro 8/256Gb black EU",
-                                   "Xiaomi Mi Pad 8 Pro 8/256Gb green EU",
-                                   "Xiaomi Mi Pad 8 Pro 8/256Gb blue EU",
-                                   "Xiaomi Mi Pad 8 Pro 8/256Gb black RU",
-                                   "Xiaomi Mi Pad 8 Pro 8/256Gb green RU",
-                                   "Xiaomi Mi Pad 8 Pro 8/256Gb blue RU"
-  ]
+  "Watch 8 40” ⚫": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm grey"
+    ]
+  },
+  "Watch 8 44” ⚫": {
+    "parsed_name": [
+      "Samsung Watch 8 44mm grey"
+    ]
+  },
+  "Watch 8 46” Classic ⚪": {
+    "parsed_name": [
+      "Xiaomi Redmi 8 white"
+    ]
+  },
+  "Watch 8 46” Classic ⚫": {
+    "parsed_name": [
+      "Xiaomi Redmi 8 grey"
+    ]
+  },
+  "Watch 8 Ultra 2025 47” LTE 🔵,⚪,⚙/🟠": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 white",
+      "Samsung Watch Ultra 47mm LTE 2025 blue",
+      "Samsung Watch Ultra 47mm LTE 2025 grey",
+      "Samsung Watch Ultra 47mm LTE 2025 orange"
+    ]
+  },
+  "Watch 8 Ultra 2025 47” LTE ⚫": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 grey"
+    ]
+  },
+  "A17 8/256⚫⚙🔵": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb black",
+      "Samsung A17 8/256Gb blue",
+      "Samsung A17 8/256Gb grey"
+    ]
+  },
+  "A26 6/128 ⚫": {
+    "parsed_name": [
+      "Samsung A26 6/128Gb black"
+    ]
+  },
+  "A36 8/128 ⚫": {
+    "parsed_name": [
+      "Samsung A36 8/128Gb black"
+    ]
+  },
+  "A36 8/256⚫⚪": {
+    "parsed_name": [
+      "Samsung A36 8/256Gb black",
+      "Samsung A36 8/256Gb white"
+    ]
+  },
+  "A36 12/256🟢": {
+    "parsed_name": [
+      "Samsung A36 12/256Gb green"
+    ]
+  },
+  "A37 6/128🟣🟢": {
+    "parsed_name": [
+      "Samsung A37 6/128Gb green",
+      "Samsung A37 6/128Gb violet"
+    ]
+  },
+  "A37 8/128⚫⚪🟢": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb black",
+      "Samsung A37 8/128Gb white",
+      "Samsung A37 8/128Gb green"
+    ]
+  },
+  "A37 8/256⚪🟢": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb white",
+      "Samsung A37 8/256Gb green"
+    ]
+  },
+  "A56 8/256⚫💖⚙🟢": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb grey",
+      "Samsung A56 8/256Gb pink",
+      "Samsung A56 8/256Gb green",
+      "Samsung A56 8/256Gb LightGray"
+    ]
+  },
+  "A57 8/128🔵🟣⚙": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb navy",
+      "Samsung A57 8/128Gb grey",
+      "Samsung A57 8/128Gb violet"
+    ]
+  },
+  "A57 8/256 🔵": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb navy"
+    ]
+  },
+  "A57 12/512 🔵❄": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb blue",
+      "Samsung A57 12/512Gb navy"
+    ]
+  },
+  "S25 Fe 8/128⚪": {
+    "parsed_name": [
+      "Samsung S25 FE 8/128Gb white"
+    ]
+  },
+  "S25 Fe 8/256⚫🔵": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb black",
+      "Samsung S25 FE 8/256Gb navy"
+    ]
+  },
+  "S25 12/256🟢⚪": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb silver",
+      "Samsung S25 12/256Gb green"
+    ]
+  },
+  "S25 Edge 12/512⚫": {
+    "parsed_name": [
+      "Samsung S25 Edge 12/512Gb black"
+    ]
+  },
+  "S25 Plus 12/256 🔵": {
+    "parsed_name": [
+      "Samsung S25 Plus 12/256Gb navy"
+    ]
+  },
+  "S25 Ultra 12/256🩵": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb SilverBlue"
+    ]
+  },
+  "S25 Ultra 12/256⚫⚙": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb black",
+      "Samsung S25 Ultra 12/256Gb grey"
+    ]
+  },
+  "S25 Ultra 12/512 ⚪": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/512Gb WhiteSilver"
+    ]
+  },
+  "S25 Ultra 12/1TB ⚫❄": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/1TB black",
+      "Samsung S25 Ultra 12/1TB SilverBlue"
+    ]
+  },
+  "S26 12/256🟣⚪❄": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb white",
+      "Samsung S26 12/256Gb violet",
+      "Samsung S26 12/256Gb blue"
+    ]
+  },
+  "S26+ 12/256⚪❄🟣": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/256Gb white",
+      "Samsung S26 Plus 12/256Gb violet",
+      "Samsung S26 Plus 12/256Gb blue"
+    ]
+  },
+  "S26+ 12/512⚪": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/512Gb white"
+    ]
+  },
+  "S26 Ultra 12/256⚫❄": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb black",
+      "Samsung S26 Ultra 12/256Gb blue"
+    ]
+  },
+  "S26 Ultra 12/512🟣🩵": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb blue",
+      "Samsung S26 Ultra 12/512Gb violet"
+    ]
+  },
+  "Z Flip 7 Fe 8/128⚫": {
+    "parsed_name": [
+      "Samsung Flip 7 FE 8/128Gb black"
+    ]
+  },
+  "Z Flip 7 12/512⚫🔵": {
+    "parsed_name": [
+      "Samsung Flip 7 12/512Gb black",
+      "Samsung Flip 7 12/512Gb blue"
+    ]
+  },
+  "Z Fold 7 12/256 ⚪": {
+    "parsed_name": [
+      "Samsung Fold 7 12/256Gb silver"
+    ]
+  },
+  "Z Fold 7 12/256 🔵": {
+    "parsed_name": [
+      "Samsung Fold 7 12/256Gb blue"
+    ]
+  },
+  "Z Fold 7 12/512 🔵": {
+    "parsed_name": [
+      "Samsung Fold 7 12/512Gb blue"
+    ]
+  },
+  "Galaxy Buds Core ⚫⚪": {
+    "parsed_name": [
+      "Samsung Buds Core black",
+      "Samsung Buds Core white"
+    ]
+  },
+  "Galaxy Buds 3 Fe ⚫⚙": {
+    "parsed_name": [
+      "Samsung Buds 3 FE black",
+      "Samsung Buds 3 FE grey"
+    ]
+  },
+  "Galaxy Buds 3 Pro ⚙": {
+    "parsed_name": [
+      "Samsung Buds 3 Pro silver"
+    ]
+  },
+  "Galaxy Buds 4 ⚫⚪": {
+    "parsed_name": [
+      "Samsung Buds 4 black",
+      "Samsung Buds 4 white"
+    ]
+  },
+  "Galaxy Buds 4 Pro ⚪": {
+    "parsed_name": [
+      "Samsung Buds 4 Pro white"
+    ]
+  },
+  "Tab S10 Fe 12/256 Wi-Fi 🔵⚪": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Wi-Fi 12/256Gb white",
+      "Samsung Tab S10 FE Wi-Fi 12/256Gb blue"
+    ]
+  },
+  "Tab S10 Fe+ 12/256 Wi-Fi 🔵": {
+    "parsed_name": [
+      "Realme 10 12/256Gb blue"
+    ]
+  },
+  "MacMini (M4/16/512)•MU9E3": {
+    "parsed_name": [
+      "Apple iPhone 12 4/16Gb"
+    ]
+  },
+  "MHFJ4💖": {
+    "parsed_name": [
+      "Unknown_manufacturer Unknown_model_name:(MHFJ4) pink"
+    ]
+  },
+  "iPad 11 A16 128 Wi-Fi 🔵": {
+    "parsed_name": [
+      "Apple iPad 11 Wi-Fi 128Gb blue"
+    ]
+  },
+  "iPad 11 A16 128 Wi-Fi ⚪": {
+    "parsed_name": [
+      "Apple iPad 11 Wi-Fi 128Gb white"
+    ]
+  },
+  "iPad 11 A16 128 5G 🔵": {
+    "parsed_name": [
+      "Apple iPad 11 Wi-Fi 5Gb blue"
+    ]
+  },
+  "iPad 11 A16 256 Wi-Fi 🔵⚪💖🟡": {
+    "parsed_name": [
+      "Apple iPad 11 Wi-Fi 256Gb white",
+      "Apple iPad 11 Wi-Fi 256Gb pink",
+      "Apple iPad 11 Wi-Fi 256Gb blue",
+      "Apple iPad 11 Wi-Fi 256Gb gold"
+    ]
+  },
+  "iPad Air 6 13 M2 1TB 5G 🟣": {
+    "parsed_name": [
+      "Apple iPad Air 6 13” LTE 1TB violet"
+    ]
+  },
+  "iPad Air 8 11 256 Wi-Fi⚫🔵": {
+    "parsed_name": [
+      "Apple iPad Air 8 11” Wi-Fi 256Gb black",
+      "Apple iPad Air 8 11” Wi-Fi 256Gb blue"
+    ]
+  },
+  "iPad Pro 11 M4 256 5G ⚫": {
+    "parsed_name": [
+      "Poco Pad 12.1” Wi-Fi 5Gb black"
+    ]
+  },
+  "iPad Pro 11 M4 512 5G ⚫⚪": {
+    "parsed_name": [
+      "Poco Pad 12.1” Wi-Fi 5Gb black",
+      "Poco Pad 12.1” Wi-Fi 5Gb white"
+    ]
+  },
+  "iPad Pro 11 M4 1TB Wi-Fi ⚫": {
+    "parsed_name": [
+      "Apple iPad Pro 11” M4 Wi-Fi 1TB black"
+    ]
+  },
+  "iPad Pro 11 M4 1TB 5G ⚪": {
+    "parsed_name": [
+      "Apple iPad Pro 11” M4 LTE 1TB white"
+    ]
+  },
+  "Se 2 40” ⭐ sl": {
+    "parsed_name": [
+      "Apple Watch SE2 40mm gold"
+    ]
+  },
+  "Se 2 44” ⚫ ,": {
+    "parsed_name": [
+      "Apple Watch SE2 44mm black"
+    ]
+  },
+  "Se 2 44” ⚫ (Sim)": {
+    "parsed_name": [
+      "Apple Watch SE2 44mm black"
+    ]
+  },
+  "Se 3 40” ⚫": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2025 black"
+    ]
+  },
+  "Se 3 40” ⭐": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2025 gold"
+    ]
+  },
+  "Se 3 44” ⭐": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2025 gold"
+    ]
+  },
+  "Se 3 44” ⚫": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2025 black"
+    ]
+  },
+  "S11 42” ⚫⚙💖 ,": {
+    "parsed_name": [
+      "Apple Watch S11 42mm black",
+      "Apple Watch S11 42mm RoseGold",
+      "Apple Watch S11 42mm gray"
+    ]
+  },
+  "S11 42” ⚪ ,": {
+    "parsed_name": [
+      "Apple Watch S11 42mm silver"
+    ]
+  },
+  "S11 46” ⚫💖": {
+    "parsed_name": [
+      "Apple Watch S11 46mm black",
+      "Apple Watch S11 46mm RoseGold"
+    ]
+  },
+  "Ultra 3 49” Black Ocean Band": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Black Ocean Band"
+    ]
+  },
+  "Ultra 3 49” Black Ti Black": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Black Ti Black"
+    ]
+  },
+  "Ultra 3 49” Black Milanese": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm"
+    ]
+  },
+  "EarPods Lightning": {
+    "parsed_name": [
+      "Apple EarPods Lightning"
+    ]
+  },
+  "AirPods 4": {
+    "parsed_name": [
+      "Apple AirPods 4"
+    ]
+  },
+  "AirPods 4 ANC": {
+    "parsed_name": [
+      "Apple AirPods 4 ANC"
+    ]
+  },
+  "AirPods Pro 2": {
+    "parsed_name": [
+      "Apple AirPods Pro 2 Type-C"
+    ]
+  },
+  "AirPods Pro 3": {
+    "parsed_name": [
+      "Apple AirPods Pro 3 Type-C"
+    ]
+  },
+  "AirPods Max 2 ⚫": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 black"
+    ]
+  },
+  "AirPods Max 2 (2026) ⚫🟣🔵⭐🟠": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 black",
+      "Apple AirPods Max 2 2026 blue",
+      "Apple AirPods Max 2 2026 violet",
+      "Apple AirPods Max 2 2026 gold",
+      "Apple AirPods Max 2 2026 orange"
+    ]
+  },
+  "14 128🟡": {
+    "parsed_name": [
+      "Apple iPhone 14 128Gb yellow"
+    ]
+  },
+  "14 256🔴": {
+    "parsed_name": [
+      "Apple iPhone 14 256Gb red"
+    ]
+  },
+  "14 256⚫": {
+    "parsed_name": [
+      "Apple iPhone 14 256Gb black"
+    ]
+  },
+  "14 512🟡": {
+    "parsed_name": [
+      "Apple iPhone 14 512Gb yellow"
+    ]
+  },
+  "14 512⚫": {
+    "parsed_name": [
+      "Apple iPhone 14 512Gb black"
+    ]
+  },
+  "15 128⚫": {
+    "parsed_name": [
+      "Apple iPhone 15 128Gb black"
+    ]
+  },
+  "15 Plus 512🔵": {
+    "parsed_name": [
+      "Apple iPhone 15 Plus 512Gb blue"
+    ]
+  },
+  "16 128🔵": {
+    "parsed_name": [
+      "Apple iPhone 16 128Gb blue"
+    ]
+  },
+  "16 256💖": {
+    "parsed_name": [
+      "Apple iPhone 16 256Gb pink"
+    ]
+  },
+  "16 Plus 128💖": {
+    "parsed_name": [
+      "Apple iPhone 16 Plus 128Gb pink"
+    ]
+  },
+  "16 Plus 256🔵": {
+    "parsed_name": [
+      "Apple iPhone 16 Plus 256Gb blue"
+    ]
+  },
+  "16 Pro 128 ⚪": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro 128Gb white"
+    ]
+  },
+  "16 Pro 128 🟠": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro 128Gb Desert"
+    ]
+  },
+  "16 Pro 1TB ⚪": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro 1TB white"
+    ]
+  },
+  "16 Pro Max 256🟠": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro Max 256Gb Desert"
+    ]
+  },
+  "16 Pro Max 512🟠": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro Max 512Gb Desert"
+    ]
+  },
+  "17e 256 ⚫⚪💖": {
+    "parsed_name": [
+      "Apple iPhone 17E 256Gb black",
+      "Apple iPhone 17E 256Gb white",
+      "Apple iPhone 17E 256Gb pink"
+    ]
+  },
+  "17 256⚫🔵⚪🟢🟣": {
+    "parsed_name": [
+      "Apple iPhone 17 256Gb black",
+      "Apple iPhone 17 256Gb white",
+      "Apple iPhone 17 256Gb Sage",
+      "Apple iPhone 17 256Gb blue",
+      "Apple iPhone 17 256Gb violet"
+    ]
+  },
+  "17 Air 256🔵": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 256Gb blue"
+    ]
+  },
+  "17 Air 256🟡": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 256Gb yellow"
+    ]
+  },
+  "17 Air 256⚫⚪": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 256Gb black",
+      "Apple iPhone 17 Air 256Gb white"
+    ]
+  },
+  "17 Air 512🟡": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 512Gb yellow"
+    ]
+  },
+  "17 Air 1TB🔵": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 1TB blue"
+    ]
+  },
+  "17 Pro 256🟠": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 256Gb orange"
+    ]
+  },
+  "17 Pro 256🔵": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 256Gb blue"
+    ]
+  },
+  "17 Pro 256⚪": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 256Gb silver"
+    ]
+  },
+  "17 Pro 512🟠": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 512Gb orange"
+    ]
+  },
+  "17 Pro 512🔵": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 512Gb blue"
+    ]
+  },
+  "17 Pro 512⚪": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 512Gb silver"
+    ]
+  },
+  "17 Pro 1TB🔵⚪🟠": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 1TB silver",
+      "Apple iPhone 17 Pro 1TB blue",
+      "Apple iPhone 17 Pro 1TB orange"
+    ]
+  },
+  "17 Pro Max 256🟠": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 256Gb orange"
+    ]
+  },
+  "17 Pro Max 256🔵": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 256Gb blue"
+    ]
+  },
+  "17 Pro Max 512🔵🟠": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 512Gb blue",
+      "Apple iPhone 17 Pro Max 512Gb orange"
+    ]
+  },
+  "17 Pro Max 512⚪": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 512Gb silver"
+    ]
+  },
+  "17 Pro Max 1TB ⚪": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 1TB silver"
+    ]
+  },
+  "17 Pro Max 2TB🟠": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 2TB orange"
+    ]
+  },
+  "17 Pro Max 2TB🔵⚪": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 2TB silver",
+      "Apple iPhone 17 Pro Max 2TB blue"
+    ]
+  },
+  "HONOR 400 8/512⚫🟡": {
+    "parsed_name": [
+      "HONOR 400 8/512Gb black",
+      "HONOR 400 8/512Gb gold"
+    ]
+  },
+  "HONOR 400 Pro 12/512⚫": {
+    "parsed_name": [
+      "HONOR 400 Pro 12/512Gb black"
+    ]
+  },
+  "HONOR 600 Lite 8/256 ⚫⚙": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb black",
+      "HONOR 600 Lite 8/256Gb grey"
+    ]
+  },
+  "HONOR Magic 8 Lite 8/256⚫🟢": {
+    "parsed_name": [
+      "HONOR Magic 8 Lite 8/256Gb black",
+      "HONOR Magic 8 Lite 8/256Gb green"
+    ]
+  },
+  "HONOR Magic 8 Lite 8/512⚫": {
+    "parsed_name": [
+      "HONOR Magic 8 Lite 8/512Gb black"
+    ]
+  },
+  "HONOR Magic 8 Pro 12/512⚫🟡❄": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 12/512Gb black",
+      "HONOR Magic 8 Pro 12/512Gb gold",
+      "HONOR Magic 8 Pro 12/512Gb blue"
+    ]
+  },
+  "HONOR Magic V3 12/512⚫🤎💚": {
+    "parsed_name": [
+      "HONOR Magic V3 12/512Gb black",
+      "HONOR Magic V3 12/512Gb brown",
+      "HONOR Magic V3 12/512Gb green"
+    ]
+  },
+  "HONOR Magic V5 16/512⚫": {
+    "parsed_name": [
+      "HONOR Magic V5 16/512Gb black"
+    ]
+  },
+  "Huawei Pura 80 12/256⚪🟡": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb white",
+      "Huawei Pura 80 12/256Gb gold"
+    ]
+  },
+  "Huawei Mate 70 Pro 12/512 ⚫🟢": {
+    "parsed_name": [
+      "Huawei Mate 70 Pro 12/512Gb black",
+      "Huawei Mate 70 Pro 12/512Gb green"
+    ]
+  },
+  "Huawei Mate 80 Pro 16/512🟢🟡": {
+    "parsed_name": [
+      "Huawei Mate 80 Pro 16/512Gb green",
+      "Huawei Mate 80 Pro 16/512Gb gold"
+    ]
+  },
+  "HONOR Pad X8b Wi-Fi 4/64 ⚫": {
+    "parsed_name": [
+      "HONOR Pad X8B Wi-Fi 4/64Gb grey"
+    ]
+  },
+  "HONOR Pad X8b Wi-Fi 4/128 ⚫": {
+    "parsed_name": [
+      "HONOR Pad X8B Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "HONOR Pad X8b Wi-Fi 6/256 ⚫": {
+    "parsed_name": [
+      "HONOR Pad X8B Wi-Fi 6/256Gb grey"
+    ]
+  },
+  "HONOR Magic Pad 4 Wi-Fi 16/512 ⚫": {
+    "parsed_name": [
+      "HONOR Magic Pad 4 Wi-Fi 16/512Gb black"
+    ]
+  },
+  "Huawei Mate Pad SE 11 4/128 Wi-Fi ⚫": {
+    "parsed_name": [
+      "Huawei MatePad SE 11” Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "Huawei Mate Pad 11.5” 8/128⚙(с клавиатурой)": {
+    "parsed_name": [
+      "Huawei MatePad 11.5” (С клавиатурой) Wi-Fi 8/128Gb grey"
+    ]
+  },
+  "Huawei Mate Pad 11.5” 8/256 Wi-Fi ⚫": {
+    "parsed_name": [
+      "Huawei MatePad 11.5” Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "Huawei Mate Pad 11.5” 8/256 Wi-Fi ⚫(с клавиатурой)": {
+    "parsed_name": [
+      "Huawei MatePad 11.5” (С клавиатурой) Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "Huawei Mate Pad 11.5S 12/256⚫(с клавиатурой)": {
+    "parsed_name": [
+      "Huawei MatePad 11.5S (C клавиатурой) Wi-Fi 12/256Gb grey"
+    ]
+  },
+  "Huawei Watch Band 10 💖": {
+    "parsed_name": [
+      "Huawei Watch Band 10 pink"
+    ]
+  },
+  "Huawei Watch GT5 Pro 46” ⚫": {
+    "parsed_name": [
+      "Huawei Watch GT 5 Pro 46mm black"
+    ]
+  },
+  "Huawei Watch GT6 46” ⚫🟢": {
+    "parsed_name": [
+      "Huawei Watch GT 6 46mm black",
+      "Huawei Watch GT 6 46mm green"
+    ]
+  },
+  "OnePlus Pad Go2 8/256⚫": {
+    "parsed_name": [
+      "OnePlus Pad Go2 Wi-Fi 8/256Gb black"
+    ]
+  },
+  "OnePlus Pad 2 16/512 Wi-Fi ⚫🟢": {
+    "parsed_name": [
+      "OnePlus Pad 2 Wi-Fi 16/512Gb black",
+      "OnePlus Pad 2 Wi-Fi 16/512Gb green"
+    ]
+  },
+  "OnePlus Pad 4 12/512 Wi-Fi 🤎💚": {
+    "parsed_name": [
+      "OnePlus Pad 4 Wi-Fi 12/512Gb brown",
+      "OnePlus Pad 4 Wi-Fi 12/512Gb green"
+    ]
+  },
+  "OnePlus Buds Nord 4 Pro ⚫⚙": {
+    "parsed_name": [
+      "OnePlus Buds Nord 4 Pro black",
+      "OnePlus Buds Nord 4 Pro grey"
+    ]
+  },
+  "OnePlus Buds 4 🟢": {
+    "parsed_name": [
+      "OnePlus Buds 4 green"
+    ]
+  },
+  "OnePlus Buds 3 Pro ⚫": {
+    "parsed_name": [
+      "OnePlus Buds 3 Pro black"
+    ]
+  },
+  "OnePlus Watch 3 43 Silver Steel": {
+    "parsed_name": [
+      "OnePlus Watch 3 43”"
+    ]
+  },
+  "Pixel 6a 6/128🟢": {
+    "parsed_name": [
+      "Google Pixel 6A 6/128Gb green"
+    ]
+  },
+  "Pixel 10a 8/256⚫🟣🟢": {
+    "parsed_name": [
+      "Google Pixel 10a 8/256Gb black",
+      "Google Pixel 10a 8/256Gb green",
+      "Google Pixel 10a 8/256Gb violet"
+    ]
+  },
+  "Pixel 10 12/128⚫🩵": {
+    "parsed_name": [
+      "Google Pixel 10 12/128Gb black",
+      "Google Pixel 10 12/128Gb blue"
+    ]
+  },
+  "Pixel 10 Pro XL 16/256⚫🔵": {
+    "parsed_name": [
+      "Google Pixel 10 Pro XL 16/256Gb black",
+      "Google Pixel 10 Pro XL 16/256Gb blue"
+    ]
+  },
+  "Pixel Watch 4 41” 🟠": {
+    "parsed_name": [
+      "Google Pixel Watch 4 41” orange"
+    ]
+  },
+  "Realme C100i 4/128⚫🟣": {
+    "parsed_name": [
+      "Realme C100i 4/128Gb black",
+      "Realme C100i 4/128Gb violet"
+    ]
+  },
+  "Realme C100X 4/256🔵⚪": {
+    "parsed_name": [
+      "Realme C100X 4/256Gb white",
+      "Realme C100X 4/256Gb blue"
+    ]
+  },
+  "Realme GT7T 12/512⚫🔵": {
+    "parsed_name": [
+      "Realme GT7T 12/512Gb black",
+      "Realme GT7T 12/512Gb blue"
+    ]
+  },
+  "Realme GT8 Pro 12/256 🔵": {
+    "parsed_name": [
+      "Realme GT8 Pro 12/256Gb blue"
+    ]
+  },
+  "Realme 16 Pro+ 5G 12/512 ⚫": {
+    "parsed_name": [
+      "Realme 16 Pro Plus 12/512Gb black"
+    ]
+  },
+  "Insta 360 Ace Pro 2 Dual Battery": {
+    "parsed_name": [
+      "Insta 360 Ace Pro 2"
+    ]
+  },
+  "Insta 360 Go Ultra ⚫⚪": {
+    "parsed_name": [
+      "Insta 360 Go Ultra black",
+      "Insta 360 Go Ultra white"
+    ]
+  },
+  "Insta 360 Go Ultra Creator Bundle": {
+    "parsed_name": [
+      "Insta 360 Go Ultra"
+    ]
+  },
+  "Xiaomi Watch S5 46” ⚫⚪": {
+    "parsed_name": [
+      "Xiaomi Watch S5 46” black",
+      "Xiaomi Watch S5 46” silver"
+    ]
+  },
+  "15C 4/128🟢🟡": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/128Gb green",
+      "Xiaomi Redmi 15C 4/128Gb orange"
+    ]
+  },
+  "15C 4/256🟢": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/256Gb green"
+    ]
+  },
+  "POCO C85 6/128 🟢🟣": {
+    "parsed_name": [
+      "Poco C85 6/128Gb green",
+      "Poco C85 6/128Gb violet"
+    ]
+  },
+  "POCO M8 Pro 12/512⚫⚪🟢": {
+    "parsed_name": [
+      "Poco M8 Pro 12/512Gb black",
+      "Poco M8 Pro 12/512Gb silver",
+      "Poco M8 Pro 12/512Gb green"
+    ]
+  },
+  "POCO X7 12/512🟢⚪": {
+    "parsed_name": [
+      "Poco X7 12/512Gb silver",
+      "Poco X7 12/512Gb green"
+    ]
+  },
+  "POCO X7 Pro 12/512 🟡🟢": {
+    "parsed_name": [
+      "Poco X7 Pro 12/512Gb green",
+      "Poco X7 Pro 12/512Gb gold"
+    ]
+  },
+  "POCO X8 Pro 8/256⚪": {
+    "parsed_name": [
+      "Poco X8 Pro 8/256Gb white"
+    ]
+  },
+  "POCO X8 Pro 8/512🟢⚪": {
+    "parsed_name": [
+      "Poco X8 Pro 8/512Gb white",
+      "Poco X8 Pro 8/512Gb green"
+    ]
+  },
+  "POCO F6 Pro 12/512⚫": {
+    "parsed_name": [
+      "Poco F6 Pro 12/512Gb black"
+    ]
+  },
+  "POCO F8 Pro 12/256⚫": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb black"
+    ]
+  },
+  "POCO F8 Pro 12/512 🔵": {
+    "parsed_name": [
+      "Poco F8 Pro 12/512Gb blue"
+    ]
+  },
+  "Note 14 6/128🟢": {
+    "parsed_name": [
+      "Xiaomi Note 14 6/128Gb green"
+    ]
+  },
+  "Note 14 Pro+ 12/512 5G 🟡": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 5G 12/512Gb gold"
+    ]
+  },
+  "Note 15 6/128⚫": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb black"
+    ]
+  },
+  "Note 15 8/256🔵": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb blue"
+    ]
+  },
+  "Note 15 Pro 8/256⚫": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb black"
+    ]
+  },
+  "Mi 15T 12/512🟡⚙": {
+    "parsed_name": [
+      "Xiaomi Mi 15T 12/512Gb grey",
+      "Xiaomi Mi 15T 12/512Gb gold"
+    ]
+  },
+  "Mi 15T Pro 12/256⚫": {
+    "parsed_name": [
+      "Xiaomi Mi 15T Pro 12/256Gb black"
+    ]
+  },
+  "Mi 15T Pro 12/512⚫🟡": {
+    "parsed_name": [
+      "Xiaomi Mi 15T Pro 12/512Gb black",
+      "Xiaomi Mi 15T Pro 12/512Gb gold"
+    ]
+  },
+  "Mi 15 12/256 ⚫⚪": {
+    "parsed_name": [
+      "Xiaomi Mi 15 12/256Gb black",
+      "Xiaomi Mi 15 12/256Gb white"
+    ]
+  },
+  "Mi 17T Pro 12/256 ⚫🔵": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb black",
+      "Xiaomi Mi 17T Pro 12/256Gb blue"
+    ]
+  },
+  "Mi 17T Pro 12/512 ⚫": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "POCO Pad M1 8/256⚫": {
+    "parsed_name": [
+      "Poco Pad M1 Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "POCO Pad X1 8/512⚫": {
+    "parsed_name": [
+      "Poco Pad X1 Wi-Fi 8/512Gb grey"
+    ]
+  },
+  "Mi Pad 8 8/128⚫🔵🟢": {
+    "parsed_name": [
+      "Xiaomi Pad 8 Wi-Fi 8/128Gb grey",
+      "Xiaomi Pad 8 Wi-Fi 8/128Gb green",
+      "Xiaomi Pad 8 Wi-Fi 8/128Gb blue"
+    ]
+  },
+  "Mi Pad 8 Pro 8/256⚫🔵🟢": {
+    "parsed_name": [
+      "Xiaomi Pad 8 Pro Wi-Fi 8/256Gb grey",
+      "Xiaomi Pad 8 Pro Wi-Fi 8/256Gb green",
+      "Xiaomi Pad 8 Pro Wi-Fi 8/256Gb blue"
+    ]
+  },
+  "Яндекс Станция Мини 3 ⚫👗🟣": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 С Часами Чёрный",
+      "Яндекс Станция Мини 3 С Часами Фиолетовый",
+      "Яндекс Станция Мини 3 С Часами Зелёный"
+    ]
+  },
+  "Яндекс Станция Стрит ⚫🟣🟢🟠": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Чёрный",
+      "Яндекс Станция Стрит Зелёный",
+      "Яндекс Станция Стрит Фиолетовый",
+      "Яндекс Станция Стрит Оранжевый"
+    ]
+  },
+  "Яндекс Станция Мини 3 Pro ⚫🔵": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Про Чёрный",
+      "Яндекс Станция Мини 3 Про Синий"
+    ]
+  },
+  "Яндекс Станция Миди 🟢🟠": {
+    "parsed_name": [
+      "Яндекс Станция Миди Зелёный",
+      "Яндекс Станция Миди Оранжевый"
+    ]
+  },
+  "Яндекс Станция Миди ⚙💖": {
+    "parsed_name": [
+      "Яндекс Станция Миди Малиновый",
+      "Яндекс Станция Миди Серый"
+    ]
+  },
+  "Яндекс Станция 3 ⚫": {
+    "parsed_name": [
+      "Яндекс Станция 3 Чёрный"
+    ]
+  },
+  "Яндекс Станция Макс Zigbee ⚫⚪🟢": {
+    "parsed_name": [
+      "Яндекс Станция Макс Чёрный",
+      "Яндекс Станция Макс Бежевый",
+      "Яндекс Станция Макс Зелёный"
+    ]
+  },
+  "Яндекс Станция Макс Дуо ⚫🟢🔴": {
+    "parsed_name": [
+      "Яндекс Станция Дуо Макс Чёрный",
+      "Яндекс Станция Дуо Макс Зелёный",
+      "Яндекс Станция Дуо Макс Красный"
+    ]
+  }
 }

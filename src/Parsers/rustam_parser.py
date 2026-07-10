@@ -14,12 +14,18 @@ class RustamParser(BaseParser, ABC):
 
     # Константы для пропуска позиций
     SKIP_PATTERNS = ['Проблема с экраном', 'Уценка', 'Power Adapter', 'AirPods 4 Active Noise Cancellation',
-                     'Al Black ', 'Al Light Blush', ' Al Pur Fog']
+                     '◾', 'Dyson', 'СРО', 'ASIS', 'MacBook', 'Google',
+                     'Ray-Ban', 'USB-C to USB-C 1m', 'USB-C Cable']
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['▫', '️']
+    EXCLUDED_PATTERNS = ['Al Black', 'Al Pur Fog', 'Al Light Blush', ' SB ', 'S/M']
 
-    def remove_price(self, line: str) -> tuple[str, int]:
+    CHANGE_COLOR = {'Z Flip7': {'JetBlack': 'Black'},
+                    'Watch S11': {'JetBlack': 'Black'}
+                    }
+
+    def extract_price(self, line: str) -> tuple[str, int]:
         """
         Извлекает цену из строки с товаром.
         Цена: число с возможными пробелами внутри (например, 38 500) и опциональным ₽
@@ -44,7 +50,6 @@ class RustamParser(BaseParser, ABC):
         line_without_price = re.sub(r'\s+', ' ', line_without_price)
         line_without_price = line_without_price.rstrip('-–').strip()
 
-        print(f'{line_without_price} | {price}')
         return (line_without_price, price)
 
     def line_validation(self, line) -> bool:
@@ -52,43 +57,30 @@ class RustamParser(BaseParser, ABC):
         if any(pattern in line for pattern in self.SKIP_PATTERNS):
             return False
 
-        if '–' not in line:
+        if '–' not in line and '—' not in line:
             return False
 
         # Отсеиваем eSim строки, которые не '17 Air'
         if ('eSIM'.lower() in line.lower()) and \
                 ('17 Air'.lower().replace(' ', '') not in line.lower().replace(' ', '')):
             return False
+
+        if '2sim' in line.lower().replace(' ', '') and '16pro' not in line.lower().replace(' ', ''):
+            return False
+
         return True
 
     def line_cleaner(self, line) -> str:
         """Очистка строки от мусора"""
-        result = line
+        pattern = r'\[.*?\].*?: '
+        result = re.sub(pattern, '', line)
+
         for emoji in self.EXCLUDED_EMOJIS:
             result = result.replace(emoji, '')
+
+        for pattern in self.EXCLUDED_PATTERNS:
+            result = result.replace(pattern, '')
         return result
-
-    def line_parser(self, line):
-        """Генератор комбинаций региона и цвета для позиции"""
-        # Сбор всех регионов позиции
-        line, flags = self.determine_regions(line, self.EMOJI_TO_COUNTRY)
-
-        # Выделение цвета/цветов позиции
-        line, color = self.determine_color(line, self.COLOR)
-
-        model_part, price_part = line.rsplit('–', 1)
-        price_digits = re.sub(r'\D', '', price_part)
-        price_int = int(price_digits)
-        model = ' '.join(model_part.split()).strip()
-        model, memory = self.extract_memory(model)
-
-        if flags:
-            for flag in flags:
-                if not memory:
-                    memory = None
-                yield [model, memory, color, flag, price_int]
-        else:
-            yield [model, memory, color, flags, price_int]
 
 
 raw_data_path = '../Raw_Data/Рустам.txt'

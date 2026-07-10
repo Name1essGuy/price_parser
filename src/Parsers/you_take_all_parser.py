@@ -1,10 +1,8 @@
-# TODO Сделать создание словаря для YouTakeAll
-#  Склеивать строки перед добавлением в словарь?
-
 from abc import ABC
 from base_parser import BaseParser
 import variables
 import re
+from typing import Dict
 
 
 class YouTakeAllParser(BaseParser, ABC):
@@ -16,11 +14,17 @@ class YouTakeAllParser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['Roborock', 'Dreame', 'Vivo', 'Vacuum', 'Power Adapter', 'Intel Core', 'мятая коробка']
+    SKIP_PATTERNS = ['Roborock', 'Dreame', 'Vivo', 'Vacuum', 'Power Adapter', 'Intel Core', 'мятая коробка',
+                     'Цены на Все товары', 'сплит', 'Ring', 'DJI', 'Sony', 'Fujifilm', 'Iron Man edition', 'Power Bank',
+                     'Galaxy Book', 'Hero', ' Asis ', ' CPO ']
+
+    CHANGE_COLOR = {'A17 ': {'LightBlue': 'blue'},
+                    'S25 FE ': {'JetBlack': 'black'},
+                    'Flip7 ': {'JetBlack': 'black'}}
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['•']
-    EXCLUDED_SUBSTRINGS = ['От 1 шт - ', 'SM-L705F']
+    EXCLUDED_SUBSTRINGS = ['От 1 шт ', 'SM-L705F']
 
     def line_validation(self, line) -> bool:
         if line == '':
@@ -32,126 +36,123 @@ class YouTakeAllParser(BaseParser, ABC):
             return False
         return True
 
+    def skip_positions_check(self, line) -> bool:
+        if any(skip_pattern.lower() in line.lower() for skip_pattern in self.SKIP_PATTERNS):
+            return False
+        return True
+
     def line_cleaner(self, line) -> str:
-        clean_line = line
+        pattern = r'\[.*?\].*?: '
+        result = re.sub(pattern, '', line)
+
         if '•' in line:
             for region in self.EMOJI_TO_COUNTRY.keys():
-                clean_line = clean_line.replace(region, '').strip()
+                result = result.replace(region, '').strip()
             for emoji in self.EXCLUDED_EMOJIS:
-                clean_line = clean_line.replace(emoji, '').strip()
+                result = result.replace(emoji, '').strip()
             for substring in self.EXCLUDED_SUBSTRINGS:
-                clean_line = clean_line.replace(substring, '').strip()
+                result = result.replace(substring, '').strip()
         else:
             for substring in self.EXCLUDED_SUBSTRINGS:
-                clean_line = clean_line.replace(substring, '').strip()
-            clean_line = clean_line.replace(' ', '')
-        return clean_line
+                result = result.replace(substring, '').strip()
+            result = result.replace(' ', '')
+        return result
 
-    def line_parser(self, line):
-        pass
-
-    def remove_price(self, line: str) -> tuple[str, int]:
+    def extract_price(self, line: str) -> tuple[str, int]:
         """
-        Извлекает цену из строки с ценой (например, '-3000' или '3000').
-        Возвращает (строка_без_цены, цена)
+        Извлекает цену из строки и возвращает строку без цены и цену.
+
+        Args:
+            line: Строка вида "Название товара 🇷🇺-1400"
+
+        Returns:
+            tuple: (название_без_цены, цена)
         """
-        # Удаляем возможный дефис или пробелы
-        line = line.strip()
+        # Ищем последний дефис, перед которым стоит флаг 🇷🇺
+        # Или просто ищем последний дефис в строке
+        if '-' in line:
+            # Разделяем по последнему дефису
+            parts = line.rsplit('-', 1)
+            if len(parts) == 2:
+                name = parts[0].strip()
+                price = int(parts[1])
+                return name, price
 
-        # Ищем число в конце строки
-        match = re.search(r'(\d[\d\s]*\d|\d)$', line)
-        if not match:
-            raise ValueError(f"Не удалось найти цену в строке: {line}")
-        price_str = match.group(1).replace(' ', '')
-        price = int(price_str)
+        # Если дефиса нет, возвращаем исходную строку и цену 0
+        return line.strip(), 0
 
-        # Удаляем цену из строки
-        line_without_price = line[:match.start()].strip()
-        return line_without_price, price
-
-    def parse(self) -> list[list[str | int]]:
-        self.parsed_data = []
+    def parse(self) -> Dict:
+        self.parsed_data = {}
         new_positions_json_data = {}
-        skip_flag = False
-        raw_model_line = None  # исходная строка модели (с •)
-        current_region = None  # регион из модели
-        current_color = None
-        current_memory = None
-        current_model = None
+        full_item = None
+        name_part = None
 
         for item in self.raw_data:
-            if not self.line_validation(item):
-                continue
+            if self.line_validation(item):
 
-            if '•' in item:
-                # --- Строка с моделью ---
-                if any(pattern in item for pattern in self.SKIP_PATTERNS):
-                    skip_flag = True
-                else:
-                    skip_flag = False
+                # Конкатенация названия и цены
+                if 'от 1 шт' not in item.lower():
+                    name_part = self.line_cleaner(item)
+                elif name_part and 'от 1 шт' in item.lower():
+                    full_item = f'{name_part} {self.line_cleaner(item)}'
+                    name_part = None
 
-                if not skip_flag:
-                    # Сохраняем исходную строку как ключ (без изменений)
-                    raw_model_line = item.strip()
+                if full_item and self.skip_positions_check(full_item):
+                    raw_string, item_price = self.extract_price(full_item)
+                    full_item = None
+                    raw_item_name, item_regions = self.extract_regions(raw_string,
+                                                                       self.EMOJI_TO_COUNTRY)  # Экстракция регионов
+                    is_approved = self.check_approved_position(raw_item_name)  # Проверка по одобренному словарю
+                    # Совпадение с одобренной позицией
+                    if is_approved:
+                        for _ in is_approved['parsed_name']:
+                            approved_item_name = _
+                            if approved_item_name not in self.parsed_data:
+                                self.parsed_data[approved_item_name] = {"content": {}}
 
-                    # Извлекаем регион из этой же строки (до очистки)
-                    temp_line, regions = self.determine_regions(item, self.EMOJI_TO_COUNTRY)
-                    current_region = regions[0] if regions else ''
+                            content = self.parsed_data[approved_item_name]["content"]
 
-                    # Очищаем от мусора и извлекаем цвет, модель, память
-                    clean_line = self.line_cleaner(item)
-                    redacted_model, color = self.determine_color(clean_line, variables.COLORS)
-                    model, memory = self.extract_memory(redacted_model)
-                    current_color = color
-                    current_memory = memory
-                    current_model = model
+                            if item_regions:
+                                for region in item_regions:
+                                    if region not in content or item_price < content[region]:
+                                        content[region] = item_price
+                            else:
+                                if item_regions not in content or item_price < content[item_regions]:
+                                    content[item_regions] = item_price
 
-            elif not skip_flag and raw_model_line is not None:
-                # --- Строка с ценой ---
-                # Проверяем, что это действительно строка с ценой (содержит цифры и "От 1 шт")
-                if not any(c.isdigit() for c in item) or 'От 1 шт' not in item:
-                    continue
-
-                price_line, price = self.remove_price(item)
-
-                # Если регион не найден в модели, пробуем извлечь из строки с ценой (как fallback)
-                if not current_region:
-                    temp_line, regions = self.determine_regions(item, self.EMOJI_TO_COUNTRY)
-                    current_region = regions[0] if regions else ''
-
-                # Стандартизируем производителя и модель
-                manufacturer, standardized_model = self.standardize_model_name(current_model, current_memory)
-
-                # Формируем стандартизированное имя (без цены)
-                standardized_name = self.csv_list_crafter(
-                    manufacturer,
-                    standardized_model,
-                    current_memory,
-                    current_color,
-                    current_region,
-                    price
-                )[0]
-
-                # --- Сохранение в JSON с накоплением для одного ключа ---
-                key = raw_model_line  # используем исходную строку модели как ключ
-
-                if key not in new_positions_json_data:
-                    new_positions_json_data[key] = standardized_name
-                else:
-                    existing = new_positions_json_data[key]
-                    if isinstance(existing, list):
-                        if standardized_name not in existing:
-                            existing.append(standardized_name)
+                    # Позиция не найдена в одобренных
                     else:
-                        if existing != standardized_name:
-                            new_positions_json_data[key] = [existing, standardized_name]
+                        # Разбивка позиции на оставшиеся части
+                        for model, memory, color, region, price in self.line_parser(raw_item_name, item_regions,
+                                                                                    item_price):
+                            manufacturer, model = self.standardize_model_name(model, memory)
+                            parsed_item_name, parsed_item_region, parsed_item_price = self.data_crafter(manufacturer,
+                                                                                                        model, memory,
+                                                                                                        color, region,
+                                                                                                        price)
 
-                # --- Добавление в CSV (всегда добавляем) ---
-                self.parsed_data.append([standardized_name, price])
+                            # Если товара нет — создаём
+                            if parsed_item_name not in self.parsed_data:
+                                self.parsed_data[parsed_item_name] = {"content": {}}
 
+                            # Работаем с content
+                            content = self.parsed_data[parsed_item_name]["content"]
+
+                            # Если региона нет или цена меньше — добавляем/обновляем
+                            if parsed_item_region not in content or parsed_item_price < content[parsed_item_region]:
+                                content[parsed_item_region] = parsed_item_price
+
+                            if raw_item_name not in new_positions_json_data:
+                                new_positions_json_data[raw_item_name] = {"parsed_name": [parsed_item_name]}
+                            elif parsed_item_name not in new_positions_json_data[raw_item_name]["parsed_name"]:
+                                new_positions_json_data[raw_item_name]["parsed_name"].append(parsed_item_name)
+                else:
+                    full_item = None
+
+        # Сохраняем все новые позиции в JSON
         if new_positions_json_data:
-            self.create_approved_dict(new_positions_json_data)
-
+            self.save_to_json(new_positions_json_data,
+                              f'{self.new_positions_json_dir}/{self.file_path.stem}_dictionary')
         return self.parsed_data
 
 

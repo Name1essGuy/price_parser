@@ -3,10 +3,10 @@ from base_parser import BaseParser
 import re
 import csv
 import variables
+from typing import Dict
 
 
 class OurPriceParser(BaseParser, ABC):
-
     # Константы для маппинга флага в текст
     EMOJI_TO_COUNTRY = variables.OUR_NOMENCLATURE_REGIONS
 
@@ -17,17 +17,13 @@ class OurPriceParser(BaseParser, ABC):
     SKIP_PATTERNS = ['Строки', 'Цена от 10шт позиция']
 
     def read_file(self) -> list[list[str]]:
+        """Читает csv файл вместо txt"""
         self.raw_data = []
         with open(self.file_path, 'r', newline='', encoding='utf-8-sig') as file:
             reader = csv.reader(file, delimiter=';')
             for row in reader:
                 self.raw_data.append(row)
         return self.raw_data
-
-    def csv_list_crafter(self, manufacturer, model, memory, color, region) -> list[str]:
-        """Возвращает список для записи в csv файл. Добавляет в список только те переменные, которые определены"""
-        parts = [str(x) for x in (manufacturer, model, memory, color, region) if x is not None]
-        return [' '.join(parts)]
 
     def extract_memory(self, model: str) -> tuple[str, str | None]:
         """Извлекает память из модели и возвращает (модель_без_памяти, память)"""
@@ -93,68 +89,78 @@ class OurPriceParser(BaseParser, ABC):
         return True
 
     def line_cleaner(self, line) -> str:
-        return line
+        result = line
+        return result
 
-    def remove_price(self, line: str) -> tuple[str, int]:
+    def extract_price(self, line: str) -> tuple[str, int]:
         """В этом парсере нет цен, возвращаем строку и 0"""
         return line, 0
 
-    def line_parser(self, line):
-        """Генератор комбинаций региона и цвета для позиции"""
-        # Сбор всех регионов позиции
-        line, flags = self.determine_regions(line, self.EMOJI_TO_COUNTRY)
+    def parse(self) -> Dict:
+        # Переменные
+        self.parsed_data = {}  # Финальные распаршенные позиции (JSON)
+        new_positions_json_data = {}  # Позиции, которых нет в одобренном словаре (JSON)
 
-        # Выделение цвета/цветов позиции
-        line, color = self.determine_color(line, self.COLOR)
+        # Парс
+        for index, nested in enumerate(self.raw_data):
+            for item in nested:
 
-        model, memory = self.extract_memory(line)
+                # Валидация строки
+                if self.line_validation(item):
 
-        if flags:
-            for flag in flags:
-                yield [model, memory, color, flag]
-        else:
-            yield [model, memory, color, None]
+                    # Преобразовываем строку
+                    clean_item = self.line_cleaner(item)  # Очистка от мусора
+                    raw_string, item_price = self.extract_price(clean_item)  # Экстракция цены
+                    raw_item_name, item_regions = self.extract_regions(raw_string,
+                                                                       self.EMOJI_TO_COUNTRY)  # Экстракция регионов
+                    is_approved = self.check_approved_position(raw_string)  # Проверка по одобренному словарю
 
-    def save_to_json(self, filepath):
-            with open(filepath, 'w') as f:
-                json.dump(self.data, f, indent=4)
+                    print(raw_item_name)
+                    # Совпадение с одобренной позицией
+                    if is_approved:
+                        for _ in is_approved['parsed_name']:
+                            approved_item_name = _
+                            if approved_item_name not in self.parsed_data:
+                                self.parsed_data[approved_item_name] = {"content": {}}
 
-    def parse(self) -> list[list[str]]:
-        self.parsed_data = []
-        new_positions_json_data = {}
+                            content = self.parsed_data[approved_item_name]["content"]
 
-        for row in self.raw_data:
-            for position in row:
-                if not self.line_validation(position):
-                    continue
+                            if item_regions:
+                                for region in item_regions:
+                                    if region not in content or item_price < content[region]:
+                                        content[region] = item_price
+                            else:
+                                if item_regions not in content or item_price < content[item_regions]:
+                                    content[item_regions] = item_price
 
-                clean_item = self.line_cleaner(position)
-                is_approved = self.check_approved_position(position)
-
-                if is_approved:
-                    if isinstance(is_approved, list):
-                        for approved_name in is_approved:
-                            self.parsed_data.append([approved_name])
+                    # Позиция не найдена в одобренных
                     else:
-                        self.parsed_data.append([is_approved])
-                else:
-                    for model, memory, color, region in self.line_parser(clean_item):
-                        manufacturer, model = self.standardize_model_name(model, memory)
-                        crafted = self.csv_list_crafter(manufacturer, model, memory, color, region)
-                        new_positions_json_data[position] = crafted[0]
-                        self.parsed_data.append(crafted)
+                        # Разбивка позиции на оставшиеся части
+                        for model, memory, color, region, price in self.line_parser(raw_item_name, item_regions,
+                                                                                    item_price):
+                            manufacturer, model = self.standardize_model_name(model, memory)
+                            parsed_item_name, parsed_item_region, parsed_item_price = self.data_crafter(manufacturer,
+                                                                                                        model, memory,
+                                                                                                        color, region,
+                                                                                                        price)
 
+                            # Если товара нет — создаём
+                            if parsed_item_name not in self.parsed_data:
+                                self.parsed_data[index - 1] = {'raw_name': item,
+                                                               'parsed_name': parsed_item_name,
+                                                               'region': [parsed_item_region],
+                                                               'content': {}}
+
+                            if raw_item_name not in new_positions_json_data:
+                                new_positions_json_data[raw_item_name] = {"parsed_name": [parsed_item_name]}
+                            elif parsed_item_name not in new_positions_json_data[raw_item_name]["parsed_name"]:
+                                new_positions_json_data[raw_item_name]["parsed_name"].append(parsed_item_name)
+
+        # Сохраняем все новые позиции в JSON
         if new_positions_json_data:
-            self.create_approved_dict(new_positions_json_data)
-
+            self.save_to_json(new_positions_json_data,
+                              f'{self.new_positions_json_dir}/{self.file_path.stem}_dictionary')
         return self.parsed_data
-
-    def write_file(self) -> None:
-        """Запись распаршеных данных в файл формата csv (без цен)"""
-        with open(self.output_file, "w", newline='', encoding='utf-8-sig') as file:
-            writer = csv.writer(file, delimiter=";")
-            for row in self.parsed_data:
-                writer.writerow(row)
 
 
 raw_data_path = '../Raw_Data/our_price.csv'

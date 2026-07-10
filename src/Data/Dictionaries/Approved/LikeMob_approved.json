@@ -1,123 +1,382 @@
 ﻿{
-  "AirPods 4": "Apple AirPods 4",
-  "AirPods Max (2024) Blue": "Apple AirPods Max 2024 blue",
-  "AirPods Pro 2 Type": "Apple AirPods Pro 2 Type-C",
-  "AirPods Pro 3": "Apple AirPods Pro 3 Type-C",
-  "Airpods Max 2024 Midnight": "Apple AirPods Max 2024 Midnight",
-  "⌚️Watch 8 Classic 46mm Black": "Samsung Watch 8 Classic 46mm black",
-  "⌚️Watch 8 Classic 46mm White": "Samsung Watch 8 Classic 46mm white",
-  "⌚️Watch 8 Classic LTE 46mm White": "Samsung Watch 8 Classic 46mm LTE white",
-  "⌚️Watch Ultra 47mm Gray": "Samsung Watch Ultra 47mm LTE 2025 grey",
-  "⌚️Watch8 40mm Graphite": "Samsung Watch 8 40mm graphite",
-  "⌚️Watch8 44mm Graphite": "Samsung Watch 8 44mm graphite",
-  "⌚️Watch8 44mm Silver": "Samsung Watch 8 44mm silver",
-  "🇦🇪A07 4/128 Black": "Samsung A07 4/128Gb black AE",
-  "🇦🇪A07 4/128 Green": "Samsung A07 4/128Gb green AE",
-  "🇦🇪A07 4/128 Violet": "Samsung A07 4/128Gb violet AE",
-  "🇦🇪S26 +  12/256 Violet": "Samsung S26 Plus 12/256Gb violet AE",
-  "🇦🇪S26 Ultra 12/256 Black": "Samsung S26 Ultra 12/256Gb black AE",
-  "🇦🇪S26 Ultra 12/256 Violet": "Samsung S26 Ultra 12/256Gb violet AE",
-  "🇪🇺Honor Magic 8 Pro 12/512 Black": "HONOR Magic 8 Pro 12/512Gb black EU",
-  "🇪🇺Honor Magic 8 Pro 12/512 Gold": "HONOR Magic 8 Pro 12/512Gb gold EU",
-  "🇪🇺Honor Magic 8 Pro 12/512 Sky Cyan": "HONOR Magic 8 Pro 12/512Gb blue EU",
-  "🇪🇺Honor Magic 8 Pro 16/1TB Gold": "HONOR Magic 8 Pro 16/1TB gold EU",
-  "🇪🇺POCO X8 Pro 8/512 Green": "Poco X8 Pro 8/512Gb green EU",
-  "🇪🇺Poco F8 Pro 12/256 Blue": "Poco F8 Pro 12/256Gb blue EU",
-  "🇪🇺Poco F8 Pro 12/256 Silver": "Poco F8 Pro 12/256Gb silver EU",
-  "🇪🇺Poco F8 Pro 12/512  Silver": "Poco F8 Pro 12/512Gb silver EU",
-  "🇪🇺Poco F8 Pro 12/512 Black": "Poco F8 Pro 12/512Gb black EU",
-  "🇪🇺Poco F8 Pro 12/512 Blue": "Poco F8 Pro 12/512Gb blue EU",
-  "🇪🇺Poco F8 Ultra 12/256 Black": "Poco F8 Ultra 12/256Gb black EU",
-  "🇪🇺Poco F8 Ultra 12/256 Blue": "Poco F8 Ultra 12/256Gb blue EU",
-  "🇪🇺Poco F8 Ultra 16/512 Black": "Poco F8 Ultra 16/512Gb black EU",
-  "🇪🇺Poco F8 Ultra 16/512 Blue": "Poco F8 Ultra 16/512Gb blue EU",
-  "🇪🇺S26 Ultra 12/256 Blue": "Samsung S26 Ultra 12/256Gb blue EU",
-  "🇪🇺S26 Ultra 12/512 Violet": "Samsung S26 Ultra 12/512Gb violet EU",
-  "🇪🇺S26 Ultra 16/1TB SkyBlue": "Samsung S26 Ultra 16/1TB blue EU",
-  "🇪🇺XIAOMI 15T 12/256 Black": "Xiaomi Mi 15T 12/256Gb black EU",
-  "🇪🇺XIAOMI 15T 12/256 Gray": "Xiaomi Mi 15T 12/256Gb grey EU",
-  "🇪🇺XIAOMI 15T Pro 12/256  Black": "Xiaomi Mi 15T Pro 12/256Gb black EU",
-  "🇪🇺XIAOMI 15T Pro 12/256  Gray": "Xiaomi Mi 15T Pro 12/256Gb grey EU",
-  "🇪🇺XIAOMI 15T Pro 12/512 Gold": "Xiaomi Mi 15T Pro 12/512Gb gold EU",
-  "🇪🇺Xiaomi 17 12/512 Black": "Xiaomi Mi 17 12/512Gb black EU",
-  "🇪🇺Xiaomi 17 12/512 Blue": "Xiaomi Mi 17 12/512Gb blue EU",
-  "🇪🇺Xiaomi 17 Ultra 16/512 Black": "Xiaomi Mi 17 Ultra 16/512Gb black EU",
-  "🇪🇺Xiaomi 17 Ultra 16/512 White": "Xiaomi Mi 17 Ultra 16/512Gb white EU",
-  "🇬🇧HUAWEI Pura 80 Ultra 16/512 Black": "Huawei Pura 80 Ultra 16/512Gb black GB",
-  "🇬🇧HUAWEI Pura 80 Ultra 16/512 Gold": "Huawei Pura 80 Ultra 16/512Gb gold GB",
-  "🇬🇧XIAOMI 15T Pro 12/1TB Gray": "Xiaomi Mi 15T Pro 12/1TB grey GB",
-  "🇮🇩A37  8/256 Charcoal": "Samsung A37 8/256Gb black ID",
-  "🇮🇩A37  8/256 Graygreen": "Samsung A37 8/256Gb green ID",
-  "🇮🇩A37  8/256 Lavander": "Samsung A37 8/256Gb violet ID",
-  "🇮🇩A37  8/256 White": "Samsung A37 8/256Gb white ID",
-  "🇮🇩A57  8/256 Lilac": "Samsung A57 8/256Gb violet ID",
-  "🇮🇩Fold 7 12/512 Blue Shadow": "Samsung Fold 7 12/512Gb blue ID",
-  "🇮🇳S24  8/256 Black": "Samsung S24 8/256Gb black IN",
-  "🇮🇳S25  12/256 Icy Blue": "Samsung S25 12/256Gb blue IN",
-  "🇮🇳S26  12/256 SkyBlue": "Samsung S26 12/256Gb blue IN",
-  "🇰🇿POCO X8 Pro Max 12/256 Black": "Poco X8 Pro Max 12/256Gb black KZ",
-  "🇰🇿S26 +  12/256 SkyBlue": "Samsung S26 Plus 12/256Gb blue KZ",
-  "🇵🇦S25 12/256 Navy": "Samsung S25 12/256Gb navy PA",
-  "🇵🇦S25 Ultra 12/1TB Black": "Samsung S25 Ultra 12/1TB black PA",
-  "🇵🇦S25 Ultra 12/1TB Gray": "Samsung S25 Ultra 12/1TB grey PA",
-  "🇵🇦S26  12/256 White": "Samsung S26 12/256Gb white PA",
-  "🇷🇺FreeBuds Pro 5 Black": "Huawei FreeBuds Pro 5 black RU",
-  "🇷🇺HONOR 400 Pro 12/256 Black": "HONOR 400 Pro 12/256Gb black RU",
-  "🇷🇺HONOR X9d 12/256 Бежевый": "HONOR X9D 12/256Gb gold RU",
-  "🇷🇺HONOR X9d 12/256 Терракотовый": "HONOR X9D 12/256Gb brown RU",
-  "🇷🇺HONOR X9d 8/256 Чёрный": "HONOR X9D 8/256Gb black RU",
-  "🇷🇺HUAWEI Mate X6 12/512 Red": "Huawei Mate X6 12/512Gb red RU",
-  "🇷🇺HUAWEI Pura 80 12/256 Black": "Huawei Pura 80 12/256Gb black RU",
-  "🇷🇺HUAWEI Pura 80 Ultra 16/512 Black": "Huawei Pura 80 Ultra 16/512Gb black RU",
-  "🇷🇺HUAWEI Pura 80 Ultra 16/512 Gold": "Huawei Pura 80 Ultra 16/512Gb gold RU",
-  "🇷🇺Mate 70 Pro 12/512 Black": "Huawei Mate 70 Pro 12/512Gb black RU",
-  "🇷🇺Mate 70 Pro 12/512 Green": "Huawei Mate 70 Pro 12/512Gb green RU",
-  "🇷🇺Mate 80 Pro 16/512 Black": "Huawei Mate 80 Pro 16/512Gb black RU",
-  "🇷🇺Mate 80 Pro 16/512 Gold": "Huawei Mate 80 Pro 16/512Gb gold RU",
-  "🇷🇺Mate 80 Pro 16/512 Green": "Huawei Mate 80 Pro 16/512Gb green RU",
-  "🇷🇺MatePad 11,5 WIFI 6/128 Gray": "Huawei MatePad 11.5” Wi-Fi 6/128Gb grey RU",
-  "🇷🇺MatePad SE 11 8/128   LTE Gray": "Huawei MatePad SE 11” Wi-Fi 8/128Gb grey RU",
-  "🇷🇺MatePad SE WIFI  11 4/128 Gray": "Huawei MatePad SE 11” Wi-Fi 4/128Gb grey RU",
-  "🇷🇺Note 15  6/128 Blue": "Xiaomi Note 15 6/128Gb blue RU",
-  "🇷🇺Note 15  6/128 Purple": "Xiaomi Note 15 6/128Gb violet RU",
-  "🇷🇺Note 15  8/128 Black": "Xiaomi Note 15 8/128Gb black RU",
-  "🇷🇺Note 15  8/128 Blue": "Xiaomi Note 15 8/128Gb blue RU",
-  "🇷🇺Note 15  8/128 Purple": "Xiaomi Note 15 8/128Gb violet RU",
-  "🇷🇺Note 15 6/128 Black": "Xiaomi Note 15 6/128Gb black RU",
-  "🇷🇺Note 15 8/256  Blue": "Xiaomi Note 15 8/256Gb blue RU",
-  "🇷🇺Note 15 8/256 Purple": "Xiaomi Note 15 8/256Gb violet RU",
-  "🇷🇺Note 15 Pro + 5G 8/256 Blue": "Xiaomi Note 15 Pro Plus 5G 8/256Gb blue RU",
-  "🇷🇺Note 15 Pro + 5G 8/256 Brown": "Xiaomi Note 15 Pro Plus 5G 8/256Gb brown RU",
-  "🇷🇺Note 15 Pro 12/256 Black": "Xiaomi Note 15 Pro 12/256Gb black RU",
-  "🇷🇺Note 15 Pro 12/256 Blue": "Xiaomi Note 15 Pro 12/256Gb blue RU",
-  "🇷🇺Note 15 Pro 12/256 Titan": "Xiaomi Note 15 Pro 12/256Gb titanium RU",
-  "🇷🇺Note 15 Pro 12/512 Black": "Xiaomi Note 15 Pro 12/512Gb black RU",
-  "🇷🇺Note 15 Pro 12/512 Titan": "Xiaomi Note 15 Pro 12/512Gb titanium RU",
-  "🇷🇺Note 15 Pro 5G 8/256 Blue": "Xiaomi Note 15 Pro 5G 8/256Gb blue RU",
-  "🇷🇺Note 15 Pro 5G 8/256 Purple": "Xiaomi Note 15 Pro 5G 8/256Gb violet RU",
-  "🇷🇺Note 15 Pro 5G 8/512 Black": "Xiaomi Note 15 Pro 5G 8/512Gb black RU",
-  "🇷🇺Note 15 Pro 8/256 Black": "Xiaomi Note 15 Pro 8/256Gb black RU",
-  "🇷🇺Note 15 Pro 8/256 Blue": "Xiaomi Note 15 Pro 8/256Gb blue RU",
-  "🇷🇺Note 15 Pro 8/256 Titan": "Xiaomi Note 15 Pro 8/256Gb titanium RU",
-  "🇷🇺POCO X8 Pro Max 12/256 Blue": "Poco X8 Pro Max 12/256Gb blue RU",
-  "🇷🇺POCO X8 Pro Max 12/512 Black": "Poco X8 Pro Max 12/512Gb black RU",
-  "🇷🇺Poco X8 Pro 12/512 Green": "Poco X8 Pro 12/512Gb green RU",
-  "🇷🇺Poco X8 Pro 8/512 Black": "Poco X8 Pro 8/512Gb black RU",
-  "🇷🇺Poco X8 Pro 8/512 White": "Poco X8 Pro 8/512Gb white RU",
-  "🇷🇺Redmi 15C 4/256 Green": "Xiaomi Redmi 15C 4/256Gb green RU",
-  "🇷🇺Redmi 15C 8/256  Black": "Xiaomi Redmi 15C 8/256Gb black RU",
-  "🇷🇺Redmi Pad 2 Pro WIFI 6/128 Silver": "Xiaomi Redmi Pad 2 Pro Wi-Fi 6/128Gb silver RU",
-  "🇷🇺Redmi Pad PRO 5G 6/128 Green": "Xiaomi Redmi Pad Pro 12.1” LTE 6/128Gb green RU",
-  "🇷🇺S25FE 8/256 Blue": "Samsung S25 FE 8/256Gb blue RU",
-  "🇷🇺WATCH GT 5 Pro 46 Black": "Huawei Watch GT 5 Pro 46mm black RU",
-  "🇷🇺XIAOMI 15T Pro 12/256  Gray": "Xiaomi Mi 15T Pro 12/256Gb grey RU",
-  "🇷🇺Xiaomi 17 12/512 Black": "Xiaomi Mi 17 12/512Gb black RU",
-  "🇷🇺Станция Мини 3 Берюзовый": "Яндекс Станция Мини 3 Бирюзовый RU",
-  "🇷🇺Станция Мини 3 Фиолетовый": "Яндекс Станция Мини 3 Фиолетовый RU",
-  "🇷🇺Станция Мини 3 Чёрный": "Яндекс Станция Мини 3 black RU",
-  "🇹🇭Fold 7 12/512 Silver Shadow": "Samsung Fold 7 12/512Gb silver TH",
-  "🎧Buds 3 Pro Silver": "Samsung Buds 3 Pro silver",
-  "🎧Buds 4  Black": "Samsung Buds 4 black",
-  "🎧Buds 4 Pro Black": "Samsung Buds 4 Pro black",
-  "🎧Buds Core Black": "Samsung Buds Core black"
+  "AirPods 4": {
+    "parsed_name": [
+      "Apple AirPods 4"
+    ]
+  },
+  "AirPods 4  ANC": {
+    "parsed_name": [
+      "Apple AirPods 4 ANC"
+    ]
+  },
+  "AirPods Pro 2 USB-C": {
+    "parsed_name": [
+      "Apple AirPods Pro 2 Type-C"
+    ]
+  },
+  "AirPods Pro 3": {
+    "parsed_name": [
+      "Apple AirPods Pro 3 Type-C"
+    ]
+  },
+  "AirPods Max (2024) Midnight": {
+    "parsed_name": [
+      "Apple AirPods Max 2024 black"
+    ]
+  },
+  "AirPods Max (2024) Starlight": {
+    "parsed_name": [
+      "Apple AirPods Max 2024 gold"
+    ]
+  },
+  "AirPods Max (2026) Blue": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 blue"
+    ]
+  },
+  "AirPods Max (2026) Starlight": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 gold"
+    ]
+  },
+  "⌚️Watch 11 42 Rose Gold": {
+    "parsed_name": [
+      "Apple iPhone 11 RoseGold"
+    ]
+  },
+  "⌚️Watch 11 42 Black": {
+    "parsed_name": [
+      "Apple iPhone 11 black"
+    ]
+  },
+  "⌚️Watch 11 46 Jat Black": {
+    "parsed_name": [
+      "Apple iPhone 11 black"
+    ]
+  },
+  "A37  8/256 Black": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb black"
+    ]
+  },
+  "A37  8/256 Green": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb green"
+    ]
+  },
+  "A57 8/256 IcyBlue": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb blue"
+    ]
+  },
+  "A57 8/256 Navy": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb navy"
+    ]
+  },
+  "A57 12/256 Gray": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb grey"
+    ]
+  },
+  "S25FE 8/256 Black": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb black"
+    ]
+  },
+  "S25FE 8/256 Navy": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb navy"
+    ]
+  },
+  "S25FE 8/512 Black": {
+    "parsed_name": [
+      "Samsung S25 FE 8/512Gb black"
+    ]
+  },
+  "S25FE 8/512 Blue": {
+    "parsed_name": [
+      "Samsung S25 FE 8/512Gb blue"
+    ]
+  },
+  "S25FE 8/512 Navi": {
+    "parsed_name": [
+      "Samsung S25 FE 8/512Gb navy"
+    ]
+  },
+  "S25 12/256 Mint": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb green"
+    ]
+  },
+  "S25 12/256 IceBlue": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb blue"
+    ]
+  },
+  "S26  12/256 Black": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb black"
+    ]
+  },
+  "S26  12/256 SkyBlue": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb blue"
+    ]
+  },
+  "S26+  12/256 Black": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/256Gb black"
+    ]
+  },
+  "S26+  12/256 Violet": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/256Gb violet"
+    ]
+  },
+  "S26+ 12/256 Violet": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/256Gb violet"
+    ]
+  },
+  "S26 Ultra 12/256 Black": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb black"
+    ]
+  },
+  "🇬🇹S26 Ultra 12/512 Violet": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb violet"
+    ]
+  },
+  "🇬🇹S26 Ultra 12/512 Black": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb black"
+    ]
+  },
+  "S26 Ultra 16/1TB Black": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB black"
+    ]
+  },
+  "Fold 7 12/512 Silver Shadow": {
+    "parsed_name": [
+      "Samsung Fold 7 12/512Gb silver"
+    ]
+  },
+  "⌚️Watch8 40mm Silver": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm silver"
+    ]
+  },
+  "⌚️Watch8 44mm Graphite": {
+    "parsed_name": [
+      "Samsung Watch 8 44mm grey"
+    ]
+  },
+  "⌚️Watch 8 Classic  46mm White": {
+    "parsed_name": [
+      "Samsung Watch 8 Classic 46mm white"
+    ]
+  },
+  "⌚️Watch 8 Classic LTE 46mm White": {
+    "parsed_name": [
+      "Samsung Watch 8 Classic 46mm LTE white"
+    ]
+  },
+  "⌚️Watch Ultra 47mm Blue": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 blue"
+    ]
+  },
+  "⌚️Watch Ultra 47mm Silver": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 silver"
+    ]
+  },
+  "🎧Buds 4 Pro Black": {
+    "parsed_name": [
+      "Samsung Buds 4 Pro black"
+    ]
+  },
+  "🎧Buds 4 Pro White": {
+    "parsed_name": [
+      "Samsung Buds 4 Pro white"
+    ]
+  },
+  "Redmi A5 4/128 Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi A5 4/128Gb blue"
+    ]
+  },
+  "Note 15  8/256 Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb blue"
+    ]
+  },
+  "Note 15 Pro  8/256 Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb blue"
+    ]
+  },
+  "Note 15 Pro+ 12/512 Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 12/512Gb blue"
+    ]
+  },
+  "Xiaomi 17T  12/256 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb black"
+    ]
+  },
+  "Xiaomi 17T  12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro 12/256 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro 12/256 Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb blue"
+    ]
+  },
+  "Xiaomi 17T Pro  12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro  12/1TB Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB black"
+    ]
+  },
+  "Redmi Pad 2 Pro WiFi 8/256 Silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro Wi-Fi 8/256Gb silver"
+    ]
+  },
+  "POCO X8 Pro Max 12/512 Blue": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb blue"
+    ]
+  },
+  "Poco F8 Pro 12/256 Blue": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb blue"
+    ]
+  },
+  "Poco F8 Ultra 12/256 Black": {
+    "parsed_name": [
+      "Poco F8 Ultra 12/256Gb black"
+    ]
+  },
+  "Mate 70 Pro 12/512 Green": {
+    "parsed_name": [
+      "Huawei Mate 70 Pro 12/512Gb green"
+    ]
+  },
+  "MatePad SE WIFI  11 4/128 Gray": {
+    "parsed_name": [
+      "Huawei MatePad SE 11” Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "Huawei FreeBuds Pro 5 Biege": {
+    "parsed_name": [
+      "Huawei FreeBuds Pro 5"
+    ]
+  },
+  "Huawei FreeBuds Pro 5 Blue": {
+    "parsed_name": [
+      "Huawei FreeBuds Pro 5 blue"
+    ]
+  },
+  "Huawei FreeBuds Pro 5 Gray": {
+    "parsed_name": [
+      "Huawei FreeBuds Pro 5 grey"
+    ]
+  },
+  "Huawei FreeBuds Pro 5 White": {
+    "parsed_name": [
+      "Huawei FreeBuds Pro 5 white"
+    ]
+  },
+  "WATCH GT 5 Pro 46 Black": {
+    "parsed_name": [
+      "Huawei Watch GT 5 Pro 46mm black"
+    ]
+  },
+  "WATCH GT 6 Pro 46 Black": {
+    "parsed_name": [
+      "Huawei Watch GT 6 Pro 46mm black"
+    ]
+  },
+  "HONOR X7d  8/256 Black": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb black"
+    ]
+  },
+  "HONOR X7d  8/256 Gray": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb silver"
+    ]
+  },
+  "HONOR X9d 8/256 Золотой": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb gold"
+    ]
+  },
+  "Honor 600 Lite 8/256 Gray": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb grey"
+    ]
+  },
+  "Honor 600 Pro 12/512 Orange": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb orange"
+    ]
+  },
+  "Note 60X 4/128 Black": {
+    "parsed_name": [
+      "Realme Note 60X 4/128Gb black"
+    ]
+  },
+  "Станция Стрит Зелёный": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Зелёный"
+    ]
+  },
+  "Станция Миди малиновый": {
+    "parsed_name": [
+      "Яндекс Станция Миди Малиновый"
+    ]
+  },
+  "Станция Миди Чёрный": {
+    "parsed_name": [
+      "Яндекс Станция Миди Чёрный"
+    ]
+  },
+  "Станция Миди Серый": {
+    "parsed_name": [
+      "Яндекс Станция Миди Серый"
+    ]
+  },
+  "Станция Мини 3 Про Синий": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Про Синий"
+    ]
+  },
+  "Станция Мини 3 Про Чёрный": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Про Чёрный"
+    ]
+  },
+  "Станция Мини 3 Про Серебристый": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Про Серый"
+    ]
+  }
 }
