@@ -1,452 +1,682 @@
 ﻿{
-  "AirPods 4": "Apple AirPods 4",
-  "▫️ A17 6/128 Black 🇦🇪🇿🇦": [ "Samsung A17 6/128Gb black AE",
-                              "Samsung A17 6/128Gb black ZA"
-  ],
-  "▫️ A17 6/128 Black 🇰🇿": "Samsung A17 6/128Gb black KZ",
-  "▫️ A17 6/128 Blue 🇰🇿": "Samsung A17 6/128Gb blue KZ",
-  "▫️ A17 6/128 Gray 🇰🇿": "Samsung A17 6/128Gb grey KZ",
-  "▫️ A17 8/256 Black 🇰🇿": "Samsung A17 8/256Gb black KZ",
-  "▫️ A17 8/256 Blue 🇲🇾": "Samsung A17 8/256Gb blue MY",
-  "▫️ A17 8/256 Gray 🇰🇿": "Samsung A17 8/256Gb grey KZ",
-  "▫️ A17 8/256 Gray 🇲🇾": "Samsung A17 8/256Gb grey MY",
-  "▫️ A26 8/256 Black 5G 🇦🇪🇿🇦": [ "Samsung A26 8/256Gb black AE",
-                                 "Samsung A26 8/256Gb black ZA"
-  ],
-  "▫️ A36 12/256 Lavender 5G 🇲🇾": "Samsung A36 12/256Gb violet MY",
-  "▫️ A36 12/256 Lime 5G 🇲🇾": "Samsung A36 12/256Gb green MY",
-  "▫️ A36 12/256 White 5G 🇲🇾": "Samsung A36 12/256Gb white MY",
-  "▫️ A37 12/256 Charcoal 5G 🇲🇾": "Samsung A37 12/256Gb black MY",
-  "▫️ A37 12/256 GrayGreen 5G 🇲🇾": "Samsung A37 12/256Gb green MY",
-  "▫️ A37 12/256 Lavender 5G 🇲🇾": "Samsung A37 12/256Gb violet MY",
-  "▫️ A37 8/128 Charcoal 5G 🇦🇪🇿🇦": [ "Samsung A37 8/128Gb black AE",
-                                    "Samsung A37 8/128Gb black ZA"
-  ],
-  "▫️ A37 8/128 GrayGreen 5G 🇰🇿": "Samsung A37 8/128Gb green KZ",
-  "▫️ A37 8/128 Lavender 5G 🇰🇿": "Samsung A37 8/128Gb violet KZ",
-  "▫️ A37 8/128 White 5G 🇰🇿": "Samsung A37 8/128Gb white KZ",
-  "▫️ A37 8/256 Charcoal 5G 🇰🇿": "Samsung A37 8/256Gb black KZ",
-  "▫️ A37 8/256 GrayGreen 5G 🇰🇿": "Samsung A37 8/256Gb green KZ",
-  "▫️ A37 8/256 Lavender 5G 🇰🇿": "Samsung A37 8/256Gb violet KZ",
-  "▫️ A37 8/256 White 5G 🇰🇿": "Samsung A37 8/256Gb white KZ",
-  "▫️ A56 12/256 Graphite 5G 🇲🇾": "Samsung A56 12/256Gb graphite MY",
-  "▫️ A56 12/256 LightGray 5G 🇲🇾": "Samsung A56 12/256Gb grey MY",
-  "▫️ A56 12/256 Olive 5G 🇲🇾": "Samsung A56 12/256Gb green MY",
-  "▫️ A56 12/256 Pink 5G 🇮🇩": "Samsung A56 12/256Gb pink ID",
-  "▫️ A56 8/256 Graphite 5G 🇦🇪🇿🇦": [ "Samsung A56 8/256Gb graphite AE",
-                                    "Samsung A56 8/256Gb graphite ZA"
-  ],
-  "▫️ A56 8/256 LightGray 5G 🇦🇪🇿🇦": [ "Samsung A56 8/256Gb grey AE",
-                                     "Samsung A56 8/256Gb grey ZA"
-  ],
-  "▫️ A56 8/256 Olive 5G 🇦🇪🇿🇦": [ "Samsung A56 8/256Gb green AE",
-                                 "Samsung A56 8/256Gb green ZA"
-  ],
-  "▫️ A56 8/256 Pink 5G 🇦🇪🇿🇦": [ "Samsung A56 8/256Gb pink AE",
-                                "Samsung A56 8/256Gb pink ZA"
-  ],
-  "▫️ A57 12/512 Gray 5G 🇰🇿": "Samsung A57 12/512Gb grey KZ",
-  "▫️ A57 12/512 Gray 5G 🇲🇾": "Samsung A57 12/512Gb grey MY",
-  "▫️ A57 12/512 Icyblue 5G 🇰🇿": "Samsung A57 12/512Gb blue KZ",
-  "▫️ A57 12/512 Icyblue 5G 🇲🇾": "Samsung A57 12/512Gb blue MY",
-  "▫️ A57 12/512 Lilac 5G 🇰🇿": "Samsung A57 12/512Gb violet KZ",
-  "▫️ A57 12/512 Navi 5G 🇰🇿": "Samsung A57 12/512Gb navy KZ",
-  "▫️ A57 12/512 Navi 5G 🇲🇾": "Samsung A57 12/512Gb navy MY",
-  "▫️ A57 8/128 Gray 5G 🇦🇪🇿🇦": [ "Samsung A57 8/128Gb grey AE",
-                                "Samsung A57 8/128Gb grey ZA"
-  ],
-  "▫️ A57 8/128 Icyblue 5G 🇦🇪🇿🇦": [ "Samsung A57 8/128Gb blue AE",
-                                   "Samsung A57 8/128Gb blue ZA"
-  ],
-  "▫️ A57 8/128 Lilac 5G 🇦🇪🇿🇦": [ "Samsung A57 8/128Gb violet AE",
-                                 "Samsung A57 8/128Gb violet ZA"
-  ],
-  "▫️ A57 8/128 Lilac 5G 🇰🇿": "Samsung A57 8/128Gb violet KZ",
-  "▫️ A57 8/128 Navi 5G 🇦🇪🇿🇦": [ "Samsung A57 8/128Gb navy AE",
-                                "Samsung A57 8/128Gb navy ZA"
-  ],
-  "▫️ A57 8/256 Gray 5G 🇰🇿": "Samsung A57 8/256Gb grey KZ",
-  "▫️ A57 8/256 Icyblue 5G 🇦🇪🇿🇦": [ "Samsung A57 8/256Gb blue AE",
-                                   "Samsung A57 8/256Gb blue ZA"
-  ],
-  "▫️ A57 8/256 Icyblue 5G 🇮🇩": "Samsung A57 8/256Gb blue ID",
-  "▫️ A57 8/256 Icyblue 5G 🇰🇿": "Samsung A57 8/256Gb blue KZ",
-  "▫️ A57 8/256 Lilac 5G 🇰🇿": "Samsung A57 8/256Gb violet KZ",
-  "▫️ A57 8/256 Navi 5G 🇰🇿": "Samsung A57 8/256Gb navy KZ",
-  "▫️ AirPods Max 2 Midnight (2026)": "Apple AirPods Max 2 2026 Midnight",
-  "▫️ AirPods Max 2 Purple (2026)": "Apple AirPods Max 2 2026 violet",
-  "▫️ AirPods Max 2 Starlight (2026)": "Apple AirPods Max 2 2026 Starlight",
-  "▫️ AirPods Max Orange (2024) USB-C": "Apple AirPods Max 2024 orange",
-  "▫️ AirPods Pro 2 TypeC": "Apple AirPods Pro 2 Type-C",
-  "▫️ AirPods Pro 3 TypeC": "Apple AirPods Pro 3 Type-C",
-  "▫️ Airpods Max Blue (2024) UsbC": "Apple AirPods Max 2024 blue",
-  "▫️ Airpods Max Midnight (2024) UsbC": "Apple AirPods Max 2024 Midnight",
-  "▫️ Airpods Max Purple (2024) UsbC": "Apple AirPods Max 2024 violet",
-  "▫️ Fit3 40 Silver 🇰🇿": "Samsung Fit 3 40mm silver KZ",
-  "▫️ Galaxy Buds Core White R410 🇰🇿": "Samsung Buds Core white KZ",
-  "▫️ Galaxy Buds3 FE Black R420 🇰🇿": "Samsung Buds 3 FE black KZ",
-  "▫️ Galaxy Buds3 FE White R420 🇰🇿": "Samsung Buds 3 FE white KZ",
-  "▫️ Galaxy Buds3 Pro Silver": "Samsung Buds 3 Pro silver",
-  "▫️ Galaxy Buds3 Silver R530": "Samsung Buds 3 silver",
-  "▫️ Galaxy Buds4 Black R540 🇰🇿": "Samsung Buds 4 black KZ",
-  "▫️ Galaxy Buds4 Pro White R640 🇰🇿": "Samsung Buds 4 Pro white KZ",
-  "▫️ Galaxy Buds4 White R540 🇰🇿": "Samsung Buds 4 white KZ",
-  "▫️ Galaxy Watch 8 40 Graphite L320": "Samsung Watch 8 40mm graphite",
-  "▫️ Galaxy Watch 8 40 Graphite L320 🇰🇿": "Samsung Watch 8 40mm graphite KZ",
-  "▫️ Galaxy Watch 8 44 Graphite L330": "Samsung Watch 8 44mm graphite",
-  "▫️ Galaxy Watch 8 44 Silver L330 🇰🇿": "Samsung Watch 8 44mm silver KZ",
-  "▫️ Galaxy Watch 8 Classic 46 Black L500 🇰🇿": "Samsung Watch 8 Classic 46mm black KZ",
-  "▫️ Galaxy Watch 8 Classic 46 White L500 🇰🇿": "Samsung Watch 8 Classic 46mm white KZ",
-  "▫️ Galaxy Watch Ultra 47 Titanium Blue LTE L705 (2025) 🇰🇿": "Samsung Watch Ultra 47mm LTE 2025 blue KZ",
-  "▫️ Galaxy Watch Ultra 47 Titanium Gray LTE L705 (2025)": "Samsung Watch Ultra 47mm LTE 2025 grey",
-  "▫️ Galaxy Watch Ultra 47 Titanium White LTE L705 (2025)": "Samsung Watch Ultra 47mm LTE 2025 white",
-  "▫️ S25 FE 8/256 Ice Blue 5G 🇦🇪🇿🇦": [ "Samsung S25 FE 8/256Gb blue AE",
-                                       "Samsung S25 FE 8/256Gb blue ZA"
-  ],
-  "▫️ S25 FE 8/256 Ice Blue 5G 🇲🇾": "Samsung S25 FE 8/256Gb blue MY",
-  "▫️ S25 FE 8/256 Jet Black 5G 🇦🇪🇿🇦": [ "Samsung S25 FE 8/256Gb JetBlack AE",
-                                        "Samsung S25 FE 8/256Gb JetBlack ZA"
-  ],
-  "▫️ S25 FE 8/256 Navi 5G 🇦🇪🇿🇦": [ "Samsung S25 FE 8/256Gb navy AE",
-                                   "Samsung S25 FE 8/256Gb navy ZA"
-  ],
-  "▫️ S25 FE 8/256 White 5G 🇦🇪🇿🇦": [ "Samsung S25 FE 8/256Gb white AE",
-                                    "Samsung S25 FE 8/256Gb white ZA"
-  ],
-  "▫️ S25 Ultra 12/256 Black 5G 🇦🇪🇿🇦": [ "Samsung S25 Ultra 12/256Gb black AE",
-                                        "Samsung S25 Ultra 12/256Gb black ZA"
-  ],
-  "▫️ S25 Ultra 12/256 Gray 5G 🇦🇪🇿🇦": [ "Samsung S25 Ultra 12/256Gb grey AE",
-                                       "Samsung S25 Ultra 12/256Gb grey ZA"
-  ],
-  "▫️ S25 Ultra 12/256 JetBlack 5G 🇦🇪🇿🇦": [ "Samsung S25 Ultra 12/256Gb JetBlack AE",
-                                           "Samsung S25 Ultra 12/256Gb JetBlack ZA"
-  ],
-  "▫️ S25 Ultra 12/256 SilverBlue 5G 🇦🇪🇿🇦": [ "Samsung S25 Ultra 12/256Gb SilverBlue AE",
-                                             "Samsung S25 Ultra 12/256Gb SilverBlue ZA"
-  ],
-  "▫️ S25 Ultra 12/512 Black 5G 🇦🇪🇿🇦": [ "Samsung S25 Ultra 12/512Gb black AE",
-                                        "Samsung S25 Ultra 12/512Gb black ZA"
-  ],
-  "▫️ S25 Ultra 12/512 Black 5G 🇲🇾": "Samsung S25 Ultra 12/512Gb black MY",
-  "▫️ S25 Ultra 12/512 Gray 5G 🇲🇾": "Samsung S25 Ultra 12/512Gb grey MY",
-  "▫️ S25 Ultra 12/512 SilverBlue 5G 🇲🇾": "Samsung S25 Ultra 12/512Gb SilverBlue MY",
-  "▫️ S25+ 12/256 Navi 5G 🇮🇳": "Samsung S25 Plus 12/256Gb navy IN",
-  "▫️ S25+ 12/256 Silver 5G 🇮🇳": "Samsung S25 Plus 12/256Gb silver IN",
-  "▫️ S26 12/256 Black 🇮🇳": "Samsung S26 12/256Gb black IN",
-  "▫️ S26 12/256 Black 🇰🇿": "Samsung S26 12/256Gb black KZ",
-  "▫️ S26 12/256 Cobalt Violet 🇦🇪🇿🇦": [ "Samsung S26 12/256Gb violet AE",
-                                       "Samsung S26 12/256Gb violet ZA"
-  ],
-  "▫️ S26 12/256 Cobalt Violet 🇮🇳": "Samsung S26 12/256Gb violet IN",
-  "▫️ S26 12/256 Sky Blue 🇦🇪🇿🇦": [ "Samsung S26 12/256Gb blue AE",
-                                  "Samsung S26 12/256Gb blue ZA"
-  ],
-  "▫️ S26 12/256 Sky Blue 🇮🇳": "Samsung S26 12/256Gb blue IN",
-  "▫️ S26 12/256 Sky Blue 🇰🇿": "Samsung S26 12/256Gb blue KZ",
-  "▫️ S26 12/256 White 🇮🇳": "Samsung S26 12/256Gb white IN",
-  "▫️ S26 12/512 Cobalt Violet 🇰🇿": "Samsung S26 12/512Gb violet KZ",
-  "▫️ S26 12/512 White 🇰🇿": "Samsung S26 12/512Gb white KZ",
-  "▫️ S26 Ultra 12/256 Black 5G 🇦🇪🇿🇦": [ "Samsung S26 Ultra 12/256Gb black AE",
-                                        "Samsung S26 Ultra 12/256Gb black ZA"
-  ],
-  "▫️ S26 Ultra 12/256 Black 5G 🇲🇾": "Samsung S26 Ultra 12/256Gb black MY",
-  "▫️ S26 Ultra 12/256 Cobalt Violet 🇦🇪🇿🇦": [ "Samsung S26 Ultra 12/256Gb violet AE",
-                                             "Samsung S26 Ultra 12/256Gb violet ZA"
-  ],
-  "▫️ S26 Ultra 12/256 Cobalt Violet 🇲🇾": "Samsung S26 Ultra 12/256Gb violet MY",
-  "▫️ S26 Ultra 12/256 Pink Gold 🇲🇾": "Samsung S26 Ultra 12/256Gb PinkGold MY",
-  "▫️ S26 Ultra 12/256 Sky Blue 🇰🇿": "Samsung S26 Ultra 12/256Gb blue KZ",
-  "▫️ S26 Ultra 12/256 Sky Blue 🇲🇾": "Samsung S26 Ultra 12/256Gb blue MY",
-  "▫️ S26 Ultra 12/256 White 5G 🇲🇾": "Samsung S26 Ultra 12/256Gb white MY",
-  "▫️ S26 Ultra 12/256 White 🇰🇿": "Samsung S26 Ultra 12/256Gb white KZ",
-  "▫️ S26 Ultra 12/512 Cobalt Violet 🇲🇾": "Samsung S26 Ultra 12/512Gb violet MY",
-  "▫️ S26 Ultra 12/512 Sky Blue 🇰🇿": "Samsung S26 Ultra 12/512Gb blue KZ",
-  "▫️ S26 Ultra 12/512 Sky Blue 🇲🇾": "Samsung S26 Ultra 12/512Gb blue MY",
-  "▫️ S26 Ultra 16/1tb Black 🇦🇪🇿🇦": [ "Samsung S26 Ultra 16/1TB black AE",
-                                     "Samsung S26 Ultra 16/1TB black ZA"
-  ],
-  "▫️ S26 Ultra 16/1tb Cobalt Violet 🇦🇪🇿🇦": [ "Samsung S26 Ultra 16/1TB violet AE",
-                                             "Samsung S26 Ultra 16/1TB violet ZA"
-  ],
-  "▫️ S26 Ultra 16/1tb Sky Blue 🇦🇪🇿🇦": [ "Samsung S26 Ultra 16/1TB blue AE",
-                                        "Samsung S26 Ultra 16/1TB blue ZA"
-  ],
-  "▫️ S26 Ultra 16/1tb White 🇦🇪🇿🇦": [ "Samsung S26 Ultra 16/1TB white AE",
-                                     "Samsung S26 Ultra 16/1TB white ZA"
-  ],
-  "▫️ S26+ 12/256 Black 🇰🇿": "Samsung S26 Plus 12/256Gb black KZ",
-  "▫️ S26+ 12/256 Cobalt Violet 🇰🇿": "Samsung S26 Plus 12/256Gb violet KZ",
-  "▫️ S26+ 12/256 Sky Blue 🇰🇿": "Samsung S26 Plus 12/256Gb blue KZ",
-  "▫️ S26+ 12/256 White 🇰🇿": "Samsung S26 Plus 12/256Gb white KZ",
-  "▫️ S26+ 12/512 Black 🇰🇿": "Samsung S26 Plus 12/512Gb black KZ",
-  "▫️ S26+ 12/512 Cobalt Violet 🇰🇿": "Samsung S26 Plus 12/512Gb violet KZ",
-  "▫️ S26+ 12/512 White 🇰🇿": "Samsung S26 Plus 12/512Gb white KZ",
-  "▫️ Tab A11 8/128 Gray LTE X135 🇰🇿": "Samsung Tab A11 LTE 8/128Gb grey KZ",
-  "▫️ Tab A11 8/128 Silver LTE X135 🇰🇿": "Samsung Tab A11 LTE 8/128Gb silver KZ",
-  "▫️ Watch SE3 40 Midnight (2025) S/M": "Apple Watch SE3 40mm 2025 Midnight",
-  "▫️ Watch SE3 40 Starlight (2025) S/M": "Apple Watch SE3 40mm 2025 Starlight",
-  "▫️ Watch SE3 44 Midnight (2025) M/L": "Apple Watch SE3 44mm 2025 Midnight",
-  "▫️ Watch Ultra3 49 Black Ti Black Ocean Band (2025)": "Apple Watch Ultra3 49mm Black Ti Black Ocean Band",
-  "▫️ Z Flip7 12/256 Blue 5G 🇰🇿": "Samsung Flip 7 12/256Gb blue KZ",
-  "▫️ Z Flip7 12/256 CoralRed 5G 🇰🇿": "Samsung Flip 7 12/256Gb red KZ",
-  "▫️ Z Flip7 12/256 JetBlack 5G 🇰🇿": "Samsung Flip 7 12/256Gb JetBlack KZ",
-  "▫️ Z Flip7 12/512 Blue 5G 🇰🇿": "Samsung Flip 7 12/512Gb blue KZ",
-  "▫️ Z Flip7 12/512 CoralRed 5G 🇰🇿": "Samsung Flip 7 12/512Gb red KZ",
-  "▫️ Z Flip7 12/512 JetBlack 5G 🇰🇿": "Samsung Flip 7 12/512Gb JetBlack KZ",
-  "▫️ Z Flip7 FE 8/256 Black 5G 🇦🇪🇿🇦": [ "Samsung Flip 7 FE 8/256Gb black AE",
-                                        "Samsung Flip 7 FE 8/256Gb black ZA"
-  ],
-  "▫️ Z Flip7 FE 8/256 White 5G 🇦🇪🇿🇦": [ "Samsung Flip 7 FE 8/256Gb white AE",
-                                        "Samsung Flip 7 FE 8/256Gb white ZA"
-  ],
-  "▫️ Z Fold7 12/256 Blue 5G 🇰🇿": "Samsung Fold 7 12/256Gb blue KZ",
-  "▫️ Z Fold7 12/256 JetBlack 5G 🇰🇿": "Samsung Fold 7 12/256Gb JetBlack KZ",
-  "▫️ Z Fold7 12/256 Silver 5G 🇰🇿": "Samsung Fold 7 12/256Gb silver KZ",
-  "▫️ Z Fold7 12/512 JetBlack 5G 🇰🇿": "Samsung Fold 7 12/512Gb JetBlack KZ",
-  "▫️ Z Fold7 12/512 Silver 5G 🇰🇿": "Samsung Fold 7 12/512Gb silver KZ",
-  "▫️ iPhone 13 128 Midnight 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 13 128Gb Midnight EU",
-                                       "Apple iPhone 13 128Gb Midnight JP",
-                                       "Apple iPhone 13 128Gb Midnight AE"
-  ],
-  "▫️ iPhone 14 128 Midnight 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 14 128Gb Midnight EU",
-                                       "Apple iPhone 14 128Gb Midnight JP",
-                                       "Apple iPhone 14 128Gb Midnight AE"
-  ],
-  "▫️ iPhone 14 128 Starlight 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 14 128Gb Starlight EU",
-                                        "Apple iPhone 14 128Gb Starlight JP",
-                                        "Apple iPhone 14 128Gb Starlight AE"
-  ],
-  "▫️ iPhone 14 256 Midnight 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 14 256Gb Midnight EU",
-                                       "Apple iPhone 14 256Gb Midnight JP",
-                                       "Apple iPhone 14 256Gb Midnight AE"
-  ],
-  "▫️ iPhone 14 256 Starlight 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 14 256Gb Starlight EU",
-                                        "Apple iPhone 14 256Gb Starlight JP",
-                                        "Apple iPhone 14 256Gb Starlight AE"
-  ],
-  "▫️ iPhone 15 128 Black 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 15 128Gb black EU",
-                                    "Apple iPhone 15 128Gb black JP",
-                                    "Apple iPhone 15 128Gb black AE"
-  ],
-  "▫️ iPhone 15 128 Blue 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 15 128Gb blue EU",
-                                   "Apple iPhone 15 128Gb blue JP",
-                                   "Apple iPhone 15 128Gb blue AE"
-  ],
-  "▫️ iPhone 15 128 Pink 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 15 128Gb pink EU",
-                                   "Apple iPhone 15 128Gb pink JP",
-                                   "Apple iPhone 15 128Gb pink AE"
-  ],
-  "▫️ iPhone 15 256 Black 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 15 256Gb black EU",
-                                    "Apple iPhone 15 256Gb black JP",
-                                    "Apple iPhone 15 256Gb black AE"
-  ],
-  "▫️ iPhone 15 256 Blue 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 15 256Gb blue EU",
-                                   "Apple iPhone 15 256Gb blue JP",
-                                   "Apple iPhone 15 256Gb blue AE"
-  ],
-  "▫️ iPhone 15 Plus 128 Black 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 15 Plus 128Gb black EU",
-                                         "Apple iPhone 15 Plus 128Gb black JP",
-                                         "Apple iPhone 15 Plus 128Gb black AE"
-  ],
-  "▫️ iPhone 15 Plus 128 Blue 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 15 Plus 128Gb blue EU",
-                                        "Apple iPhone 15 Plus 128Gb blue JP",
-                                        "Apple iPhone 15 Plus 128Gb blue AE"
-  ],
-  "▫️ iPhone 16 128 Black 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 128Gb black EU",
-                                    "Apple iPhone 16 128Gb black JP",
-                                    "Apple iPhone 16 128Gb black AE"
-  ],
-  "▫️ iPhone 16 128 Pink 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 128Gb pink EU",
-                                   "Apple iPhone 16 128Gb pink JP",
-                                   "Apple iPhone 16 128Gb pink AE"
-  ],
-  "▫️ iPhone 16 128 Teal 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 128Gb Teal EU",
-                                   "Apple iPhone 16 128Gb Teal JP",
-                                   "Apple iPhone 16 128Gb Teal AE"
-  ],
-  "▫️ iPhone 16 128 Ultramarine 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 128Gb Ultramarine EU",
-                                          "Apple iPhone 16 128Gb Ultramarine JP",
-                                          "Apple iPhone 16 128Gb Ultramarine AE"
-  ],
-  "▫️ iPhone 16 128 White 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 128Gb white EU",
-                                    "Apple iPhone 16 128Gb white JP",
-                                    "Apple iPhone 16 128Gb white AE"
-  ],
-  "▫️ iPhone 16 256 Black 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 256Gb black EU",
-                                    "Apple iPhone 16 256Gb black JP",
-                                    "Apple iPhone 16 256Gb black AE"
-  ],
-  "▫️ iPhone 16 256 Pink 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 256Gb pink EU",
-                                   "Apple iPhone 16 256Gb pink JP",
-                                   "Apple iPhone 16 256Gb pink AE"
-  ],
-  "▫️ iPhone 16 256 White 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 256Gb white EU",
-                                    "Apple iPhone 16 256Gb white JP",
-                                    "Apple iPhone 16 256Gb white AE"
-  ],
-  "▫️ iPhone 16 Plus 128 Black 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Plus 128Gb black EU",
-                                         "Apple iPhone 16 Plus 128Gb black JP",
-                                         "Apple iPhone 16 Plus 128Gb black AE"
-  ],
-  "▫️ iPhone 16 Plus 128 Pink 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Plus 128Gb pink EU",
-                                        "Apple iPhone 16 Plus 128Gb pink JP",
-                                        "Apple iPhone 16 Plus 128Gb pink AE"
-  ],
-  "▫️ iPhone 16 Plus 256 Black 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Plus 256Gb black EU",
-                                         "Apple iPhone 16 Plus 256Gb black JP",
-                                         "Apple iPhone 16 Plus 256Gb black AE"
-  ],
-  "▫️ iPhone 16 Plus 256 Pink 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Plus 256Gb pink EU",
-                                        "Apple iPhone 16 Plus 256Gb pink JP",
-                                        "Apple iPhone 16 Plus 256Gb pink AE"
-  ],
-  "▫️ iPhone 16 Pro 128 Black 🇨🇳 (2 sim)": "Apple iPhone 16 Pro 128Gb black CN",
-  "▫️ iPhone 16 Pro 128 Desert 🇨🇳 (2 sim)": "Apple iPhone 16 Pro 128Gb Desert CN",
-  "▫️ iPhone 16 Pro 128 Natural 🇨🇳 (2 sim)": "Apple iPhone 16 Pro 128Gb Natural CN",
-  "▫️ iPhone 16 Pro 128 White 🇨🇳 (2 sim)": "Apple iPhone 16 Pro 128Gb white CN",
-  "▫️ iPhone 16 Pro Max 256 Desert 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Pro Max 256Gb Desert EU",
-                                             "Apple iPhone 16 Pro Max 256Gb Desert JP",
-                                             "Apple iPhone 16 Pro Max 256Gb Desert AE"
-  ],
-  "▫️ iPhone 16 Pro Max 256 Natural 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Pro Max 256Gb Natural EU",
-                                              "Apple iPhone 16 Pro Max 256Gb Natural JP",
-                                              "Apple iPhone 16 Pro Max 256Gb Natural AE"
-  ],
-  "▫️ iPhone 16 Pro Max 512 Desert 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Pro Max 512Gb Desert EU",
-                                             "Apple iPhone 16 Pro Max 512Gb Desert JP",
-                                             "Apple iPhone 16 Pro Max 512Gb Desert AE"
-  ],
-  "▫️ iPhone 16 Pro Max 512 Natural 🇪🇺🇯🇵🇦🇪": [ "Apple iPhone 16 Pro Max 512Gb Natural EU",
-                                              "Apple iPhone 16 Pro Max 512Gb Natural JP",
-                                              "Apple iPhone 16 Pro Max 512Gb Natural AE"
-  ],
-  "▫️ iPhone 17 256 Black 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 256Gb black EU",
-                                    "Apple iPhone 17 256Gb black IN",
-                                    "Apple iPhone 17 256Gb black SG"
-  ],
-  "▫️ iPhone 17 256 Lavender 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 256Gb violet EU",
-                                       "Apple iPhone 17 256Gb violet IN",
-                                       "Apple iPhone 17 256Gb violet SG"
-  ],
-  "▫️ iPhone 17 256 Mist Blue 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 256Gb blue EU",
-                                        "Apple iPhone 17 256Gb blue IN",
-                                        "Apple iPhone 17 256Gb blue SG"
-  ],
-  "▫️ iPhone 17 256 Sage 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 256Gb Sage EU",
-                                   "Apple iPhone 17 256Gb Sage IN",
-                                   "Apple iPhone 17 256Gb Sage SG"
-  ],
-  "▫️ iPhone 17 256 White 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 256Gb white EU",
-                                    "Apple iPhone 17 256Gb white IN",
-                                    "Apple iPhone 17 256Gb white SG"
-  ],
-  "▫️ iPhone 17 512 Black 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 512Gb black EU",
-                                    "Apple iPhone 17 512Gb black IN",
-                                    "Apple iPhone 17 512Gb black SG"
-  ],
-  "▫️ iPhone 17 512 Lavender 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 512Gb violet EU",
-                                       "Apple iPhone 17 512Gb violet IN",
-                                       "Apple iPhone 17 512Gb violet SG"
-  ],
-  "▫️ iPhone 17 Air 256 Cloud White 🇺🇸🇦🇪🇯🇵 (eSIM)": [ "Apple iPhone 17 Air 256Gb white US",
-                                                     "Apple iPhone 17 Air 256Gb white JP",
-                                                     "Apple iPhone 17 Air 256Gb white AE"
-  ],
-  "▫️ iPhone 17 Air 256 Light Gold 🇺🇸🇦🇪🇯🇵 (eSIM)": [ "Apple iPhone 17 Air 256Gb gold US",
-                                                    "Apple iPhone 17 Air 256Gb gold JP",
-                                                    "Apple iPhone 17 Air 256Gb gold AE"
-  ],
-  "▫️ iPhone 17 Air 256 Sky Blue 🇺🇸🇦🇪🇯🇵 (eSIM)": [ "Apple iPhone 17 Air 256Gb blue US",
-                                                  "Apple iPhone 17 Air 256Gb blue JP",
-                                                  "Apple iPhone 17 Air 256Gb blue AE"
-  ],
-  "▫️ iPhone 17 Air 256 Space Black 🇺🇸🇦🇪🇯🇵 (eSIM)": [ "Apple iPhone 17 Air 256Gb black US",
-                                                     "Apple iPhone 17 Air 256Gb black JP",
-                                                     "Apple iPhone 17 Air 256Gb black AE"
-  ],
-  "▫️ iPhone 17 Pro 1TB Cosmic Orange 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 1TB orange EU",
-                                                "Apple iPhone 17 Pro 1TB orange IN",
-                                                "Apple iPhone 17 Pro 1TB orange SG"
-  ],
-  "▫️ iPhone 17 Pro 1TB Deep Blue 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 1TB blue EU",
-                                            "Apple iPhone 17 Pro 1TB blue IN",
-                                            "Apple iPhone 17 Pro 1TB blue SG"
-  ],
-  "▫️ iPhone 17 Pro 1TB Silver 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 1TB silver EU",
-                                         "Apple iPhone 17 Pro 1TB silver IN",
-                                         "Apple iPhone 17 Pro 1TB silver SG"
-  ],
-  "▫️ iPhone 17 Pro 256 Cosmic Orange 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 256Gb orange EU",
-                                                "Apple iPhone 17 Pro 256Gb orange IN",
-                                                "Apple iPhone 17 Pro 256Gb orange SG"
-  ],
-  "▫️ iPhone 17 Pro 256 Deep Blue 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 256Gb blue EU",
-                                            "Apple iPhone 17 Pro 256Gb blue IN",
-                                            "Apple iPhone 17 Pro 256Gb blue SG"
-  ],
-  "▫️ iPhone 17 Pro 256 Silver 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 256Gb silver EU",
-                                         "Apple iPhone 17 Pro 256Gb silver IN",
-                                         "Apple iPhone 17 Pro 256Gb silver SG"
-  ],
-  "▫️ iPhone 17 Pro 512 Cosmic Orange 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 512Gb orange EU",
-                                                "Apple iPhone 17 Pro 512Gb orange IN",
-                                                "Apple iPhone 17 Pro 512Gb orange SG"
-  ],
-  "▫️ iPhone 17 Pro 512 Deep Blue 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 512Gb blue EU",
-                                            "Apple iPhone 17 Pro 512Gb blue IN",
-                                            "Apple iPhone 17 Pro 512Gb blue SG"
-  ],
-  "▫️ iPhone 17 Pro 512 Silver 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro 512Gb silver EU",
-                                         "Apple iPhone 17 Pro 512Gb silver IN",
-                                         "Apple iPhone 17 Pro 512Gb silver SG"
-  ],
-  "▫️ iPhone 17 Pro Max 1TB Cosmic Orange 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 1TB orange EU",
-                                                    "Apple iPhone 17 Pro Max 1TB orange IN",
-                                                    "Apple iPhone 17 Pro Max 1TB orange SG"
-  ],
-  "▫️ iPhone 17 Pro Max 1TB Deep Blue 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 1TB blue EU",
-                                                "Apple iPhone 17 Pro Max 1TB blue IN",
-                                                "Apple iPhone 17 Pro Max 1TB blue SG"
-  ],
-  "▫️ iPhone 17 Pro Max 256 Cosmic Orange 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 256Gb orange EU",
-                                                    "Apple iPhone 17 Pro Max 256Gb orange IN",
-                                                    "Apple iPhone 17 Pro Max 256Gb orange SG"
-  ],
-  "▫️ iPhone 17 Pro Max 256 Deep Blue 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 256Gb blue EU",
-                                                "Apple iPhone 17 Pro Max 256Gb blue IN",
-                                                "Apple iPhone 17 Pro Max 256Gb blue SG"
-  ],
-  "▫️ iPhone 17 Pro Max 256 Silver 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 256Gb silver EU",
-                                             "Apple iPhone 17 Pro Max 256Gb silver IN",
-                                             "Apple iPhone 17 Pro Max 256Gb silver SG"
-  ],
-  "▫️ iPhone 17 Pro Max 2TB Silver 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 2TB silver EU",
-                                             "Apple iPhone 17 Pro Max 2TB silver IN",
-                                             "Apple iPhone 17 Pro Max 2TB silver SG"
-  ],
-  "▫️ iPhone 17 Pro Max 512 Cosmic Orange 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 512Gb orange EU",
-                                                    "Apple iPhone 17 Pro Max 512Gb orange IN",
-                                                    "Apple iPhone 17 Pro Max 512Gb orange SG"
-  ],
-  "▫️ iPhone 17 Pro Max 512 Deep Blue 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 512Gb blue EU",
-                                                "Apple iPhone 17 Pro Max 512Gb blue IN",
-                                                "Apple iPhone 17 Pro Max 512Gb blue SG"
-  ],
-  "▫️ iPhone 17 Pro Max 512 Silver 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17 Pro Max 512Gb silver EU",
-                                             "Apple iPhone 17 Pro Max 512Gb silver IN",
-                                             "Apple iPhone 17 Pro Max 512Gb silver SG"
-  ],
-  "▫️ iPhone 17E 256 Black 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17E 256Gb black EU",
-                                     "Apple iPhone 17E 256Gb black IN",
-                                     "Apple iPhone 17E 256Gb black SG"
-  ],
-  "▫️ iPhone 17E 256 Pink 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17E 256Gb pink EU",
-                                    "Apple iPhone 17E 256Gb pink IN",
-                                    "Apple iPhone 17E 256Gb pink SG"
-  ],
-  "▫️ iPhone 17E 256 White 🇪🇺🇮🇳🇸🇬": [ "Apple iPhone 17E 256Gb white EU",
-                                     "Apple iPhone 17E 256Gb white IN",
-                                     "Apple iPhone 17E 256Gb white SG"
-  ]
+  "A17 6/128 Blue": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb blue"
+    ]
+  },
+  "A17 6/128 Gray": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb grey"
+    ]
+  },
+  "A17 8/256 Black": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb black"
+    ]
+  },
+  "A17 8/256 Blue": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb blue"
+    ]
+  },
+  "A26 8/256 Mint 5G": {
+    "parsed_name": [
+      "Samsung A26 8/256Gb green"
+    ]
+  },
+  "A26 8/256 White 5G": {
+    "parsed_name": [
+      "Samsung A26 8/256Gb white"
+    ]
+  },
+  "A37 8/128 Charcoal 5G": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb black"
+    ]
+  },
+  "A37 8/128 White 5G": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb white"
+    ]
+  },
+  "A37 8/256 Charcoal 5G": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb black"
+    ]
+  },
+  "A37 8/256 GrayGreen 5G": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb green"
+    ]
+  },
+  "A37 12/256 Charcoal 5G": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb black"
+    ]
+  },
+  "A37 12/256 GrayGreen 5G": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb green"
+    ]
+  },
+  "A37 12/256 Lavender 5G": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb violet"
+    ]
+  },
+  "A56 12/256 Olive 5G": {
+    "parsed_name": [
+      "Samsung A56 12/256Gb green"
+    ]
+  },
+  "A57 8/128 Icyblue 5G": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb blue"
+    ]
+  },
+  "A57 8/128 Lilac 5G": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb violet"
+    ]
+  },
+  "A57 8/256 Gray 5G": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb grey"
+    ]
+  },
+  "A57 8/256 Icyblue 5G": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb blue"
+    ]
+  },
+  "A57 8/256 Lilac 5G": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb violet"
+    ]
+  },
+  "A57 8/256 Navi 5G": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb navy"
+    ]
+  },
+  "A57 12/256 Icyblue 5G": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb blue"
+    ]
+  },
+  "A57 12/256 Lilac 5G": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb violet"
+    ]
+  },
+  "A57 12/256 Navi 5G": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb navy"
+    ]
+  },
+  "A57 12/512 Gray 5G": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb grey"
+    ]
+  },
+  "A57 12/512 Icyblue 5G": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb blue"
+    ]
+  },
+  "A57 12/512 Lilac 5G": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb violet"
+    ]
+  },
+  "A57 12/512 Navi 5G": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb navy"
+    ]
+  },
+  "AirPods Pro 2 TypeC": {
+    "parsed_name": [
+      "Apple AirPods Pro 2 Type-C"
+    ]
+  },
+  "AirPods Pro 3 TypeC": {
+    "parsed_name": [
+      "Apple AirPods Pro 3 Type-C"
+    ]
+  },
+  "Airpods Max Purple (2024) UsbC": {
+    "parsed_name": [
+      "Apple AirPods Max 2024 violet"
+    ]
+  },
+  "Apple AirTag (4 Pack)": {
+    "parsed_name": [
+      "Apple AirTag"
+    ]
+  },
+  "Apple Pencil Pro": {
+    "parsed_name": [
+      "Apple Pencil Pro"
+    ]
+  },
+  "Apple Pencil USB-C": {
+    "parsed_name": [
+      "Apple Pencil USB-C"
+    ]
+  },
+  "Fit3 40 Gray": {
+    "parsed_name": [
+      "Samsung Fit 3 40mm grey"
+    ]
+  },
+  "Fit3 40 Silver": {
+    "parsed_name": [
+      "Samsung Fit 3 40mm silver"
+    ]
+  },
+  "Galaxy Buds3 FE Black R420": {
+    "parsed_name": [
+      "Samsung Buds 3 FE black"
+    ]
+  },
+  "Galaxy Buds3 FE White R420": {
+    "parsed_name": [
+      "Samsung Buds 3 FE white"
+    ]
+  },
+  "Galaxy Buds3 Silver R530": {
+    "parsed_name": [
+      "Samsung Buds 3 silver"
+    ]
+  },
+  "Galaxy Buds4 Pro White R640": {
+    "parsed_name": [
+      "Samsung Buds 4 Pro white"
+    ]
+  },
+  "Galaxy Buds Core Black R410": {
+    "parsed_name": [
+      "Samsung Buds Core black"
+    ]
+  },
+  "Galaxy Buds Core White R410": {
+    "parsed_name": [
+      "Samsung Buds Core white"
+    ]
+  },
+  "Galaxy Watch 8 Classic 46 Black L500": {
+    "parsed_name": [
+      "Samsung Watch 8 Classic 46mm black"
+    ]
+  },
+  "Galaxy Watch Ultra 47 Titanium Blue LTE L705 (2025)": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 blue"
+    ]
+  },
+  "Galaxy Watch Ultra 47 Titanium Gray LTE L705 (2025)": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 grey"
+    ]
+  },
+  "S25 12/256 Ice Blue 5G": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb blue"
+    ]
+  },
+  "S25 12/256 Navi 5G": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb navy"
+    ]
+  },
+  "S25 12/256 Silver 5G": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb silver"
+    ]
+  },
+  "S25 Ultra 12/256 Black 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb black"
+    ]
+  },
+  "S25 Ultra 12/256 Gray 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb grey"
+    ]
+  },
+  "S25 Ultra 12/256 SilverBlue 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb SilverBlue"
+    ]
+  },
+  "S25 Ultra 12/256 WhiteSilver 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb WhiteSilver"
+    ]
+  },
+  "S25 Ultra 12/512 Gray 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/512Gb grey"
+    ]
+  },
+  "S25 Ultra 12/512 SilverBlue 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/512Gb SilverBlue"
+    ]
+  },
+  "S25 Ultra 12/512 WhiteSilver 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/512Gb WhiteSilver"
+    ]
+  },
+  "S26 12/256 White": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb white"
+    ]
+  },
+  "S26 12/512 Cobalt Violet": {
+    "parsed_name": [
+      "Samsung S26 12/512Gb violet"
+    ]
+  },
+  "S26 12/512 Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 12/512Gb blue"
+    ]
+  },
+  "S26 12/512 White": {
+    "parsed_name": [
+      "Samsung S26 12/512Gb white"
+    ]
+  },
+  "S26 Ultra 12/256 Black 5G": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb black"
+    ]
+  },
+  "S26 Ultra 12/256 Cobalt Violet": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb violet"
+    ]
+  },
+  "S26 Ultra 12/256 Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb blue"
+    ]
+  },
+  "S26 Ultra 12/256 White": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb white"
+    ]
+  },
+  "S26 Ultra 12/512 Black": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb black"
+    ]
+  },
+  "S26 Ultra 12/512 Cobalt Violet": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb violet"
+    ]
+  },
+  "S26 Ultra 12/512 Pink Gold": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb PinkGold"
+    ]
+  },
+  "S26 Ultra 12/512 White": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb white"
+    ]
+  },
+  "S26 Ultra 16/1tb Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB blue"
+    ]
+  },
+  "S26+ 12/512 Black": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/512Gb black"
+    ]
+  },
+  "S26+ 12/512 Silver": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/512Gb silver"
+    ]
+  },
+  "S26+ 12/512 White": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/512Gb white"
+    ]
+  },
+  "Tab A11 4/64 Gray LTE X135": {
+    "parsed_name": [
+      "Samsung Tab A11 LTE 4/64Gb grey"
+    ]
+  },
+  "Tab A11 4/64 Silver LTE X135": {
+    "parsed_name": [
+      "Samsung Tab A11 LTE 4/64Gb silver"
+    ]
+  },
+  "Tab A11 8/128 Silver LTE X135": {
+    "parsed_name": [
+      "Samsung Tab A11 LTE 8/128Gb silver"
+    ]
+  },
+  "Watch S11 42 Jet Black": {
+    "parsed_name": [
+      "Apple Watch S11 42mm Black"
+    ]
+  },
+  "Watch S11 42 Space Gray": {
+    "parsed_name": [
+      "Apple Watch S11 42mm grey"
+    ]
+  },
+  "Watch S11 46 Silver M/L": {
+    "parsed_name": [
+      "Apple Watch S11 46mm silver"
+    ]
+  },
+  "Watch S11 46 Space Gray M/L": {
+    "parsed_name": [
+      "Apple Watch S11 46mm grey"
+    ]
+  },
+  "Watch SE3 40 Midnight (2025)": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2025 black"
+    ]
+  },
+  "Watch SE3 44 Starlight (2025) M/L": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2025 gold"
+    ]
+  },
+  "Watch Ultra3 49 Black Ti Black Ocean Band (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Black Ti Black Ocean Band"
+    ]
+  },
+  "Z Flip7 12/256 Blue 5G": {
+    "parsed_name": [
+      "Samsung Flip 7 12/256Gb blue"
+    ]
+  },
+  "Z Flip7 12/256 JetBlack 5G": {
+    "parsed_name": [
+      "Samsung Flip 7 12/256Gb Black"
+    ]
+  },
+  "Z Fold7 12/256 Blue 5G": {
+    "parsed_name": [
+      "Samsung Fold 7 12/256Gb blue"
+    ]
+  },
+  "Z Fold7 12/256 Mint 5G": {
+    "parsed_name": [
+      "Samsung Fold 7 12/256Gb green"
+    ]
+  },
+  "Z Fold7 12/256 Silver 5G": {
+    "parsed_name": [
+      "Samsung Fold 7 12/256Gb silver"
+    ]
+  },
+  "iPad 11 A16 256 Pink Wi-Fi (2025)": {
+    "parsed_name": [
+      "Apple iPad 11 Wi-Fi 256Gb pink"
+    ]
+  },
+  "iPad Air 11 M4 128 Blue Wi-Fi (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 128Gb blue"
+    ]
+  },
+  "iPad Air 11 M4 128 Purple Wi-Fi (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 128Gb violet"
+    ]
+  },
+  "iPad Air 11 M4 128 Space Gray Wi-Fi (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 128Gb grey"
+    ]
+  },
+  "iPhone 13 128 Midnight": {
+    "parsed_name": [
+      "Apple iPhone 13 128Gb black"
+    ]
+  },
+  "iPhone 14 128 Blue": {
+    "parsed_name": [
+      "Apple iPhone 14 128Gb blue"
+    ]
+  },
+  "iPhone 14 256 Midnight": {
+    "parsed_name": [
+      "Apple iPhone 14 256Gb black"
+    ]
+  },
+  "iPhone 15 128 Black": {
+    "parsed_name": [
+      "Apple iPhone 15 128Gb black"
+    ]
+  },
+  "iPhone 15 128 Blue": {
+    "parsed_name": [
+      "Apple iPhone 15 128Gb blue"
+    ]
+  },
+  "iPhone 15 256 Black": {
+    "parsed_name": [
+      "Apple iPhone 15 256Gb black"
+    ]
+  },
+  "iPhone 15 256 Blue": {
+    "parsed_name": [
+      "Apple iPhone 15 256Gb blue"
+    ]
+  },
+  "iPhone 15 256 Pink": {
+    "parsed_name": [
+      "Apple iPhone 15 256Gb pink"
+    ]
+  },
+  "iPhone 16 128 Black": {
+    "parsed_name": [
+      "Apple iPhone 16 128Gb black"
+    ]
+  },
+  "iPhone 16 128 Pink": {
+    "parsed_name": [
+      "Apple iPhone 16 128Gb pink"
+    ]
+  },
+  "iPhone 16 128 Teal": {
+    "parsed_name": [
+      "Apple iPhone 16 128Gb Teal"
+    ]
+  },
+  "iPhone 16 128 Ultramarine": {
+    "parsed_name": [
+      "Apple iPhone 16 128Gb blue"
+    ]
+  },
+  "iPhone 16 128 White": {
+    "parsed_name": [
+      "Apple iPhone 16 128Gb white"
+    ]
+  },
+  "iPhone 16 256 Pink": {
+    "parsed_name": [
+      "Apple iPhone 16 256Gb pink"
+    ]
+  },
+  "iPhone 16 Plus 128 Black": {
+    "parsed_name": [
+      "Apple iPhone 16 Plus 128Gb black"
+    ]
+  },
+  "iPhone 16 Plus 128 White": {
+    "parsed_name": [
+      "Apple iPhone 16 Plus 128Gb white"
+    ]
+  },
+  "iPhone 16 Pro 128 Black  (2 sim)": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro 128Gb black"
+    ]
+  },
+  "iPhone 16 Pro 128 Desert  (2 sim)": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro 128Gb Desert"
+    ]
+  },
+  "iPhone 16 Pro 128 Natural  (2 sim)": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro 128Gb Natural"
+    ]
+  },
+  "iPhone 16 Pro Max 256 Desert": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro Max 256Gb Desert"
+    ]
+  },
+  "iPhone 16E 128 White": {
+    "parsed_name": [
+      "Apple iPhone 16E 128Gb white"
+    ]
+  },
+  "iPhone 17 256 Black": {
+    "parsed_name": [
+      "Apple iPhone 17 256Gb black"
+    ]
+  },
+  "iPhone 17 256 Lavender": {
+    "parsed_name": [
+      "Apple iPhone 17 256Gb violet"
+    ]
+  },
+  "iPhone 17 256 Mist Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 256Gb blue"
+    ]
+  },
+  "iPhone 17 256 Sage": {
+    "parsed_name": [
+      "Apple iPhone 17 256Gb Sage"
+    ]
+  },
+  "iPhone 17 256 White": {
+    "parsed_name": [
+      "Apple iPhone 17 256Gb white"
+    ]
+  },
+  "iPhone 17 512 Black": {
+    "parsed_name": [
+      "Apple iPhone 17 512Gb black"
+    ]
+  },
+  "iPhone 17 512 Lavender": {
+    "parsed_name": [
+      "Apple iPhone 17 512Gb violet"
+    ]
+  },
+  "iPhone 17 512 Mist Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 512Gb blue"
+    ]
+  },
+  "iPhone 17 512 Sage": {
+    "parsed_name": [
+      "Apple iPhone 17 512Gb Sage"
+    ]
+  },
+  "iPhone 17 512 White": {
+    "parsed_name": [
+      "Apple iPhone 17 512Gb white"
+    ]
+  },
+  "iPhone 17 Air 512 Sky Blue  (eSIM)": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 512Gb blue"
+    ]
+  },
+  "iPhone 17 Air 512 Space Black  (eSIM)": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 512Gb black"
+    ]
+  },
+  "iPhone 17 Pro 256 Cosmic Orange": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 256Gb orange"
+    ]
+  },
+  "iPhone 17 Pro 256 Deep Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 256Gb blue"
+    ]
+  },
+  "iPhone 17 Pro 512 Cosmic Orange": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 512Gb orange"
+    ]
+  },
+  "iPhone 17 Pro 512 Deep Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 512Gb blue"
+    ]
+  },
+  "iPhone 17 Pro 1TB Cosmic Orange": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 1TB orange"
+    ]
+  },
+  "iPhone 17 Pro 1TB Deep Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 1TB blue"
+    ]
+  },
+  "iPhone 17 Pro Max 2TB Silver": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 2TB silver"
+    ]
+  },
+  "iPhone 17 Pro Max 256 Cosmic Orange": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 256Gb orange"
+    ]
+  },
+  "iPhone 17 Pro Max 256 Deep Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 256Gb blue"
+    ]
+  },
+  "iPhone 17 Pro Max 256 Silver": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 256Gb silver"
+    ]
+  },
+  "iPhone 17 Pro Max 512 Deep Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 512Gb blue"
+    ]
+  },
+  "iPhone 17E 256 Black": {
+    "parsed_name": [
+      "Apple iPhone 17E 256Gb black"
+    ]
+  },
+  "iPhone 17E 256 Pink": {
+    "parsed_name": [
+      "Apple iPhone 17E 256Gb pink"
+    ]
+  },
+  "iPhone 17E 256 White": {
+    "parsed_name": [
+      "Apple iPhone 17E 256Gb white"
+    ]
+  }
 }

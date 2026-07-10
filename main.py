@@ -1,132 +1,204 @@
-# TODO Маме на проверку:
-#  YouTakeAll
-#  LexMag
-#  MiOpt
-#  Шерзод
-#  Шухрат
-
-
-# TODO Сделать создание словаря для YouTakeAll
-
-from src.Parsers.base_parser import BaseParser
-from src.Parsers.mi77_parser import Mi77Parser
-from src.Parsers.a24_parser import A24Parser
-from src.Parsers.lexmag_parser import LexMagParser
-from src.Parsers.likemob_parser import LikeMobParser
-from src.Parsers.mihonor_parser import MiHonorParser
-from src.Parsers.miopt_parser import MiOptParser
-from src.Parsers.mitino_parser import MitinoParser
-from src.Parsers.rustam_parser import RustamParser
-from src.Parsers.sherzod_parser import SherzodParser
-from src.Parsers.shukhrat_parser import ShukhratParser
-from src.Parsers.you_take_all_parser import YouTakeAllParser
-from src.Parsers.our_price_parser import OurPriceParser
+# from src.Parsers.base_parser import BaseParser
+# from src.Parsers.mi77_parser import Mi77Parser
+# from src.Parsers.a24_parser import A24Parser
+# from src.Parsers.lexmag_parser import LexMagParser
+# from src.Parsers.likemob_parser import LikeMobParser
+# from src.Parsers.mihonor_parser import MiHonorParser
+# from src.Parsers.miopt_parser import MiOptParser
+# from src.Parsers.mitino_parser import MitinoParser
+# from src.Parsers.rustam_parser import RustamParser
+# from src.Parsers.sherzod_parser import SherzodParser
+# from src.Parsers.shukhrat_parser import ShukhratParser
+# from src.Parsers.you_take_all_parser import YouTakeAllParser
+# from src.Parsers.our_price_parser import OurPriceParser
 from pathlib import Path
 import json
 import csv
 import os
+from typing import Dict, Any
+from datetime import datetime
+
+# TODO PARSERS:
+#  [x] Митино - базовый
+#  [x] Mi77 - базовый
+#  [x] Шухрат - базовый
+#  [ ] Шерзод
+#  [x] Рустам - базовый
+#  [x] YouTakeAll
+#  [x] MiOpt
+#  [x] MiHonor - базовый
+#  [x] LikeMob - базовый
+#  [ ] LexMag - базовый
+#  [x] A24 - базовый
 
 
-def read_csv(file_path):
-    csv_data = []
-    with open(file_path, 'r', newline='', encoding='utf-8-sig') as file:
-        reader = csv.reader(file, delimiter=';')
-        for row in reader:
-            csv_data.append(row)
-    return csv_data
+def read_json(filename: str) -> Dict | None:
+    """Читает JSON файл и возвращает данные"""
+    try:
+        with open(filename, 'r', encoding='utf-8-sig') as file:
+            data = json.load(file)
+            return data
+    except FileNotFoundError:
+        print(f"Файл {filename} не найден")
+        return None
+    except json.JSONDecodeError as e:
+        print(f"Ошибка парсинга JSON: {e}")
+        return None
 
 
-def write_file(file_path, data):
-    """Запись распаршеных данных в файл формата csv"""
-    with open(file_path, "w", newline='', encoding='utf-8-sig') as file:
-        writer = csv.writer(file, delimiter=";")
-        writer.writerows(data)
+def load_prices(directory: str) -> Dict | None:
+    result = {}
+
+    for file_path in Path(directory).glob('*.json'):
+        key = f"{file_path.stem}"
+
+        with open(file_path, 'r', encoding='utf-8-sig') as file:
+            result[key] = json.load(file)
+
+    return result if result else None
 
 
-def make_price(supplier: BaseParser, current_price: list[list[str]], item_relations: dict):
-    result = current_price
-    supplier_data = supplier.get_parsed_data
-    supplier_data.insert(0, [supplier.get_supplier_name])
-    global column_counter
+def create_inverted_prices_dict(data: Dict) -> Dict | None:
+    result = {}
 
-    column_counter += 1
-    for index, item in enumerate(supplier_data):
-        if index != 0:
-            model_name = item[0]
-            model_price = item[1]
-            if model_name in item_relations.keys():
-                result[item_relations[model_name]].append(model_price)
+    for key, value in data.items():
+        parsed_name = value.get('parsed_name')
+        if parsed_name:
+            if parsed_name not in inverted_dict:
+                inverted_dict[parsed_name] = [key]
             else:
-                # TODO Записывать в ненайденные
-                pass
-        else:
-            result[0].append(item[0])
+                inverted_dict[parsed_name].append(key)
 
-    for row in result:
-        if len(row) < column_counter:
-            row.append('')
+    return result if result else None
+
+
+def save_to_json(data, file_path):
+        """Сохраняет JSON"""
+        with open(f'{file_path}.json', 'w', encoding='utf-8-sig') as file:
+            json.dump(data, file, ensure_ascii=False, indent=2)
+
+
+def craft_csv(price_data: Dict, suppliers: list[str]) -> list[Dict]:
+    result = [{'Название': None, **{supplier: None for supplier in suppliers}}]
+
+    for price_row, item_data in price_data.items():
+        if 'Apple' in item_data['parsed_name']:
+
+            # Берём только 'Рустам' или 'Митино'
+            allowed_keys = {'Рустам', 'Митино'}
+
+            # Добавляем LikeMob для Аирподсов
+            if 'AirPods' in item_data['parsed_name']:
+                allowed_keys.update({'LikeMob'})
+
+            filtered_content = {
+                key: value for key, value in item_data['content'].items()
+                if key in allowed_keys
+            }
+
+            result.append({'Название': item_data['raw_name'], **filtered_content})
+
+        else:
+            result.append({'Название': item_data['raw_name'], **item_data['content']})
 
     return result
 
 
-output_dir = Path('./src/Parsed_Data')
-json_dump_dir = Path('./src/Data/Dictionaries/New')
+def clean_duplicates(data):
+    """
+    Оставляет полные данные только для первого вхождения каждого названия,
+    для остальных дубликатов оставляет только ключ "Название"
+    """
+    seen = set()
+    result = []
 
-mi77_file_path = './src/Raw_Data/mi77.txt'
-a24_file_path = './src/Raw_Data/A24.txt'
-lexmag_file_path = './src/Raw_Data/Lexmag.txt'
-likemob_file_path = './src/Raw_Data/LikeMob.txt'
-mihonor_file_path = './src/Raw_Data/MiHonor.txt'
-miopt_file_path = './src/Raw_Data/MiOpt.txt'
-mitino_file_path = './src/Raw_Data/Митино.txt'
-rustam_file_path = './src/Raw_Data/Рустам.txt'
-sherzod_file_path = './src/Raw_Data/Шерзод.txt'
-shukhrat_file_path = './src/Raw_Data/Шухрат.txt'
-youtakeall_file_path = './src/Raw_Data/YouTakeAll.txt'
-our_price_path = './src/Raw_Data/our_price.csv'
+    for item in data:
+        name = item.get('Название')
 
-mi77_parser = Mi77Parser(mi77_file_path, output_dir, json_dump_dir)
-a24_parser = A24Parser(a24_file_path, output_dir, json_dump_dir)
-lexmag_parser = LexMagParser(lexmag_file_path, output_dir, json_dump_dir)
-likemob_parser = LikeMobParser(likemob_file_path, output_dir, json_dump_dir)
-mihonor_parser = MiHonorParser(mihonor_file_path, output_dir, json_dump_dir)
-miopt_parser = MiOptParser(miopt_file_path, output_dir, json_dump_dir)
-mitino_parser = MitinoParser(mitino_file_path, output_dir, json_dump_dir)
-rustam_parser = RustamParser(rustam_file_path, output_dir, json_dump_dir)
-sherzod_parser = SherzodParser(sherzod_file_path, output_dir, json_dump_dir)
-shukhrat_parser = ShukhratParser(shukhrat_file_path, output_dir, json_dump_dir)
-youtakeall_parser = YouTakeAllParser(youtakeall_file_path, output_dir, json_dump_dir)
-our_price_parser = OurPriceParser(our_price_path, output_dir, json_dump_dir)
+        # Пропускаем заголовок (где Название = None)
+        if name is None:
+            result.append(item)
+            continue
 
-mi77_parser.execute()
-a24_parser.execute()
-lexmag_parser.execute()
-likemob_parser.execute()
-mihonor_parser.execute()
-miopt_parser.execute()
-mitino_parser.execute()
-rustam_parser.execute()
-sherzod_parser.execute()
-shukhrat_parser.execute()
-youtakeall_parser.execute()
-our_price_parser.execute()
-
-column_counter = 1
-relations = {}
-nomenclature = read_csv('./src/Raw_Data/our_price.csv')
-parsed_data_dir = './src/Parsed_Data'
-all_parsers = [mi77_parser, a24_parser, lexmag_parser, likemob_parser, mihonor_parser, miopt_parser, mitino_parser,
-               rustam_parser, sherzod_parser, shukhrat_parser, youtakeall_parser]
-
-for row, elements in enumerate(our_price_parser.get_parsed_data):
-    for element in elements:
-        if element in relations.keys():
-            # TODO ВОЗМОЖНО +1 А НЕ +2
-            relations[f'{element} {row + 1}'] = row + 1
+        if name in seen:
+            # Это дубликат - оставляем только название
+            result.append({'Название': name})
         else:
-            relations[element] = row + 1
+            # Первое вхождение - оставляем все данные
+            result.append(item)
+            seen.add(name)
 
-for parser in all_parsers:
-    nomenclature = make_price(parser, nomenclature, relations)
+    return result
 
-write_file('Результат.csv', nomenclature)
+
+def write_csv(data: list[Any], workdir: str = '.') -> None:
+    with open(f'{workdir}/Результат.csv', 'w', newline='', encoding='utf-8-sig') as file:
+        writer = csv.DictWriter(file, fieldnames=data[0].keys(), delimiter=';')
+        writer.writeheader()
+        writer.writerows(data[1:])
+
+
+def update_price_with_supplier_data(supplier_price_data, our_price, inverted_dict) -> Dict:
+
+    result = our_price
+
+    for supplier_name, items in supplier_price_data.items():
+        for item in items:
+            if item in inverted_dict.keys():
+                target_indexes = inverted_dict[item]
+                price = supplier_price_data[supplier_name][item]['content']
+
+                for index in target_indexes:
+                    target_region = result[index]['region'][0]
+                    target_content = result[index]['content']
+
+                    if target_region == 'RU':
+                        if target_region in price:
+                            if supplier_name not in target_content or price[target_region] < target_content[
+                                supplier_name]:
+                                target_content[supplier_name] = price[target_region]
+
+                    elif target_region == 'EU':
+                        for target_region in price:
+                            if target_region not in ['RU', 'GB']:
+                                if supplier_name not in target_content or \
+                                        price[target_region] < target_content[supplier_name]:
+                                    target_content[supplier_name] = price[target_region]
+
+                    elif target_region is None:
+                        restricted_regions = ['GB']
+
+                        # Ищем аналогичную позицию с другими регионами и не добавляем их в ячейку
+                        if len(target_indexes) > 1:
+                            regions = []
+                            for target_index in target_indexes:
+                                regions += result[target_index]["region"]
+                            restricted_regions += [region for region in regions if region is not None]
+
+                        for target_region in price:
+                            if target_region not in restricted_regions:
+                                if supplier_name not in target_content or \
+                                        price[target_region] < target_content[supplier_name]:
+                                    target_content[supplier_name] = price[target_region]
+                    else:
+                        if target_region in price:
+                            if supplier_name not in target_content or price[target_region] < target_content[
+                                supplier_name]:
+                                target_content[supplier_name] = price[target_region]
+
+    return result
+
+
+current_datetime = datetime.now().strftime("%Y-%m-%d")
+parsed_prices_directory = f'./src/Parsed_Data/{current_datetime}'
+supplier_price_data = load_prices(parsed_prices_directory)
+our_price = supplier_price_data.pop('our_price')
+suppliers = [key for key in supplier_price_data.keys()]
+inverted_dict = create_inverted_prices_dict(our_price)
+
+our_price = update_price_with_supplier_data(supplier_price_data, our_price, inverted_dict)
+
+crafted_csv = craft_csv(our_price, suppliers)
+crafted_csv = clean_duplicates(crafted_csv)
+
+write_csv(crafted_csv)

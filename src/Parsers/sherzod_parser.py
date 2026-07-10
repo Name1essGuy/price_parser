@@ -2,6 +2,7 @@ from abc import ABC
 from base_parser import BaseParser
 import re
 import variables
+from typing import Dict
 
 
 class SherzodParser(BaseParser, ABC):
@@ -16,7 +17,7 @@ class SherzodParser(BaseParser, ABC):
                      'Intel Core', 'MagicBook X14', '₽', 'Slim']
     SKIP_POSITIONS = ['HUAWEI MatePad Pro 12.2 WiFi🇷🇺12/512']
 
-    def remove_price(self, line: str) -> tuple[str, int]:
+    def extract_price(self, line: str) -> tuple[str, int]:
         """
         Извлекает цену из строки с товаром.
         """
@@ -59,33 +60,8 @@ class SherzodParser(BaseParser, ABC):
         result = line
         return result
 
-    def line_parser(self, line):
-        """Генератор комбинаций региона и цвета для позиции"""
-        # Сбор всех регионов позиции
-        line, flags = self.determine_regions(line, self.EMOJI_TO_COUNTRY)
-
-        # Выделение цвета/цветов позиции
-        line, color = self.determine_color(line, self.COLOR)
-
-        # Выделение цены и модели
-        price_int = 0
-        match = re.findall(r'\d+', line)
-        if match:
-            price_int = max(match, key=int)
-
-        model = line.replace(str(price_int), '').strip()
-        model, memory = self.extract_memory(model)
-
-        if flags:
-            for flag in flags:
-                if not memory:
-                    memory = None
-                yield [model, memory, color, flag, price_int]
-        else:
-            yield [model, memory, color, flags, price_int]
-
-    def parse(self) -> list[list[str | int]]:
-        self.parsed_data = []
+    def parse(self) -> Dict:
+        self.parsed_data = {}
         hold_name = None
         new_positions_json_data = {}
         for item in self.raw_data:
@@ -100,26 +76,56 @@ class SherzodParser(BaseParser, ABC):
 
             if not hold_name:
                 if self.line_validation(item):
-                    clean_item = self.line_cleaner(item)
-                    item_name, item_price = self.remove_price(item)
-                    is_approved = self.check_approved_position(item_name)
+                    # Преобразовываем строку
+                    clean_item = self.line_cleaner(item)  # Очистка от мусора
+                    raw_string, item_price = self.extract_price(clean_item)  # Экстракция цены
+                    raw_item_name, item_regions = self.extract_regions(raw_string,
+                                                                       self.EMOJI_TO_COUNTRY)  # Экстракция регионов
+                    is_approved = self.check_approved_position(raw_string)  # Проверка по одобренному словарю
+
                     if is_approved:
-                        self.parsed_data.append([is_approved, item_price])
+                        for _ in is_approved['parsed_name']:
+                            approved_item_name = _
+                            if approved_item_name not in self.parsed_data:
+                                self.parsed_data[approved_item_name] = {"content": {}}
+
+                            content = self.parsed_data[approved_item_name]["content"]
+
+                            if item_regions:
+                                for region in item_regions:
+                                    if region not in content or region < content[region]:
+                                        content[region] = item_price
+                            else:
+                                if item_regions not in content or item_regions < content[item_regions]:
+                                    content[item_regions] = item_price
+
                     else:
-                        # TODO УДАЛИТЬ ПОСЛЕ ОТЛАДКИ
-                        # self.parsed_data.append([item])
-                        # ==========================
-                        # print(f"Обрабатываем: {clean_item}")
-                        for model, memory, color, region, price in self.line_parser(clean_item):
+                        for model, memory, color, region, price in self.line_parser(clean_item, item_regions, item_price):
                             manufacturer, model = self.standardize_model_name(model, memory)
-                            crafted_csv = self.csv_list_crafter(manufacturer, model, memory, color, region, price)
-                            new_positions_json_data[item_name] = crafted_csv[0]
-                            self.parsed_data.append(crafted_csv)
-                        # TODO УДАЛИТЬ ПОСЛЕ ОТЛАДКИ
-                        # self.parsed_data.append([])
-                        # ==========================
+                            parsed_item_name, parsed_item_region, parsed_item_price = self.data_crafter(manufacturer,
+                                                                                                        model, memory,
+                                                                                                        color, region,
+                                                                                                        price)
+                            # Если товара нет — создаём
+                            if parsed_item_name not in self.parsed_data:
+                                self.parsed_data[parsed_item_name] = {"content": {}}
+
+                            # Работаем с content
+                            content = self.parsed_data[parsed_item_name]["content"]
+
+                            # Если региона нет или цена меньше — добавляем/обновляем
+                            if parsed_item_region not in content or parsed_item_price < content[parsed_item_region]:
+                                content[parsed_item_region] = parsed_item_price
+
+                            if raw_item_name not in new_positions_json_data:
+                                new_positions_json_data[raw_item_name] = {"parsed_name": [parsed_item_name]}
+                            elif parsed_item_name not in new_positions_json_data[raw_item_name]["parsed_name"]:
+                                new_positions_json_data[raw_item_name]["parsed_name"].append(parsed_item_name)
+
+        # Сохраняем все новые позиции в JSON
         if new_positions_json_data:
-            self.create_approved_dict(new_positions_json_data)
+            self.save_to_json(new_positions_json_data,
+                              f'{self.new_positions_json_dir}/{self.file_path.stem}_dictionary')
         return self.parsed_data
 
 

@@ -5,7 +5,6 @@ import variables
 
 
 class ShukhratParser(BaseParser, ABC):
-
     # Константы для маппинга флага в текст
     EMOJI_TO_COUNTRY = variables.EMOJI_TO_COUNTRY
 
@@ -13,80 +12,167 @@ class ShukhratParser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = []
+    SKIP_PATTERNS = ['Intel', 'Asus']
     SKIP_EMOJIS = ['☄', '🔥', '📱']
+
+    YANDEX_COLORS = {'Бирюзовый': ['Берюзовый', 'Бирюзовая'],
+                     'Фиолетовый': ['Фиолетовая'],
+                     'Чёрный': ['Черная', 'Чёрная', 'Черный'],
+                     'Изумрудный': ['Изумруд'],
+                     'Зелёный': ['Зелёная', 'Зеленая'],
+                     'Коралловый': ['Коралловая'],
+                     'Розовый': ['Розовая'],
+                     'Серый': ['Серая'],
+                     'Синий': ['Синяя'],
+                     'Бежевый': ['Бежевая'],
+                     'Желтый': ['Желтая'],
+                     'Красный': ['Красная'],
+                     'Оранжевый': ['Оранжевая'],
+                     'Малиновый': ['Малиновая'],
+                     'Антрацит': [],
+                     'Песочный': ['Песочная'],
+                     'Медный': ['Медная'],
+                     'Кобальт': []
+                     }
 
     def line_validation(self, line) -> bool:
         if not any(char.isdigit() for char in line):
             return False
 
-        if any(emoji in line for emoji in self.SKIP_EMOJIS):
+        temp = line.lower()
+        for flag in self.EMOJI_TO_COUNTRY.keys():
+            temp = temp.replace(flag, '')
+        temp = temp.replace('gb', '')
+
+        if not any(char.isalpha() for char in temp):
+            return False
+
+        if any(emoji in line for emoji in self.SKIP_EMOJIS) or any(pattern in line for pattern in self.SKIP_PATTERNS):
             return False
         return True
 
     def line_cleaner(self, line) -> str:
         """Очистка строки от мусора"""
-        result = line
+        pattern = r'\[.*?\].*?: '
+        result = re.sub(pattern, '', line)
+
         return result
 
-    def remove_price(self, line: str) -> tuple[str, int]:
-        """
-        Удаляет цену из строки, оставляя флаг.
+    def extract_price(self, line: str) -> tuple[str, int]:
 
-        Args:
-            line: Исходная строка вида "Galaxy A57 8/256 Lilac 31500🇰🇿"
+        redacted_line = line
 
-        Returns:
-            tuple[str, int]: (строка без цены, цена)
-        """
-        if not line or not line.strip():
-            return line, 0
+        match = [int(x) for x in re.findall(r'\d+', line)]
+        price = max(match if match else None)
+        if price:
+            redacted_line = redacted_line.replace(str(price), '')
+        return redacted_line, price
 
-        original = line.strip()
+    def extract_colors(self, line: str, color_pool: dict) -> tuple[str, tuple[str] | str | None]:
+        """Определяет цвет из строки и возвращает (цвет, оставшаяся_строка)"""
 
-        # Паттерн для поиска цены и флага в конце строки
-        # Ищем: пробелы (опционально) + цифры + флаги (2+ символов эмодзи) в конце
-        # Используем \S для захвата флагов как non-whitespace символы
-        pattern = r'\s*(\d+)([\U0001F1E6-\U0001F1FF]{2,})$'
+        # Список исключений (слова, которые не должны считаться цветами)
+        COLOR_EXCEPTIONS = ['redmi', 'blackview']
 
-        match = re.search(pattern, original)
+        normalized_line = line.lower().replace(' ', '')
 
-        if match:
-            price = int(match.group(1))
-            flags = match.group(2)
+        if any(trigger.lower() in line.lower() for trigger in ['Яндекс', 'Станция']):
+            color_pool = self.YANDEX_COLORS
 
-            # Удаляем цену, оставляя флаги
-            cleaned = re.sub(pattern, f' {flags}', original)
-            cleaned = re.sub(r'\s+', ' ', cleaned).strip()
+        candidates = []
+        for color_key, synonyms in color_pool.items():
+            norm_key = color_key.lower().replace(' ', '')
+            if norm_key:
+                candidates.append((len(norm_key), norm_key, color_key, True, color_key))
 
-            return cleaned, price
+            for synonym in synonyms:
+                norm_syn = synonym.lower().replace(' ', '')
+                if norm_syn:
+                    candidates.append((len(norm_syn), norm_syn, synonym, False, color_key))
 
-        return original, 0
+        candidates.sort(key=lambda x: x[0], reverse=True)
 
-    def line_parser(self, line):
-        """Генератор комбинаций региона и цвета для позиции"""
-        # Сбор всех регионов позиции
-        line, flags = self.determine_regions(line, self.EMOJI_TO_COUNTRY)
+        best_match = None
+        best_match_original = None
+        best_color_key = None
+        best_start = None
+        best_end = None
 
-        # Выделение цвета/цветов позиции
-        line, color = self.determine_color(line, self.COLOR)
+        original_line = line
 
-        # Выделение цены и модели
-        price_int = 0
-        match = re.search(r'(\d+)$', line)  # Ищет цифры в конце строки
-        if match:
-            price_int = int(match.group(1))
+        for length, norm_candidate, original_candidate, is_key, color_key in candidates:
+            pattern_parts = []
+            for char in original_candidate:
+                if char == ' ':
+                    pattern_parts.append(r'\s+')
+                else:
+                    pattern_parts.append(re.escape(char))
+            pattern_word = r'(?<!\w)' + r''.join(pattern_parts) + r'(?!\w)'
 
-        model = line.replace(str(price_int), '').strip()
-        model, memory = self.extract_memory(model)
+            match = re.search(pattern_word, original_line, re.IGNORECASE)
 
-        if flags:
-            for flag in flags:
-                if not memory:
-                    memory = None
-                yield [model, memory, color, flag, price_int]
-        else:
-            yield [model, memory, color, flags, price_int]
+            if not match:
+                pattern_anywhere = r''.join(pattern_parts)
+                match = re.search(pattern_anywhere, original_line, re.IGNORECASE)
+
+            if match:
+                # Проверка на исключения
+                matched_text = match.group().lower()
+                should_skip = False
+
+                # Проверяем все исключения
+                for exception in COLOR_EXCEPTIONS:
+                    # Проверяем контекст вокруг совпадения
+                    context_start = max(0, match.start() - len(exception))
+                    context_end = min(len(original_line), match.end() + len(exception))
+                    context = original_line[context_start:context_end].lower()
+
+                    # Проверяем, является ли найденное слово частью исключения
+                    if exception in context:
+                        # Проверяем точное совпадение с исключением в позиции match
+                        exception_start = context.find(exception)
+                        if exception_start != -1:
+                            # Вычисляем глобальную позицию исключения
+                            global_exception_start = context_start + exception_start
+                            global_exception_end = global_exception_start + len(exception)
+
+                            # Проверяем пересечение с найденным совпадением
+                            if (match.start() >= global_exception_start and
+                                    match.end() <= global_exception_end):
+                                should_skip = True
+                                break
+
+                            # Проверяем частичное пересечение
+                            if (match.start() < global_exception_end and
+                                    match.end() > global_exception_start):
+                                # Если это часть исключения, пропускаем
+                                should_skip = True
+                                break
+
+                if not should_skip:
+                    best_match = match.group()
+                    best_match_original = original_candidate
+                    best_color_key = color_key
+                    best_start = match.start()
+                    best_end = match.end()
+                    break
+
+        if not best_match:
+            return line, None
+
+        cleaned_line = line[:best_start] + line[best_end:]
+        cleaned_line = re.sub(r'\s+', ' ', cleaned_line).strip()
+
+        print(line)
+        print(f'        best_color_key = {best_color_key}')
+        print(f'        cleaned_line = {cleaned_line}')
+
+        # Замена цвета у Honor 400
+        if cleaned_line.lower().startswith('honor 400'):
+            if best_color_key == 'grey':
+                best_color_key = 'silver'
+
+        return cleaned_line, best_color_key
 
 
 raw_data_path = '../Raw_Data/Шухрат.txt'

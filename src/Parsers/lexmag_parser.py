@@ -23,7 +23,7 @@ class LexMagParser(BaseParser, ABC):
         result = line
         return result
 
-    def remove_price(self, line: str) -> tuple[str, int]:
+    def extract_price(self, line: str) -> tuple[str, int]:
         """
         Выделяет цену из строки и возвращает очищенную строку и цену.
 
@@ -62,10 +62,10 @@ class LexMagParser(BaseParser, ABC):
     def line_parser(self, line):
         """Генератор комбинаций региона и цвета для позиции"""
         # Сбор всех регионов позиции
-        line, flags = self.determine_regions(line, self.EMOJI_TO_COUNTRY)
+        line, flags = self.extract_regions(line, self.EMOJI_TO_COUNTRY)
 
         # Выделение цвета/цветов позиции
-        line, color = self.determine_color(line, self.COLOR)
+        line, color = self.extract_colors(line, self.COLOR)
 
         # Выделение цены и модели
         price_int = 0
