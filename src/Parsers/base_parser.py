@@ -100,6 +100,7 @@ class BaseParser(ABC):
         - строку, если в словаре строка (один регион)
         - None, если позиция не найдена
         """
+        print(f'item_name = {item_name}')
         if item_name in self.approved_dictionary.keys():
             return self.approved_dictionary[item_name]
         return None
@@ -107,6 +108,66 @@ class BaseParser(ABC):
     @abstractmethod
     def extract_price(self, line: str) -> tuple[str, int]:
         pass
+
+    def extract_memory_old(self, model: str) -> tuple[str, str | None]:
+        """Извлекает память из модели и возвращает (модель_без_памяти, память)"""
+
+        # 1. Паттерн: цифры/цифры + опционально Gb/Tb (пример: 12/256gb, 8/1Tb)
+        memory_match = re.search(r'(\d+/\d+)\s*(GB?|TB?)?\b', model, re.IGNORECASE)
+
+        if memory_match:
+            memory = memory_match.group(1)  # Берем "12/256" или "8/1"
+            unit = memory_match.group(2) if memory_match.group(2) else ''
+
+            if '1024' in memory:
+                memory = memory.replace('1024', '1')
+                unit = 'TB'
+
+            # Нормализуем единицу измерения
+            if unit and unit.upper().startswith('T'):
+                memory = f"{memory}TB"
+            elif unit and unit.upper().startswith('G'):
+                memory = f"{memory}Gb"
+            else:
+                # Если единицы нет, проверяем вторую цифру
+                _, second_part = memory.split('/')
+                if second_part in ('1', '2'):
+                    memory = f"{memory}TB"
+                else:
+                    memory = f"{memory}Gb"
+
+            model_clean = model.replace(memory_match.group(0), '').strip()
+            model_clean = ' '.join(model_clean.split())
+            return model_clean, memory
+
+        # 2. Паттерн: цифры + Gb или Tb (пример: 256Gb, 2Tb)
+        memory_match = re.search(r'\b(\d+(?:\.\d+)?)\s*(GB?|TB?)\b', model, re.IGNORECASE)
+
+        if memory_match:
+            value = memory_match.group(1)
+            unit = memory_match.group(2)
+
+            # Нормализуем единицу измерения
+            if unit.upper().startswith('T'):
+                memory = f"{value}TB"
+            else:
+                memory = f"{value}Gb"
+
+            model_clean = model.replace(memory_match.group(0), '').strip()
+            model_clean = ' '.join(model_clean.split())
+            return model_clean, memory
+
+        # 3. Конкретные цифры: 32, 64, 128, 256, 512 (без единиц измерения)
+        memory_match = re.search(r'\b(32|64|128|256|512)\b', model)
+
+        if memory_match:
+            memory = memory_match.group(1) + 'Gb'  # По умолчанию добавляем Gb
+            model_clean = model.replace(memory_match.group(0), '').strip()
+            model_clean = ' '.join(model_clean.split())
+            return model_clean, memory
+
+        # 4. Ничего не нашли
+        return model, None
 
     def extract_memory(self, model: str) -> tuple[str, str | None]:
         """Извлекает память из модели и возвращает (модель_без_памяти, память)"""
@@ -140,7 +201,15 @@ class BaseParser(ABC):
             return model_clean, memory
 
         # 2. Паттерн: цифры + Gb или Tb (пример: 256Gb, 2Tb)
-        memory_match = re.search(r'\b(\d+(?:\.\d+)?)\s*(GB?|TB?)\b', model, re.IGNORECASE)
+        # Игнорируем " 5G ", " 5g ", " 5G" и " 5g"
+        # Сначала проверяем, не является ли это " 5G" или " 5g"
+        if re.search(r'\s5[Gg]\b', model):
+            # Удаляем " 5G" или " 5g" из строки для поиска
+            temp_model = re.sub(r'\s5[Gg]\b', '', model)
+        else:
+            temp_model = model
+
+        memory_match = re.search(r'(\d+(?:\.\d+)?)\s*(GB?|TB?)\b', temp_model, re.IGNORECASE)
 
         if memory_match:
             value = memory_match.group(1)
@@ -343,15 +412,12 @@ class BaseParser(ABC):
                     manufacturer = manufacturer_name
                     standardized_model_name = model_name
 
-        # print(f'        standardized_model_name = {standardized_model_name} model = {model}')
-
         return manufacturer
 
     def format_model_name(self, manufacturer: str | None, model: str | None, mapping: dict[str, list[dict | str]]):
         result = ''
         result_list = []
 
-        # print(f'        Перед Форматом: {model}')
         if not model or not manufacturer:
             return f'Unknown_model_name:({model})'
 
@@ -362,7 +428,6 @@ class BaseParser(ABC):
                 if model.lower() in lower_keys:
                     standardized_model_name = next(k for k in element.keys() if k.lower() == model.lower())
                     result = standardized_model_name
-                    # print(f'        Точное совпадение найдено: {result}')
                     break
 
                 # Если не найдено, то перебираем
@@ -376,7 +441,6 @@ class BaseParser(ABC):
                             if synonym.lower().replace(' ', '') in model.lower().replace(' ', ''):
                                 result_list.append(synonym)
 
-                    # print(f'        result_list = {result_list}')
 
                     for estimated_model in result_list:
                         if len(estimated_model) > len(result):
@@ -386,7 +450,6 @@ class BaseParser(ABC):
                         for synonym in synonyms:
                             if result == synonym:
                                 result = standardized_model_name
-        # print(f'        После Формата: {result}')
         return result if result != '' else None
 
     def standardize_model_name(self, model, memory) -> tuple[str, str]:
@@ -408,7 +471,6 @@ class BaseParser(ABC):
                 manufacturer = self.determine_manufacturer(estimated_manufacturers, model, memory)
                 standardized_model = self.format_model_name(manufacturer, model, manufacturer_mapping)
 
-        # print(f'        После format: manufacturer: {manufacturer} model: {standardized_model}')
         return manufacturer if manufacturer else 'Unknown_manufacturer', standardized_model if standardized_model else f'Unknown_model_name:({model})'
 
     def line_parser(self, line: str, regions: list[str], price: int):
@@ -420,7 +482,6 @@ class BaseParser(ABC):
         # Экстракция памяти
         model, memory = self.extract_memory(line)
 
-        print(f'            model = {model}')
 
         if not memory:
             memory = None
@@ -464,7 +525,6 @@ class BaseParser(ABC):
                 is_approved = self.check_approved_position(raw_item_name)              # Проверка по одобренному словарю
 
 
-                print(raw_item_name)
                 # Совпадение с одобренной позицией
                 if is_approved:
                     for _ in is_approved['parsed_name']:

@@ -39,21 +39,6 @@
       "Apple AirPods Max 2 2026 gold"
     ]
   },
-  "⌚️Watch 11 42 Rose Gold": {
-    "parsed_name": [
-      "Apple iPhone 11 RoseGold"
-    ]
-  },
-  "⌚️Watch 11 42 Black": {
-    "parsed_name": [
-      "Apple iPhone 11 black"
-    ]
-  },
-  "⌚️Watch 11 46 Jat Black": {
-    "parsed_name": [
-      "Apple iPhone 11 black"
-    ]
-  },
   "A37  8/256 Black": {
     "parsed_name": [
       "Samsung A37 8/256Gb black"
@@ -142,16 +127,6 @@
   "S26 Ultra 12/256 Black": {
     "parsed_name": [
       "Samsung S26 Ultra 12/256Gb black"
-    ]
-  },
-  "🇬🇹S26 Ultra 12/512 Violet": {
-    "parsed_name": [
-      "Samsung S26 Ultra 12/512Gb violet"
-    ]
-  },
-  "🇬🇹S26 Ultra 12/512 Black": {
-    "parsed_name": [
-      "Samsung S26 Ultra 12/512Gb black"
     ]
   },
   "S26 Ultra 16/1TB Black": {
@@ -377,6 +352,296 @@
   "Станция Мини 3 Про Серебристый": {
     "parsed_name": [
       "Яндекс Станция Мини 3 Про Серый"
+    ]
+  },
+  "🎧AirPods 4": {
+    "parsed_name": [
+      "Apple AirPods 4"
+    ]
+  },
+  "🎧AirPods 4  ANC": {
+    "parsed_name": [
+      "Apple AirPods 4 ANC"
+    ]
+  },
+  "🎧AirPods Pro 2 USB-C": {
+    "parsed_name": [
+      "Apple AirPods Pro 2 Type-C"
+    ]
+  },
+  "🎧AirPods Pro 3": {
+    "parsed_name": [
+      "Apple AirPods Pro 3 Type-C"
+    ]
+  },
+  "🎧AirPods Max (2024) Midnight": {
+    "parsed_name": [
+      "Apple AirPods Max 2024 black"
+    ]
+  },
+  "🎧AirPods Max (2024) Starlight": {
+    "parsed_name": [
+      "Apple AirPods Max 2024 gold"
+    ]
+  },
+  "🎧Airpods Max 2026 Purple": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 violet"
+    ]
+  },
+  "🎧AirPods Max (2026) Blue": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 blue"
+    ]
+  },
+  "🎧AirPods Max (2026) Starlight": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 gold"
+    ]
+  },
+  "⌚️Watch 11 42 Rose Gold": {
+    "parsed_name": [
+      "Apple Watch S11 42mm RoseGold"
+    ]
+  },
+  "⌚️Watch 11 42 JatBlack": {
+    "parsed_name": [
+      "Apple Watch S11 42mm black"
+    ]
+  },
+  "⌚️Watch 11 42 Silver": {
+    "parsed_name": [
+      "Apple Watch S11 42mm silver"
+    ]
+  },
+  "⌚️Watch 11 46 Black": {
+    "parsed_name": [
+      "Apple Watch S11 46mm black"
+    ]
+  },
+  "⌚️Watch 11 46 Gray": {
+    "parsed_name": [
+      "Apple Watch S11 46mm grey"
+    ]
+  },
+  "⌚️Watch 11 46 Rose Gold": {
+    "parsed_name": [
+      "Apple Watch S11 46mm RoseGold"
+    ]
+  },
+  "A07 4/128 Black": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb black"
+    ]
+  },
+  "A36 8/128  Black": {
+    "parsed_name": [
+      "Samsung A36 8/128Gb black"
+    ]
+  },
+  "A37  8/256 Graygreen": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb green"
+    ]
+  },
+  "A57  8/256 Gray": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb grey"
+    ]
+  },
+  "A57 12/256 Navy": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb navy"
+    ]
+  },
+  "S25 12/256 Silver Shadow": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb silver"
+    ]
+  },
+  "S26 12/256 Black": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb black"
+    ]
+  },
+  "S26  12/256 Violet": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb violet"
+    ]
+  },
+  "S26 Ultra 12/512 Blue": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb blue"
+    ]
+  },
+  "S26 Ultra 12/512 Violet": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb violet"
+    ]
+  },
+  "S26 Ultra 12/512 Black": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb black"
+    ]
+  },
+  "Flip 7 12/512 Blue": {
+    "parsed_name": [
+      "Samsung Flip 7 12/512Gb blue"
+    ]
+  },
+  "Fold 7 12/512 Blue Shadow": {
+    "parsed_name": [
+      "Samsung Fold 7 12/512Gb blue"
+    ]
+  },
+  "Fold 7 12/512 Jet Black": {
+    "parsed_name": [
+      "Samsung Fold 7 12/512Gb black"
+    ]
+  },
+  "⌚️Watch8 40mm Graphite": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm grey"
+    ]
+  },
+  "⌚️Watch8 44mm Silver": {
+    "parsed_name": [
+      "Samsung Watch 8 44mm silver"
+    ]
+  },
+  "🎧Buds 3 Pro Silver": {
+    "parsed_name": [
+      "Samsung Buds 3 Pro silver"
+    ]
+  },
+  "🎧Buds 4 Black": {
+    "parsed_name": [
+      "Samsung Buds 4 black"
+    ]
+  },
+  "Note 15 Pro 8/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb black"
+    ]
+  },
+  "Note 15 Pro 8/256 Titan": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb titanium"
+    ]
+  },
+  "Note 15 Pro 12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 12/512Gb black"
+    ]
+  },
+  "Note 15 Pro+ 12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 12/512Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro  12/1TB Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB blue"
+    ]
+  },
+  "Redmi pad 2 pro 8/256 silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro Wi-Fi 8/256Gb silver"
+    ]
+  },
+  "POCO X8 Pro 12/512 Green": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb green"
+    ]
+  },
+  "POCO X8 Pro Max  12/512 Black": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb black"
+    ]
+  },
+  "HUAWEI Pura 80 12/256 White": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb white"
+    ]
+  },
+  "HUAWEI Pura 80 12/256 Gold": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb gold"
+    ]
+  },
+  "HUAWEI Pura 80 12/256 Black": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb black"
+    ]
+  },
+  "A17 6/128 Black": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb black"
+    ]
+  },
+  "A17 6/128 Blue": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb blue"
+    ]
+  },
+  "A17 6/128 Gray": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb grey"
+    ]
+  },
+  "A57 8/256 Ice Blue": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb blue"
+    ]
+  },
+  "S26 12/256 Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb blue"
+    ]
+  },
+  "S26 Ultra 12/256 Violet": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb violet"
+    ]
+  },
+  "Xiaomi 17  12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17 12/512Gb black"
+    ]
+  },
+  "Redmi Pad 2 WIFI 8/256 Green": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 8/256Gb green"
+    ]
+  },
+  "Redmi Pad 2 4G 8/256 Gray": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 8/256Gb grey"
+    ]
+  },
+  "Станция Мини 3 Чёрный": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 black"
+    ]
+  },
+  "Станция Мини 3 Фиолетовый": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Фиолетовый"
+    ]
+  },
+  "Станция Мини 3 Серый": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Серый"
+    ]
+  },
+  "Станция Мини 3 Бирюзовый": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Бирюзовый"
+    ]
+  },
+  "Макс с Zigbee Зелёный": {
+    "parsed_name": [
+      "Яндекс Станция Макс Зелёный"
     ]
   }
 }

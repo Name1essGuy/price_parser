@@ -64,10 +64,10 @@ def create_inverted_prices_dict(data: Dict) -> Dict | None:
     for key, value in data.items():
         parsed_name = value.get('parsed_name')
         if parsed_name:
-            if parsed_name not in inverted_dict:
-                inverted_dict[parsed_name] = [key]
+            if parsed_name not in result:
+                result[parsed_name] = [key]
             else:
-                inverted_dict[parsed_name].append(key)
+                result[parsed_name].append(key)
 
     return result if result else None
 
@@ -138,6 +138,27 @@ def write_csv(data: list[Any], workdir: str = '.') -> None:
         writer.writerows(data[1:])
 
 
+def write_missing_positions(data: list[Any], workdir: str = '.') -> None:
+    with open(f'{workdir}/Отсутствующие_позиции.csv', 'w', newline='', encoding='utf-8-sig') as file:
+        writer = csv.writer(file, delimiter=';')
+        writer.writerows(data)
+
+
+def check_for_missing_positions(supplier_data: Dict, inverted_dict: Dict):
+    result = []
+
+    for supplier, data in supplier_data.items():
+        result.append([supplier])
+        for key, value in data.items():
+            if key not in inverted_dict.keys():
+                items = [f'{key} {region}' if region != 'null' else key for region in value['content'].keys()]
+                for item in items:
+                    result.append([item])
+        result.append([])
+
+    return result
+
+
 def update_price_with_supplier_data(supplier_price_data, our_price, inverted_dict) -> Dict:
 
     result = our_price
@@ -192,13 +213,18 @@ def update_price_with_supplier_data(supplier_price_data, our_price, inverted_dic
 current_datetime = datetime.now().strftime("%Y-%m-%d")
 parsed_prices_directory = f'./src/Parsed_Data/{current_datetime}'
 supplier_price_data = load_prices(parsed_prices_directory)
+
 our_price = supplier_price_data.pop('our_price')
 suppliers = [key for key in supplier_price_data.keys()]
 inverted_dict = create_inverted_prices_dict(our_price)
 
+print(supplier_price_data.keys())
+
 our_price = update_price_with_supplier_data(supplier_price_data, our_price, inverted_dict)
+missing_positions = check_for_missing_positions(supplier_price_data, inverted_dict)
 
 crafted_csv = craft_csv(our_price, suppliers)
 crafted_csv = clean_duplicates(crafted_csv)
 
 write_csv(crafted_csv)
+write_missing_positions(missing_positions)

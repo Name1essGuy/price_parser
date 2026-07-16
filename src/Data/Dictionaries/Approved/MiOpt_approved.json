@@ -84,21 +84,6 @@
       "Xiaomi Note 14 Pro 5G 12/512Gb gold"
     ]
   },
-  "Redmi Note 14 pro Plus 5G 12/256GB Purple": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 12/256Gb violet"
-    ]
-  },
-  "Redmi Note 14 Pro Plus 12/256GB Blue": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 12/256Gb blue"
-    ]
-  },
-  "Redmi Note 14 Pro Plus 5G 12/512GB Blue": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 12/512Gb blue"
-    ]
-  },
   "Redmi Note 15 8/128GB Black -": {
     "parsed_name": [
       "Xiaomi Note 15 8/128Gb black"
@@ -622,6 +607,286 @@
   "Samsung A17 4/128GB Gray": {
     "parsed_name": [
       "Samsung A17 4/128Gb grey"
+    ]
+  },
+  "Redmi A7 Pro 4/64GB Black": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb black"
+    ]
+  },
+  "Redmi A7 Pro 4/64GB Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb blue"
+    ]
+  },
+  "Redmi A7 Pro 4/128GB Black": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/128Gb black"
+    ]
+  },
+  "Redmi 15C 4/128GB Orange": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/128Gb orange"
+    ]
+  },
+  "Redmi 15C 4/256GB Black": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/256Gb black"
+    ]
+  },
+  "Redmi Note 14S 8/128GB Blue": {
+    "parsed_name": [
+      "Xiaomi Note 14S 8/128Gb blue"
+    ]
+  },
+  "Redmi Note 14S 8/256GB Blue": {
+    "parsed_name": [
+      "Xiaomi Note 14S 8/256Gb blue"
+    ]
+  },
+  "Redmi Note 14 Pro 5G 12/512GB  Green": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 5G 12/512Gb green"
+    ]
+  },
+  "Redmi Note 14 Pro 5G 12/512GB  Purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 5G 12/512Gb violet"
+    ]
+  },
+  "Redmi Note 14 Pro 5G 12/512GB  Black": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 5G 12/512Gb black"
+    ]
+  },
+  "Redmi Note 14 Pro 5G 12/512GB  Gold": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 5G 12/512Gb gold"
+    ]
+  },
+  "Redmi Note 14 pro Plus 5G  12/256GB Purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb violet"
+    ]
+  },
+  "Redmi Note 14 Pro Plus 12/256GB Blue": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb blue"
+    ]
+  },
+  "Redmi Note 14 Pro Plus 5G 12/512GB Blue": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/512Gb blue"
+    ]
+  },
+  "Redmi Note 15 8/128GB Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/128Gb black"
+    ]
+  },
+  "Redmi Note 15 6/128GB Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb black"
+    ]
+  },
+  "Redmi Note 15 8/256GB Black NFС": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb black"
+    ]
+  },
+  "Redmi Note 15 5G 8/256GB Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 5G 8/256Gb black"
+    ]
+  },
+  "Redmi Note 15 Pro 12/512GB Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 12/512Gb blue"
+    ]
+  },
+  "Redmi Note 15 Pro Plus 8/256GB Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 8/256Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro 12/256GB Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro 5G 12/1TB Black -": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB black"
+    ]
+  },
+  "Poco M7 6/128GB Blue": {
+    "parsed_name": [
+      "Poco M7 6/128Gb blue"
+    ]
+  },
+  "Poco M7 6/128GB Silver": {
+    "parsed_name": [
+      "Poco M7 6/128Gb silver"
+    ]
+  },
+  "Infinix Smart 10 4/128GB Silver": {
+    "parsed_name": [
+      "Infinix Smart 10 4/128Gb silver"
+    ]
+  },
+  "Inoi Note 15 6/256GB Black": {
+    "parsed_name": [
+      "Inoi Note 15 6/256Gb black"
+    ]
+  },
+  "Honor 200 5G 8/256GB Green -": {
+    "parsed_name": [
+      "HONOR 200 8/256Gb green"
+    ]
+  },
+  "Honor 200 5G 8/256GB White -": {
+    "parsed_name": [
+      "HONOR 200 8/256Gb white"
+    ]
+  },
+  "Honor X9D 8/256GB Mint": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb green"
+    ]
+  },
+  "Honor X9D 12/256GB Gold": {
+    "parsed_name": [
+      "HONOR X9D 12/256Gb gold"
+    ]
+  },
+  "Honor Pad X9A 6/128GB Gray  11.5 Wifi": {
+    "parsed_name": [
+      "HONOR Pad X9A 11.5” Wi-Fi 6/128Gb grey"
+    ]
+  },
+  "Huawei Mate Pad SE 8/128GB Blue    (стилус)": {
+    "parsed_name": [
+      "Huawei MatePad SE 11” Wi-Fi + Стилус 8/128Gb blue"
+    ]
+  },
+  "Redmi Pad 2 4G 4/256GB Gray": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/256Gb grey"
+    ]
+  },
+  "Redmi Pad 2 4G 4/256GB Green": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/256Gb green"
+    ]
+  },
+  "Redmi Pad 2 4/256GB Gray": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb grey"
+    ]
+  },
+  "Redmi Pad 2 4/256GB Green": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb green"
+    ]
+  },
+  "Samsung A17 4/128GB Blue": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb blue"
+    ]
+  },
+  "Redmi A7 Pro 4/64GB Orange": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb orange"
+    ]
+  },
+  "Redmi A7 Pro 4/128GB Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/128Gb blue"
+    ]
+  },
+  "Redmi Note 14 8/256GB Purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 8/256Gb violet"
+    ]
+  },
+  "Redmi Note 14 pro Plus 5G 12/256GB Purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb violet"
+    ]
+  },
+  "Redmi Note 15 8/256GB Green  NFС": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb green"
+    ]
+  },
+  "Xiaomi 15 5G 12/256GB Black": {
+    "parsed_name": [
+      "Xiaomi Mi 15 12/256Gb black"
+    ]
+  },
+  "Xiaomi 15 5G 12/256GB White": {
+    "parsed_name": [
+      "Xiaomi Mi 15 12/256Gb white"
+    ]
+  },
+  "Xiaomi 15 5G 12/256GB Green": {
+    "parsed_name": [
+      "Xiaomi Mi 15 12/256Gb green"
+    ]
+  },
+  "Xiaomi 15 12/512GB Green-": {
+    "parsed_name": [
+      "Xiaomi Mi 15 12/512Gb green"
+    ]
+  },
+  "Poco X8 Pro 5G 8/256GB Black": {
+    "parsed_name": [
+      "Poco X8 Pro 8/256Gb black"
+    ]
+  },
+  "Poco X8 Pro 5G 8/256GB White": {
+    "parsed_name": [
+      "Poco X8 Pro 8/256Gb white"
+    ]
+  },
+  "Infinix Hot 60 Pro Plus 8/256GB Black": {
+    "parsed_name": [
+      "Infinix Hot 60 Pro Plus 8/256Gb black"
+    ]
+  },
+  "Honor X7D 8/256GB Silver": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb silver"
+    ]
+  },
+  "Infinix Pad X20 8/256GB Black": {
+    "parsed_name": [
+      "Infinix XPAD 20 Wi-Fi 8/256Gb black"
+    ]
+  },
+  "Poco Pad C1 4/64GB Blue": {
+    "parsed_name": [
+      "Poco Pad C1 Wi-Fi 4/64Gb blue"
+    ]
+  },
+  "Poco Pad X1 8/512GB Gray": {
+    "parsed_name": [
+      "Poco Pad X1 Wi-Fi 8/512Gb grey"
+    ]
+  },
+  "Poco Pad X1 8/512GB Blue": {
+    "parsed_name": [
+      "Poco Pad X1 Wi-Fi 8/512Gb blue"
+    ]
+  },
+  "Redmi Pad 2 4/256GB Lavander": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb violet"
+    ]
+  },
+  "Redmi Pad 2 4G 4/128GB Gray": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/128Gb grey"
     ]
   }
 }

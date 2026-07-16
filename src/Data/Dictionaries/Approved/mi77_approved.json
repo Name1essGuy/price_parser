@@ -43,5 +43,65 @@
     "parsed_name": [
       "Xiaomi Redmi Pad 2 LTE 8/256Gb grey"
     ]
+  },
+  "Note 15 8/256 Blue NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb blue"
+    ]
+  },
+  "Note 15 8/256 Green NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb green"
+    ]
+  },
+  "Note 15 Pro 8/256 Titanium": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb titanium"
+    ]
+  },
+  "Note 15 Pro 8/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb black"
+    ]
+  },
+  "Note 15 Pro 8/256 Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb blue"
+    ]
+  },
+  "Note 15 Pro 12/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 12/256Gb black"
+    ]
+  },
+  "Note 15 Pro 12/512 Titanium": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 12/512Gb titanium"
+    ]
+  },
+  "Note 15 Pro 12/512 Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 12/512Gb blue"
+    ]
+  },
+  "Note 15 Pro Plus 8/256 Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 8/256Gb blue"
+    ]
+  },
+  "Poco X7 Pro 12/512 Black": {
+    "parsed_name": [
+      "Poco X7 Pro 12/512Gb black"
+    ]
+  },
+  "Poco F8 pro 12/512 Black": {
+    "parsed_name": [
+      "Poco F8 Pro 12/512Gb black"
+    ]
+  },
+  "Poco F8 Ultra 16/512 Black": {
+    "parsed_name": [
+      "Poco F8 Ultra 16/512Gb black"
+    ]
   }
 }

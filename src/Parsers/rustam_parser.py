@@ -21,8 +21,9 @@ class RustamParser(BaseParser, ABC):
     EXCLUDED_EMOJIS = ['▫', '️']
     EXCLUDED_PATTERNS = ['Al Black', 'Al Pur Fog', 'Al Light Blush', ' SB ', 'S/M']
 
-    CHANGE_COLOR = {'Z Flip7': {'JetBlack': 'Black'},
-                    'Watch S11': {'JetBlack': 'Black'}
+    CHANGE_COLOR = {'Z Flip7': {'JetBlack': 'black'},
+                    'Z Fold7': {'JetBlack': 'black'},
+                    'Watch S11': {'JetBlack': 'black'}
                     }
 
     def extract_price(self, line: str) -> tuple[str, int]:

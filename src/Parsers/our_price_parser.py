@@ -102,6 +102,7 @@ class OurPriceParser(BaseParser, ABC):
         new_positions_json_data = {}  # Позиции, которых нет в одобренном словаре (JSON)
 
         # Парс
+
         for index, nested in enumerate(self.raw_data):
             for item in nested:
 
@@ -113,25 +114,16 @@ class OurPriceParser(BaseParser, ABC):
                     raw_string, item_price = self.extract_price(clean_item)  # Экстракция цены
                     raw_item_name, item_regions = self.extract_regions(raw_string,
                                                                        self.EMOJI_TO_COUNTRY)  # Экстракция регионов
-                    is_approved = self.check_approved_position(raw_string)  # Проверка по одобренному словарю
+                    is_approved = self.check_approved_position(raw_item_name)  # Проверка по одобренному словарю
 
-                    print(raw_item_name)
                     # Совпадение с одобренной позицией
                     if is_approved:
                         for _ in is_approved['parsed_name']:
                             approved_item_name = _
-                            if approved_item_name not in self.parsed_data:
-                                self.parsed_data[approved_item_name] = {"content": {}}
-
-                            content = self.parsed_data[approved_item_name]["content"]
-
-                            if item_regions:
-                                for region in item_regions:
-                                    if region not in content or item_price < content[region]:
-                                        content[region] = item_price
-                            else:
-                                if item_regions not in content or item_price < content[item_regions]:
-                                    content[item_regions] = item_price
+                            self.parsed_data[index + 1] = {'raw_name': item,
+                                                           'parsed_name': approved_item_name,
+                                                           'region': item_regions if item_regions else [None],
+                                                           'content': {}}
 
                     # Позиция не найдена в одобренных
                     else:
@@ -146,7 +138,7 @@ class OurPriceParser(BaseParser, ABC):
 
                             # Если товара нет — создаём
                             if parsed_item_name not in self.parsed_data:
-                                self.parsed_data[index - 1] = {'raw_name': item,
+                                self.parsed_data[index + 1] = {'raw_name': item,
                                                                'parsed_name': parsed_item_name,
                                                                'region': [parsed_item_region],
                                                                'content': {}}

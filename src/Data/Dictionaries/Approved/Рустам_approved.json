@@ -404,11 +404,6 @@
       "Samsung Flip 7 12/256Gb blue"
     ]
   },
-  "Z Flip7 12/256 JetBlack 5G": {
-    "parsed_name": [
-      "Samsung Flip 7 12/256Gb Black"
-    ]
-  },
   "Z Fold7 12/256 Blue 5G": {
     "parsed_name": [
       "Samsung Fold 7 12/256Gb blue"
@@ -677,6 +672,411 @@
   "iPhone 17E 256 White": {
     "parsed_name": [
       "Apple iPhone 17E 256Gb white"
+    ]
+  },
+  "Galaxy Buds4 Pro Black R640": {
+    "parsed_name": [
+      "Samsung Buds 4 Pro black"
+    ]
+  },
+  "Galaxy Buds4 Black R540": {
+    "parsed_name": [
+      "Samsung Buds 4 black"
+    ]
+  },
+  "Galaxy Watch Ultra 47 Titanium Silver LTE L705 (2025)": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 silver"
+    ]
+  },
+  "Galaxy Watch Ultra 47 Titanium White LTE L705 (2025)": {
+    "parsed_name": [
+      "Samsung Watch Ultra 47mm LTE 2025 white"
+    ]
+  },
+  "Galaxy Watch 8 40 Graphite L320": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm grey"
+    ]
+  },
+  "Galaxy Watch 8 40 Silver L320": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm silver"
+    ]
+  },
+  "Galaxy Watch 8 44 Graphite L330": {
+    "parsed_name": [
+      "Samsung Watch 8 44mm grey"
+    ]
+  },
+  "Galaxy Watch 8 Classic 46 White L500": {
+    "parsed_name": [
+      "Samsung Watch 8 Classic 46mm white"
+    ]
+  },
+  "A17 4/128 Black": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb black"
+    ]
+  },
+  "A17 4/128 Blue": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb blue"
+    ]
+  },
+  "A17 4/128 Gray": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb grey"
+    ]
+  },
+  "A17 6/128 Black": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb black"
+    ]
+  },
+  "A17 8/256 Gray": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb grey"
+    ]
+  },
+  "A26 8/256 Black 5G": {
+    "parsed_name": [
+      "Samsung A26 8/256Gb black"
+    ]
+  },
+  "A27 8/256 Black 5G": {
+    "parsed_name": [
+      "Samsung A27 8/256Gb black"
+    ]
+  },
+  "A27 8/256 Blue 5G": {
+    "parsed_name": [
+      "Samsung A27 8/256Gb blue"
+    ]
+  },
+  "A27 8/256 Pink 5G": {
+    "parsed_name": [
+      "Samsung A27 8/256Gb pink"
+    ]
+  },
+  "A37 8/256 Lavender 5G": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb violet"
+    ]
+  },
+  "S25 FE 8/128 Jet Black 5G": {
+    "parsed_name": [
+      "Samsung S25 FE 8/128Gb JetBlack"
+    ]
+  },
+  "S25 FE 8/128 Navi 5G": {
+    "parsed_name": [
+      "Samsung S25 FE 8/128Gb navy"
+    ]
+  },
+  "S25 FE 8/128 White 5G": {
+    "parsed_name": [
+      "Samsung S25 FE 8/128Gb white"
+    ]
+  },
+  "S25 FE 8/256 Jet Black 5G": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb JetBlack"
+    ]
+  },
+  "S25+ 12/256 Navi 5G": {
+    "parsed_name": [
+      "Samsung S25 Plus 12/256Gb navy"
+    ]
+  },
+  "S26 12/256 Black": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb black"
+    ]
+  },
+  "S26 12/256 Cobalt Violet": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb violet"
+    ]
+  },
+  "S26 12/256 Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb blue"
+    ]
+  },
+  "S26+ 12/256 Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/256Gb blue"
+    ]
+  },
+  "S26+ 12/256 White": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/256Gb white"
+    ]
+  },
+  "S26+ 12/512 Cobalt Violet": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/512Gb violet"
+    ]
+  },
+  "S26 Ultra 12/256 Black": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb black"
+    ]
+  },
+  "S26 Ultra 12/512 Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb blue"
+    ]
+  },
+  "S26 Ultra 16/1tb Black": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB black"
+    ]
+  },
+  "S26 Ultra 16/1tb Cobalt Violet": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB violet"
+    ]
+  },
+  "S26 Ultra 16/1tb White": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB white"
+    ]
+  },
+  "Z Flip7 12/256 JetBlack 5G": {
+    "parsed_name": [
+      "Samsung Flip 7 12/256Gb black"
+    ]
+  },
+  "Z Flip7 12/512 JetBlack 5G": {
+    "parsed_name": [
+      "Samsung Flip 7 12/512Gb black"
+    ]
+  },
+  "Z Fold7 12/256 JetBlack 5G": {
+    "parsed_name": [
+      "Samsung Fold 7 12/256Gb black"
+    ]
+  },
+  "Z Fold7 12/512 Blue 5G": {
+    "parsed_name": [
+      "Samsung Fold 7 12/512Gb blue"
+    ]
+  },
+  "AirPods 4": {
+    "parsed_name": [
+      "Apple AirPods 4"
+    ]
+  },
+  "AirPods Max 2 Midnight (2026)": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 black"
+    ]
+  },
+  "AirPods Max 2 Starlight (2026)": {
+    "parsed_name": [
+      "Apple AirPods Max 2 2026 gold"
+    ]
+  },
+  "Airpods Max Midnight (2024) UsbC": {
+    "parsed_name": [
+      "Apple AirPods Max 2024 black"
+    ]
+  },
+  "Watch S11 42 Rose Gold": {
+    "parsed_name": [
+      "Apple Watch S11 42mm RoseGold"
+    ]
+  },
+  "Watch S11 42 Silver": {
+    "parsed_name": [
+      "Apple Watch S11 42mm silver"
+    ]
+  },
+  "Watch S11 46 Jet Black M/L": {
+    "parsed_name": [
+      "Apple Watch S11 46mm black"
+    ]
+  },
+  "Watch S11 46 Rose Gold": {
+    "parsed_name": [
+      "Apple Watch S11 46mm RoseGold"
+    ]
+  },
+  "Watch SE3 40 Midnight (2025) M/L": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2025 black"
+    ]
+  },
+  "Watch SE3 40 Starlight (2025)": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2025 gold"
+    ]
+  },
+  "Watch SE3 44 Midnight (2025) M/L": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2025 black"
+    ]
+  },
+  "iPhone 16 256 Teal": {
+    "parsed_name": [
+      "Apple iPhone 16 256Gb Teal"
+    ]
+  },
+  "iPhone 16 Plus 256 Pink": {
+    "parsed_name": [
+      "Apple iPhone 16 Plus 256Gb pink"
+    ]
+  },
+  "iPhone 16 Plus 256 White": {
+    "parsed_name": [
+      "Apple iPhone 16 Plus 256Gb white"
+    ]
+  },
+  "iPhone 16 Pro 128 White  (2 sim)": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro 128Gb white"
+    ]
+  },
+  "iPhone 17 Air 256 Cloud White  (eSIM)": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 256Gb white"
+    ]
+  },
+  "iPhone 17 Air 256 Light Gold  (eSIM)": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 256Gb yellow"
+    ]
+  },
+  "iPhone 17 Air 256 Sky Blue  (eSIM)": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 256Gb blue"
+    ]
+  },
+  "iPhone 17 Air 256 Space Black  (eSIM)": {
+    "parsed_name": [
+      "Apple iPhone 17 Air 256Gb black"
+    ]
+  },
+  "iPhone 17 Pro 256 Silver": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 256Gb silver"
+    ]
+  },
+  "iPhone 17 Pro Max 512 Cosmic Orange": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 512Gb orange"
+    ]
+  },
+  "iPhone 17 Pro Max 512 Silver": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 512Gb silver"
+    ]
+  },
+  "iPhone 17 Pro Max 1TB Cosmic Orange": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 1TB orange"
+    ]
+  },
+  "iPhone 17 Pro Max 1TB Deep Blue": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 1TB blue"
+    ]
+  },
+  "iPhone 17 Pro Max 1TB Silver": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 1TB silver"
+    ]
+  },
+  "A26 8/256 Peach Pink 5G": {
+    "parsed_name": [
+      "Samsung A26 8/256Gb pink"
+    ]
+  },
+  "A37 8/128 GrayGreen 5G": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb green"
+    ]
+  },
+  "A37 8/128 Lavender 5G": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb violet"
+    ]
+  },
+  "A56 8/256 Graphite 5G": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb grey"
+    ]
+  },
+  "A56 12/256 LightGray 5G": {
+    "parsed_name": [
+      "Samsung A56 12/256Gb LightGray"
+    ]
+  },
+  "A57 8/128 Gray 5G": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb grey"
+    ]
+  },
+  "A57 8/128 Navi 5G": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb navy"
+    ]
+  },
+  "A57 12/256 Gray 5G": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb grey"
+    ]
+  },
+  "S25 FE 8/256 Navi 5G": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb navy"
+    ]
+  },
+  "S25 FE 8/256 White 5G": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb white"
+    ]
+  },
+  "S25 Ultra 12/1tb Black 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/1TB black"
+    ]
+  },
+  "S25 Ultra 12/1tb Gray 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/1TB grey"
+    ]
+  },
+  "S26+ 12/256 Black": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/256Gb black"
+    ]
+  },
+  "S26+ 12/512 Sky Blue": {
+    "parsed_name": [
+      "Samsung S26 Plus 12/512Gb blue"
+    ]
+  },
+  "Z Fold7 12/512 JetBlack 5G": {
+    "parsed_name": [
+      "Samsung Fold 7 12/512Gb black"
+    ]
+  },
+  "iPhone 17 Pro 512 Silver": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro 512Gb silver"
+    ]
+  },
+  "iPhone 16 256 Black": {
+    "parsed_name": [
+      "Apple iPhone 16 256Gb black"
+    ]
+  },
+  "iPhone 16 256 Ultramarine": {
+    "parsed_name": [
+      "Apple iPhone 16 256Gb blue"
     ]
   }
 }

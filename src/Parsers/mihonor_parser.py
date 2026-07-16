@@ -13,18 +13,23 @@ class MiHonorParser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['🛴', '🎮', 'ЧЕХОЛ']
+    SKIP_PATTERNS = ['🛴', '🎮', 'ЧЕХОЛ', 'Станция']
 
     # Константы для удаления из строки
-    EXCLUDED_LINES = ['^']
+    EXCLUDED_LINES = ['NEW ']
 
     ADDITIONAL_REGION_POOL = {'RU': 'RU'}
 
+    CHANGE_MEMORY = {'Pura 80 Pro': {'512'}}
+
     CHANGE_COLOR = {'FOLD 7': {'JetBlack': 'black'},
                     'FLIP 7': {'JetBlack': 'black'},
-                    'S25 ULTRA': {'blue': 'SilverBlue'},
+                    'S25 ULTRA': {'blue': 'SilverBlue',
+                                  'silver': 'WhiteSilver'},
                     'SAMSUNG A17': {'LightBlue': 'blue'},
-                    'Станция Мини 3': {'Бирюзовый': 'Зелёный'}
+                    'X7D': {'grey': 'silver'},
+                    'Станция Мини 3': {'Бирюзовый': 'Зелёный'},
+                    'X5C': {'blue': 'green'}
                     }
 
     def line_validation(self, line) -> bool:
@@ -45,6 +50,11 @@ class MiHonorParser(BaseParser, ABC):
         # Всё, что после знака рубля
         result = result[:result.index('₽') + 1]
 
+        if any(pattern.lower() in line.lower() for pattern in self.EXCLUDED_LINES):
+            for pattern in self.EXCLUDED_LINES:
+                regex = re.compile(re.escape(pattern), re.IGNORECASE)
+                result = regex.sub('', result)
+
         return result
 
     def extract_memory(self, model: str) -> tuple[str, str | None]:
@@ -56,6 +66,10 @@ class MiHonorParser(BaseParser, ABC):
         if memory_match:
             memory = memory_match.group(1)  # Берем "12/256" или "8/1"
             unit = memory_match.group(2) if memory_match.group(2) else ''
+
+            if '1024' in memory:
+                memory = memory.replace('1024', '1')
+                unit = 'TB'
 
             # Нормализуем единицу измерения
             if unit and unit.upper().startswith('T'):
@@ -204,7 +218,7 @@ class MiHonorParser(BaseParser, ABC):
                                     if region not in content or item_price < content[region]:
                                         content[region] = item_price
                             else:
-                                if item_regions not in content or item_regions < content[item_regions]:
+                                if item_regions not in content or item_price < content[item_regions]:
                                     content[item_regions] = item_price
 
                     # Позиция не найдена в одобренных

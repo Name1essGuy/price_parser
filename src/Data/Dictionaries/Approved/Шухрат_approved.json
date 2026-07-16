@@ -119,26 +119,6 @@
       "Xiaomi Note 15 Pro 12/256Gb black"
     ]
   },
-  "Note 14 pro plus 5G 8/256gb gold": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 8/256Gb gold"
-    ]
-  },
-  "Note 14 pro plus 5G 8/256gb blue": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 8/256Gb blue"
-    ]
-  },
-  "Note 14 pro plus 5G 8/256gb purple": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 8/256Gb violet"
-    ]
-  },
-  "Note 14 pro plus 5G 12/256gb purple": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 12/256Gb violet"
-    ]
-  },
   "Note 14 pro 5G 12/256gb green": {
     "parsed_name": [
       "Xiaomi Note 14 Pro 5G 12/256Gb green"
@@ -217,11 +197,6 @@
   "Huawei mate 80 pro 16/512gb gold": {
     "parsed_name": [
       "Huawei Mate 80 Pro 16/512Gb gold"
-    ]
-  },
-  "Huawei mate 70 12/512gb green": {
-    "parsed_name": [
-      "Huawei Unknown_model_name:(Huawei mate 70) 12/512Gb green"
     ]
   },
   "Huawei Pura 70 12/256gb pink": {
@@ -319,11 +294,6 @@
       "Huawei MatePad SE 11” Wi-Fi 4/128Gb grey"
     ]
   },
-  "Honor MagicBook X": {
-    "parsed_name": [
-      "HONOR Unknown_model_name:(Honor MagicBook X)"
-    ]
-  },
   "Яндекс Миди черный": {
     "parsed_name": [
       "Яндекс Станция Миди Чёрный"
@@ -337,6 +307,156 @@
   "Яндекс Станция 3 Черный": {
     "parsed_name": [
       "Яндекс Станция 3 Чёрный"
+    ]
+  },
+  "Galaxy A56 8/256Gb Graphite": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb grey"
+    ]
+  },
+  "Galaxy A26 6/128Gb Black": {
+    "parsed_name": [
+      "Samsung A26 6/128Gb black"
+    ]
+  },
+  "Galaxy A07 4/128gb black": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb black"
+    ]
+  },
+  "Xiaomi 17T pro 12/512gb black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb black": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb black"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb gold": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb gold"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb blue": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb blue"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb violet"
+    ]
+  },
+  "Note 14 pro plus 5G 12/256gb purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb violet"
+    ]
+  },
+  "Redmi note 14 pro 12/512gb blue": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 12/512Gb blue"
+    ]
+  },
+  "Redmi A7 pro 4/64gb Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb blue"
+    ]
+  },
+  "Redmi A7 pro 4/64gb  black": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb black"
+    ]
+  },
+  "Redmi A7 pro 4/128gb blue": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/128Gb blue"
+    ]
+  },
+  "Poco X7 pro 8/256gb black": {
+    "parsed_name": [
+      "Poco X7 Pro 8/256Gb black"
+    ]
+  },
+  "Honor 200 8/256Gb Green": {
+    "parsed_name": [
+      "HONOR 200 8/256Gb green"
+    ]
+  },
+  "Honor 200 8/256Gb White": {
+    "parsed_name": [
+      "HONOR 200 8/256Gb white"
+    ]
+  },
+  "Huawei mate 70 12/512gb green": {
+    "parsed_name": [
+      "Huawei Mate 70 12/512Gb green"
+    ]
+  },
+  "Infinix Hot 60 Pro plus Black": {
+    "parsed_name": [
+      "Infinix Hot 60 Pro Plus black"
+    ]
+  },
+  "Tecno Spark Go 3 4/128Gb  Blue": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb blue"
+    ]
+  },
+  "Tecno Spark Go 3 4/128Gb Gray": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb grey"
+    ]
+  },
+  "Tecno Spark Go 3 4/128Gb Black": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb black"
+    ]
+  },
+  "Honor MagicBook X": {
+    "parsed_name": [
+      "HONOR MagicBook X"
+    ]
+  },
+  "Redmi A7 pro 4/128gb black": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/128Gb black"
+    ]
+  },
+  "Poco M8 5G 8/512 Black": {
+    "parsed_name": [
+      "Poco M8 8/512Gb black"
+    ]
+  },
+  "Poco M8 5G 8/512 Silver": {
+    "parsed_name": [
+      "Poco M8 8/512Gb silver"
+    ]
+  },
+  "Poco M7 6/128Gb Blue": {
+    "parsed_name": [
+      "Poco M7 6/128Gb blue"
+    ]
+  },
+  "Poco M7 6/128Gb Silver": {
+    "parsed_name": [
+      "Poco M7 6/128Gb silver"
+    ]
+  },
+  "Poco M7 8/256Gb Blue": {
+    "parsed_name": [
+      "Poco M7 8/256Gb blue"
+    ]
+  },
+  "REALME P3 LITE 4/128 green": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb green"
+    ]
+  },
+  "REALME P3 LITE 4/128 white": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb white"
     ]
   }
 }

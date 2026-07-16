@@ -3519,7 +3519,7 @@
       "Samsung A37 8/256Gb violet"
     ]
   },
-  "Samsung A37 8+256Gb Lime": {
+  "Samsung A37 8+256Gb GrayGreen": {
     "parsed_name": [
       "Samsung A37 8/256Gb green"
     ]
@@ -11239,21 +11239,6 @@
       "Xiaomi Note 14 Pro Plus 8/256Gb gold"
     ]
   },
-  "Note 14 Pro Plus 5G 12+256Gb Black": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 12/256Gb black"
-    ]
-  },
-  "Note 14 Pro Plus 5G 12+256Gb Gold": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 12/256Gb gold"
-    ]
-  },
-  "Note 14 Pro Plus 5G 12+256Gb Purple": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 12/256Gb violet"
-    ]
-  },
   "Note 14 Pro Plus 12+512Gb Black": {
     "parsed_name": [
       "Xiaomi Note 14 Pro Plus 12/512Gb black"
@@ -12247,6 +12232,21 @@
   "Huawei FreeBuds  Pro 5 White": {
     "parsed_name": [
       "Huawei FreeBuds Pro 5 white"
+    ]
+  },
+  "Huawei FreeBuds  6i Black": {
+    "parsed_name": [
+      "Huawei FreeBuds 6i black"
+    ]
+  },
+  "Huawei FreeBuds  6i Purple": {
+    "parsed_name": [
+      "Huawei FreeBuds 6i violet"
+    ]
+  },
+  "Huawei FreeBuds  6i White": {
+    "parsed_name": [
+      "Huawei FreeBuds 6i white"
     ]
   },
   "Huawei FreeBuds  7i Black": {
@@ -16667,6 +16667,21 @@
   "Sony PlayStation 4 Slim R3 1Tb": {
     "parsed_name": [
       "Sony PlayStation 4 Slim R3 1TB"
+    ]
+  },
+  "Note 14 Pro Plus 5G 12+256Gb Black": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb black"
+    ]
+  },
+  "Note 14 Pro Plus 5G 12+256Gb Gold": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb gold"
+    ]
+  },
+  "Note 14 Pro Plus 5G 12+256Gb Purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb violet"
     ]
   }
 }

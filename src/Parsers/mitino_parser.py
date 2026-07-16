@@ -12,6 +12,7 @@ class MitinoParser(BaseParser, ABC):
 
     # Константы для маппинга эмодзи в цвета
     EMOJI_TO_COLOR = {
+        '⚙/🟠': 'grey',
         '⚫': 'black',
         '⚪': 'white',
         '💖': 'pink',
@@ -38,17 +39,19 @@ class MitinoParser(BaseParser, ABC):
     }
 
     # Константы для поиска цвета
-    COLOR_EMOJIS = ['⚫', '⚪', '💖', '🟢', '🩵', '🔵', '⚙', '🟣', '🟡', '⭐', '🟠', '❤', '🟤', '🩶️', '🤎', '💚', '❄',
+    COLOR_EMOJIS = ['⚙/🟠', '⚫', '⚪', '💖', '🟢', '🩵', '🔵', '⚙', '🟣', '🟡', '⭐', '🟠', '❤', '🟤', '🩶️', '🤎', '💚', '❄',
                     '👗', '🔴']
 
     # Константы для замены цветов
+
     NAVY_MODELS = ['A35 ', 'A55 ', 'A57 ', 'M15 ', 'S21 FE ', 'S25 ', 'Z Fold 6 ', 'Z Flip 6 ', 'Tab A9 ']
-    SILVER_MODELS = ['S25 1', 'Z Fold 7 1', 'M8 Pro 1', 'X7 1', 'Buds 3 Pro', 'Xiaomi Watch S5']
+    SILVER_MODELS = ['S25 1', 'Z Fold 7 1', 'M8 Pro 1', 'X7 1', 'Buds 3 Pro', 'Xiaomi Watch S5', 'Fit 3', 'Watch 8 40']
     WHITE_SILVER_MODELS = ['S25 Ultra 1']
     SILVER_BLUE_MODELS = ['S25 Ultra 1']
     ORANGE_MODELS = ['15C 4/128']
     GREY_MODELS = ['Watch 8', 'Pad X8B', 'Mate Pad ', 'Pad 8', 'Pad M1 ', 'Pad X1 ']
-    YELLOW_MODELS = ['14 ']
+    YELLOW_MODELS = ['14 ', 'X7 Pro']
+    TEAL_MODELS = ['16 ']
 
     YANDEX_COLORS = {'👗': 'Зелёный',
                      '⚫': 'Чёрный',
@@ -61,6 +64,10 @@ class MitinoParser(BaseParser, ABC):
                      '⚪': 'Бежевый',
                      '🔴': 'Красный'
                      }
+
+    WATCH_8_COLORS = {'⚙/🟠': 'grey',
+                      '🔵': 'blue',
+                      '⚫': 'silver'}
 
     IPHONE_MODELS = ['14 ', '15 ', '16 ', '17 ', '17e ']
     IPHONE_COLORS = {'🟡': 'yellow',
@@ -79,7 +86,7 @@ class MitinoParser(BaseParser, ABC):
                            }
     APPLE_WATCH_MODELS = ['S11 ']
     APPLE_WATCH_COLORS = {'⚫': 'black',
-                          '⚙': 'gray',
+                          '⚙': 'grey',
                           '⚪': 'silver',
                           '💖': 'RoseGold'}
     LIGHTGRAY_MODELS = ['A56 ']
@@ -94,7 +101,8 @@ class MitinoParser(BaseParser, ABC):
     SKIP_PATTERNS = ['MHFD4', 'MHFH4', '2Sim', 'Dual Sim', 'eSim', 'Sim+eSim', 'AUX', 'книга', 'царапинка', 'СЗУ',
                      'MacBook', 'Dyson', 'Asus', 'Мощность', 'PS5', 'DJI', 'GARMIN', 'Oscal', 'Unihertz', 'Nubia',
                      'BV ', 'JBL', 'Sony', 'Marshall', 'AKG', 'RedMagic', 'Pencil', 'Дефект', 'VK', 'Sber', 'HT01',
-                     'Очиститель', 'GoPro', 'Dreame', 'Sinnheiser', 'предактив', '(1:1)']
+                     'Очиститель', 'GoPro', 'Dreame', 'Sinnheiser', 'предактив', '(1:1)', 'M4/16/512', 'MDH74⚪',
+                     'Диктофон', 'HS09 Ceramic Apricot', 'Power Bank']
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['💎', '⌚', '👍', '🎧', '❗', '️', '🆕', '🔥', '🚀', '🍋', '🍎', '🖤', '📹', '🎼']
@@ -321,6 +329,9 @@ class MitinoParser(BaseParser, ABC):
                 if 'grey' in unique_colors:
                     index = unique_colors.index('grey')
                     unique_colors[index] = 'silver'
+            if '⚫' in line and self.SILVER_MODELS[8].lower() in cleaned_line.lower():
+                index = unique_colors.index('black')
+                unique_colors[index] = 'silver'
 
         # Замена на WhiteSilver у некоторых моделей
         if any(item.lower() in cleaned_line.lower() for item in self.WHITE_SILVER_MODELS) \
@@ -330,10 +341,10 @@ class MitinoParser(BaseParser, ABC):
                 unique_colors[index] = 'WhiteSilver'
 
         # Замена на BlueSilver у некоторых моделей
-        if any(item.lower() in cleaned_line.lower() for item in self.SILVER_BLUE_MODELS) \
-                and any(emoji in line for emoji in ['🩵', '❄']):
-            index = unique_colors.index('blue')
-            unique_colors[index] = 'SilverBlue'
+        if any(item.lower() in cleaned_line.lower() for item in self.SILVER_BLUE_MODELS):
+            if any(emoji in line for emoji in ['🩵', '❄']):
+                index = unique_colors.index('blue')
+                unique_colors[index] = 'SilverBlue'
 
         # Замена на orange у некоторых моделей
         if any(item.lower() in cleaned_line.lower() for item in self.ORANGE_MODELS) and any(
@@ -345,7 +356,20 @@ class MitinoParser(BaseParser, ABC):
         if any(item.lower() in cleaned_line.lower() for item in self.GREY_MODELS):
             if any(emoji in line for emoji in ['⚫']):
                 index = unique_colors.index('black')
-                unique_colors[index] = 'grey'
+                if 'Watch 8 Ultra'.lower() in line.lower():
+                    unique_colors[index] = 'silver'
+                else:
+                    unique_colors[index] = 'grey'
+
+        if any(cleaned_line.startswith(item) for item in self.TEAL_MODELS):
+            if '🟢' in line:
+                index = unique_colors.index('Sage')
+                unique_colors[index] = 'Teal'
+
+        if any(item.lower() in cleaned_line.lower() for item in self.YELLOW_MODELS):
+            if '🟡' in line:
+                index = unique_colors.index('gold')
+                unique_colors[index] = 'yellow'
 
         # Чуть-чуть замена названия для яндекс станций
         if cleaned_line in 'Яндекс Станция Мини 3':

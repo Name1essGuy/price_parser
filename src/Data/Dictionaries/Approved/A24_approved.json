@@ -144,26 +144,6 @@
       "Samsung A57 8/256Gb violet"
     ]
   },
-  "🇲🇨SAMSUNG A57 5G 12/256 NAVY": {
-    "parsed_name": [
-      "Samsung A57 12/256Gb navy"
-    ]
-  },
-  "🇲🇨SAMSUNG A57 5G 12/256 GRAY": {
-    "parsed_name": [
-      "Samsung A57 12/256Gb grey"
-    ]
-  },
-  "🇲🇨SAMSUNG A57 5G 12/256 LILAC": {
-    "parsed_name": [
-      "Samsung A57 12/256Gb violet"
-    ]
-  },
-  "🇲🇨SANSUNG A57 5G 12/256 BLUE": {
-    "parsed_name": [
-      "Samsung A57 12/256Gb blue"
-    ]
-  },
   "SAMSUNG A57 5G 12/512 NAVY": {
     "parsed_name": [
       "Samsung A57 12/512Gb navy"
@@ -382,6 +362,66 @@
   "INOI A54 4/256 VIOLET": {
     "parsed_name": [
       "Inoi A54 4/256Gb violet"
+    ]
+  },
+  "SAMSUNG A17 4/128 GRAY": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb grey"
+    ]
+  },
+  "TECNO CAMON 50 12/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb black"
+    ]
+  },
+  "TECNO CAMON 50 12/256 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb titanium"
+    ]
+  },
+  "TECNO CAMON 50 12/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb green"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 12/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/256Gb green"
+    ]
+  },
+  "SAMSUNG A57 5G 12/256 NAVY": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb navy"
+    ]
+  },
+  "SAMSUNG A57 5G 12/256 LILAC": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb violet"
+    ]
+  },
+  "SANSUNG A57 5G 12/256 BLUE": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb blue"
+    ]
+  },
+  "SAMSUNG A57 5G 12/256 GRAY": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb grey"
+    ]
+  },
+  "REDMI A7 PRO 4/64 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb black"
+    ]
+  },
+  "TECNO CAMON 50 8/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb black"
+    ]
+  },
+  "TECNO CAMON 50 8/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb green"
     ]
   }
 }

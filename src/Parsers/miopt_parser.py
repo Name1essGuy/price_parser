@@ -127,7 +127,7 @@ class MiOptParser(BaseParser, ABC):
                                     if region not in content or item_price < content[region]:
                                         content[region] = item_price
                             else:
-                                if item_regions not in content or item_regions < content[item_regions]:
+                                if item_regions not in content or item_price < content[item_regions]:
                                     content[item_regions] = item_price
 
                     # Позиция не найдена в одобренных

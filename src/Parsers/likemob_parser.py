@@ -18,7 +18,9 @@ class LikeMobParser(BaseParser, ABC):
     CHANGE_COLOR = {'X7d 8': {'grey': 'silver'},
                     'Мини 3 Про': {'blue': 'Синий',
                                    'black': 'Чёрный'},
-                    'Миди': {'black': 'Чёрный'}
+                    'Миди': {'black': 'Чёрный'},
+                    'Fold 7': {'JetBlack': 'black'},
+                    'Flip 7': {'JetBlack': 'black'}
                     }
 
     def line_validation(self, line) -> bool:

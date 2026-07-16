@@ -19,11 +19,6 @@
       "Steam Deck Oled 1TB"
     ]
   },
-  "Pixel 10 5G 256 Indigo": {
-    "parsed_name": [
-      "Google Pixel 10 5Gb blue"
-    ]
-  },
   "Insta360 X5": {
     "parsed_name": [
       "Insta 360 X5"
@@ -719,41 +714,6 @@
       "Xiaomi Note 14S 8/256Gb violet"
     ]
   },
-  "Note 14 8/128 5G Mistique White": {
-    "parsed_name": [
-      "Xiaomi Note 14 5G 8/128Gb white"
-    ]
-  },
-  "Note 14 8/128 5G Crimson Art": {
-    "parsed_name": [
-      "Xiaomi Note 14 5G 8/128Gb red"
-    ]
-  },
-  "Note 14 8/256 5G Crimson Art": {
-    "parsed_name": [
-      "Xiaomi Note 14 5G 8/256Gb red"
-    ]
-  },
-  "Note 14 8/256 5G Black": {
-    "parsed_name": [
-      "Xiaomi Note 14 5G 8/256Gb black"
-    ]
-  },
-  "Note 14 8/256 5G Mistique White": {
-    "parsed_name": [
-      "Xiaomi Note 14 5G 8/256Gb white"
-    ]
-  },
-  "Note 14 8/256 5G Purple": {
-    "parsed_name": [
-      "Xiaomi Note 14 5G 8/256Gb violet"
-    ]
-  },
-  "Note 14 Pro+ 5G 12/256 Lavander": {
-    "parsed_name": [
-      "Xiaomi Note 14 Pro Plus 5G 12/256Gb violet"
-    ]
-  },
   "Note 15 6/128 Black NFC": {
     "parsed_name": [
       "Xiaomi Note 15 6/128Gb black"
@@ -1092,6 +1052,561 @@
   "Realme GT 8 Pro 16/512 Синий": {
     "parsed_name": [
       "Realme GT8 Pro 16/512Gb blue"
+    ]
+  },
+  "Pixel 7 128 Lemongrass": {
+    "parsed_name": [
+      "Google Pixel 7 128Gb Lemongrass"
+    ]
+  },
+  "Honor 600 Lite 8/256 Black": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb black"
+    ]
+  },
+  "Honor 600 Lite 8/256 Grey": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb grey"
+    ]
+  },
+  "Honor Magic 8 Lite 8/256 Black NFC": {
+    "parsed_name": [
+      "HONOR Magic 8 Lite 8/256Gb black"
+    ]
+  },
+  "Huawei Nova 15 Max 8/256 Blush Gold NFC": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/256Gb gold"
+    ]
+  },
+  "Huawei Nova 15 Max 8/256 Golden Black NFC": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/256Gb black"
+    ]
+  },
+  "Huawei Nova 15 Max 8/256 Lake Cyan  NFC": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/256Gb blue"
+    ]
+  },
+  "Huawei Pura 80 12/256 Black": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb black"
+    ]
+  },
+  "Huawei Pura 80 12/256 White": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb white"
+    ]
+  },
+  "Huawei Pura 80 12/256 Gold": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb gold"
+    ]
+  },
+  "NOTHING Phone 3a Pro 12/256 A059P Grey": {
+    "parsed_name": [
+      "Nothing Phone 3a Pro 12/256Gb grey"
+    ]
+  },
+  "NOTHING Phone 3 16/512 A024 White": {
+    "parsed_name": [
+      "Nothing Phone 3 16/512Gb white"
+    ]
+  },
+  "NOTHING Phone 4a 12/256 Black": {
+    "parsed_name": [
+      "Nothing Phone 4a 12/256Gb black"
+    ]
+  },
+  "NOTHING Phone 4a 12/256 A069 White": {
+    "parsed_name": [
+      "Nothing Phone 4a 12/256Gb white"
+    ]
+  },
+  "NOTHING Phone 4a 12/256 A069 Blue": {
+    "parsed_name": [
+      "Nothing Phone 4a 12/256Gb blue"
+    ]
+  },
+  "NOTHING Phone 4a 12/256 A069 Pink": {
+    "parsed_name": [
+      "Nothing Phone 4a 12/256Gb pink"
+    ]
+  },
+  "NOTHING Phone 4a Pro 12/256 A069P Pink": {
+    "parsed_name": [
+      "Nothing Phone 4a Pro 12/256Gb pink"
+    ]
+  },
+  "Galaxy A56 5G 8/256 Graphite SM-A566E/DS": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb grey"
+    ]
+  },
+  "Galaxy S25 FE 8/128 Jetblack SM-S731B/DS": {
+    "parsed_name": [
+      "Samsung S25 FE 8/128Gb black"
+    ]
+  },
+  "Galaxy S25 FE 8/128 Navy SM-S731B/DS": {
+    "parsed_name": [
+      "Samsung S25 FE 8/128Gb navy"
+    ]
+  },
+  "Galaxy S25 12/256 Navy SM-S931B": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb navy"
+    ]
+  },
+  "Galaxy S25 12/256 Silver Shadow SM-S931B/DS": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb silver"
+    ]
+  },
+  "Galaxy S25 12/256 Mint SM-S931B": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb green"
+    ]
+  },
+  "Galaxy S25 12/256 Icyblue SM-S931B/DS": {
+    "parsed_name": [
+      "Samsung S25 12/256Gb blue"
+    ]
+  },
+  "Galaxy S25 12/512 IcyBlue SM-S931B/DS": {
+    "parsed_name": [
+      "Samsung S25 12/512Gb blue"
+    ]
+  },
+  "Galaxy S25 12/512 Navy SM-S931B": {
+    "parsed_name": [
+      "Samsung S25 12/512Gb navy"
+    ]
+  },
+  "Galaxy S25 12/512 Mint SM-S931B/DS": {
+    "parsed_name": [
+      "Samsung S25 12/512Gb green"
+    ]
+  },
+  "Galaxy S25 12/512 Silver Shadow SM-S931B": {
+    "parsed_name": [
+      "Samsung S25 12/512Gb silver"
+    ]
+  },
+  "Galaxy S25 Edge 12/256 Silver SM-S937B/DS": {
+    "parsed_name": [
+      "Samsung S25 Edge 12/256Gb silver"
+    ]
+  },
+  "Galaxy S25 Ultra 12/512 Black SM-S938B/DS": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/512Gb black"
+    ]
+  },
+  "Galaxy S25 Ultra 12/1TB Black SM-S938B/DS": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/1TB black"
+    ]
+  },
+  "Galaxy S25 Ultra 12/1TB Whitesilver SM-S938B/DS": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/1TB WhiteSilver"
+    ]
+  },
+  "Galaxy S26 Ultra 12/256 Black SM-S948B/DS": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb black"
+    ]
+  },
+  "Galaxy S26 Ultra 12/512 Black SM-S948B/DS": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb black"
+    ]
+  },
+  "Galaxy S26 Ultra 12/512 Cobalt Violet SM-S948B/DS": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb violet"
+    ]
+  },
+  "Galaxy S26 Ultra 16/1TB Black SM-S948B/DS": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB black"
+    ]
+  },
+  "Galaxy S26 Ultra 16/1TB White SM-S948B/DS": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB white"
+    ]
+  },
+  "Galaxy S26 Ultra 16/1TB Sky Blue SM-S948B/DS": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB blue"
+    ]
+  },
+  "Galaxy Z Fold7 12/256 Jetblack SM-F966B/DS": {
+    "parsed_name": [
+      "Samsung Fold 7 12/256Gb black"
+    ]
+  },
+  "Galaxy Z Fold7 12/512 Серый SM-F966B/DS": {
+    "parsed_name": [
+      "Samsung Fold 7 12/512Gb grey"
+    ]
+  },
+  "Galaxy Tab A11 4/64 Gray SM-X135": {
+    "parsed_name": [
+      "Samsung Tab A11 Wi-Fi 4/64Gb grey"
+    ]
+  },
+  "Galaxy Tab A11 4/64 Silver SM-X135": {
+    "parsed_name": [
+      "Samsung Tab A11 Wi-Fi 4/64Gb silver"
+    ]
+  },
+  "Galaxy Tab A11 8/128 Silver SM-X135": {
+    "parsed_name": [
+      "Samsung Tab A11 Wi-Fi 8/128Gb silver"
+    ]
+  },
+  "Galaxy Tab A11+ 8/128 Gray SM-X236": {
+    "parsed_name": [
+      "Samsung Tab A11 Plus Wi-Fi 8/128Gb grey"
+    ]
+  },
+  "Galaxy Tab A11+ 8/128 Silver SM-X236": {
+    "parsed_name": [
+      "Samsung Tab A11 Plus Wi-Fi 8/128Gb silver"
+    ]
+  },
+  "Galaxy Tab S10 FE 5G 12/256 Gray SM-X526B": {
+    "parsed_name": [
+      "Samsung Tab S10 FE LTE 12/256Gb grey"
+    ]
+  },
+  "Galaxy Tab S10 FE + 12/256 Blue SM-X620": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Plus Wi-Fi 12/256Gb blue"
+    ]
+  },
+  "Galaxy Tab S10 FE + 12/256 Silver SM-X620": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Plus Wi-Fi 12/256Gb silver"
+    ]
+  },
+  "Galaxy Tab S10 FE + 12/256 Gray SM-X620": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Plus Wi-Fi 12/256Gb grey"
+    ]
+  },
+  "Galaxy Tab S11 5G 12/128 Silver SM-X736B": {
+    "parsed_name": [
+      "Samsung Tab S11 LTE 12/128Gb silver"
+    ]
+  },
+  "Galaxy Tab S11 Ultra 5G 12/256 Gray SM-X936": {
+    "parsed_name": [
+      "Samsung Tab S11 Ultra LTE 12/256Gb grey"
+    ]
+  },
+  "Galaxy Tab S11 Ultra 5G 12/256 Silver SM-X936": {
+    "parsed_name": [
+      "Samsung Tab S11 Ultra LTE 12/256Gb silver"
+    ]
+  },
+  "Galaxy Tab S11 Ultra 5G 12/512 Gray SM-X936": {
+    "parsed_name": [
+      "Samsung Tab S11 Ultra LTE 12/512Gb grey"
+    ]
+  },
+  "Galaxy Buds 4 White SM-R540": {
+    "parsed_name": [
+      "Samsung Buds 4 white"
+    ]
+  },
+  "Xiaomi Pad 8 8/128 Gray": {
+    "parsed_name": [
+      "Xiaomi Pad 8 Wi-Fi 8/128Gb grey"
+    ]
+  },
+  "Xiaomi Pad 8 8/128 Blue": {
+    "parsed_name": [
+      "Xiaomi Pad 8 Wi-Fi 8/128Gb blue"
+    ]
+  },
+  "Note 14S 8/256 Midnight Black": {
+    "parsed_name": [
+      "Xiaomi Note 14S 8/256Gb black"
+    ]
+  },
+  "Note 14 8/256 Purple NFC": {
+    "parsed_name": [
+      "Xiaomi Note 14 8/256Gb violet"
+    ]
+  },
+  "Note 14 8/128 5G Mistique White": {
+    "parsed_name": [
+      "Xiaomi Note 14 5G 8/128Gb white"
+    ]
+  },
+  "Note 14 8/128 5G Crimson Art": {
+    "parsed_name": [
+      "Xiaomi Note 14 5G 8/128Gb red"
+    ]
+  },
+  "Note 14 8/256 5G Crimson Art": {
+    "parsed_name": [
+      "Xiaomi Note 14 5G 8/256Gb red"
+    ]
+  },
+  "Note 14 8/256 5G Black": {
+    "parsed_name": [
+      "Xiaomi Note 14 5G 8/256Gb black"
+    ]
+  },
+  "Note 14 8/256 5G Mistique White": {
+    "parsed_name": [
+      "Xiaomi Note 14 5G 8/256Gb white"
+    ]
+  },
+  "Note 14 8/256 5G Purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 5G 8/256Gb violet"
+    ]
+  },
+  "Note 14 Pro 5G 8/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 5G 8/256Gb black"
+    ]
+  },
+  "Note 15 8/128 Black NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/128Gb black"
+    ]
+  },
+  "Note 15 8/128 Blue NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/128Gb blue"
+    ]
+  },
+  "Note 15 8/256 Black NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb black"
+    ]
+  },
+  "Note 15 Pro 5G 8/512 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 5G 8/512Gb black"
+    ]
+  },
+  "Note 15 Pro+ 5G 8/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 8/256Gb black"
+    ]
+  },
+  "Note 15 Pro+ 5G 12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 12/512Gb black"
+    ]
+  },
+  "Xiaomi 15T Pro 12/256 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 15T Pro 12/256Gb black"
+    ]
+  },
+  "Xiaomi 15T Pro 12/256 Mocha Gold": {
+    "parsed_name": [
+      "Xiaomi Mi 15T Pro 12/256Gb brown"
+    ]
+  },
+  "Xiaomi 15T Pro 12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 15T Pro 12/512Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro 12/256 Deep Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb blue"
+    ]
+  },
+  "Xiaomi 17T Pro 12/1TB Deep Violet": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB violet"
+    ]
+  },
+  "POCO F8 Pro 12/256 Blue": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb blue"
+    ]
+  },
+  "POCO F8 Pro 12/256 Titanium Silver": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb silver"
+    ]
+  },
+  "POCO F8 Pro 12/512 Silver": {
+    "parsed_name": [
+      "Poco F8 Pro 12/512Gb silver"
+    ]
+  },
+  "POCO X8 Pro 8/512 Mint": {
+    "parsed_name": [
+      "Poco X8 Pro 8/512Gb green"
+    ]
+  },
+  "POCO X8 Pro 12/512 Black": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb black"
+    ]
+  },
+  "POCO X8 Pro 12/512 White": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb white"
+    ]
+  },
+  "POCO X8 Pro 12/512 Mint": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb green"
+    ]
+  },
+  "POCO X8 Pro Max 12/256 Blue": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/256Gb blue"
+    ]
+  },
+  "POCO X8 Pro Max 12/512 Black": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb black"
+    ]
+  },
+  "POCO M8 5G 8/512 Black": {
+    "parsed_name": [
+      "Poco M8 8/512Gb black"
+    ]
+  },
+  "Galaxy A07 4/128 Black SM-A075F/DS": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb black"
+    ]
+  },
+  "Galaxy S25 12/128 Navy SM-S931B/DS": {
+    "parsed_name": [
+      "Samsung S25 12/128Gb navy"
+    ]
+  },
+  "Galaxy S25 12/128 IceBlue SM-S931B/DS": {
+    "parsed_name": [
+      "Samsung S25 12/128Gb blue"
+    ]
+  },
+  "Galaxy S26 12/512 Black SM-S942B/DS": {
+    "parsed_name": [
+      "Samsung S26 12/512Gb black"
+    ]
+  },
+  "Galaxy S26 Ultra 16/1TB Cobalt Violet SM-S948B/DS": {
+    "parsed_name": [
+      "Samsung S26 Ultra 16/1TB violet"
+    ]
+  },
+  "Galaxy Tab S10 Lite 5G 6/128 Silver SM-X406B": {
+    "parsed_name": [
+      "Samsung Tab S10 Lite LTE 6/128Gb silver"
+    ]
+  },
+  "Galaxy Tab S10 Lite 5G 8/256 Gray SM-X406B": {
+    "parsed_name": [
+      "Samsung Tab S10 Lite LTE 8/256Gb grey"
+    ]
+  },
+  "Galaxy Tab S10 Lite 5G 8/256 Silver SM-X406B": {
+    "parsed_name": [
+      "Samsung Tab S10 Lite LTE 8/256Gb silver"
+    ]
+  },
+  "Galaxy Tab S10 Lite 5G 8/256 Coralred SM-X406B": {
+    "parsed_name": [
+      "Samsung Tab S10 Lite LTE 8/256Gb red"
+    ]
+  },
+  "Galaxy Tab S10 FE + 8/128 Blue SM-X620": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Plus Wi-Fi 8/128Gb blue"
+    ]
+  },
+  "Galaxy Tab S10 FE+ 5G 12/256 Gray SM-X626B": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Plus LTE 12/256Gb grey"
+    ]
+  },
+  "Galaxy Tab S10 FE+ 5G 12/256 Silver SM-X626": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Plus LTE 12/256Gb silver"
+    ]
+  },
+  "Galaxy Tab S10 FE+ 5G 12/256 Blue SM-X626": {
+    "parsed_name": [
+      "Samsung Tab S10 FE Plus LTE 12/256Gb blue"
+    ]
+  },
+  "Galaxy Tab S11 5G 12/128 Gray SM-X736B": {
+    "parsed_name": [
+      "Samsung Tab S11 LTE 12/128Gb grey"
+    ]
+  },
+  "Galaxy Tab S11 Ultra 16/1TB Silver SM-X930": {
+    "parsed_name": [
+      "Samsung Tab S11 Ultra Wi-Fi 16/1TB silver"
+    ]
+  },
+  "Galaxy Tab S11 Ultra 5G 12/512 Silver SM-X936": {
+    "parsed_name": [
+      "Samsung Tab S11 Ultra LTE 12/512Gb silver"
+    ]
+  },
+  "Galaxy Tab S11 Ultra 5G 16/1TB Silver SM-X936": {
+    "parsed_name": [
+      "Samsung Tab S11 Ultra LTE 16/1TB silver"
+    ]
+  },
+  "Galaxy Buds 3 FE Black SM-R420": {
+    "parsed_name": [
+      "Samsung Buds 3 FE grey"
+    ]
+  },
+  "Galaxy Buds 3 Silver SM-R530": {
+    "parsed_name": [
+      "Samsung Buds 3 silver"
+    ]
+  },
+  "Galaxy Fit3 Pink Gold SM-R390": {
+    "parsed_name": [
+      "Samsung Fit 3 40mm pink"
+    ]
+  },
+  "Galaxy Watch8 40mm Graphite SM-L320": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm grey"
+    ]
+  },
+  "Galaxy Watch8 40mm Silver SM-L320": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm silver"
+    ]
+  },
+  "Galaxy Watch8 44mm Graphite SM-L330": {
+    "parsed_name": [
+      "Samsung Watch 8 44mm grey"
+    ]
+  },
+  "Galaxy Watch8 44mm Silver SM-L330": {
+    "parsed_name": [
+      "Samsung Watch 8 44mm silver"
+    ]
+  },
+  "Xiaomi MIX Flip 12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Mi Mix Flip 12/512Gb black"
     ]
   }
 }
