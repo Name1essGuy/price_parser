@@ -14,7 +14,9 @@ class MiOptParser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['NFC']
+    REPLACE_PATTERNS = ['NFC']
+
+    SKIP_PATTERNS = ['Slim']
 
     CHANGE_COLOR = {'X5C 4/64GB': {'blue': 'green'},
                     'X7D 8/256GB': {'grey': 'silver'}}
@@ -22,6 +24,10 @@ class MiOptParser(BaseParser, ABC):
     CHANGE_REGION = {'60X 3/64GB': 'RU'}
 
     def line_validation(self, line) -> bool:
+
+        if any(pattern in line for pattern in self.SKIP_PATTERNS):
+            return False
+
         if '₽' in line:
             return True
 
@@ -35,7 +41,7 @@ class MiOptParser(BaseParser, ABC):
         pattern = r'\[.*?\].*?: '
         result = re.sub(pattern, '', line)
 
-        for pattern in self.SKIP_PATTERNS:
+        for pattern in self.REPLACE_PATTERNS:
             result = result.replace(pattern, '')
         return result
 
@@ -111,7 +117,7 @@ class MiOptParser(BaseParser, ABC):
                     raw_string, item_price = self.extract_price(clean_item)  # Экстракция цены
                     raw_item_name, item_regions = self.extract_regions(raw_string,
                                                                        self.EMOJI_TO_COUNTRY)  # Экстракция регионов
-                    is_approved = self.check_approved_position(raw_string)  # Проверка по одобренному словарю
+                    is_approved = self.check_approved_position(raw_item_name)  # Проверка по одобренному словарю
 
                     # Совпадение с одобренной позицией
                     if is_approved:

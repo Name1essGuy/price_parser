@@ -12,7 +12,7 @@ class A24Parser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['без блока']
+    SKIP_PATTERNS = ['без блока', 'От 10шт', 'От 10 шт']
 
     # Константы для удаления из строки
     EXCLUDED_LINES = []

@@ -1,0 +1,502 @@
+﻿{
+  "Galaxy A57 8/256gb Navy": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb navy"
+    ]
+  },
+  "Galaxy A57 8/256gb gray": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb grey"
+    ]
+  },
+  "Galaxy M56 5g 8/128gb green": {
+    "parsed_name": [
+      "Samsung M56 8/128Gb green"
+    ]
+  },
+  "Galaxy A37 8/128gb green": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb green"
+    ]
+  },
+  "Galaxy A37 8/128gb white": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb white"
+    ]
+  },
+  "Galaxy A37 8/128gb black": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb black"
+    ]
+  },
+  "Galaxy A37 8/128gb Violet": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb violet"
+    ]
+  },
+  "Galaxy A17 4/128gb black": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro 12/1024Gb Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB black"
+    ]
+  },
+  "Xiaomi 17T Pro 12/256Gb Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb black"
+    ]
+  },
+  "Xiaomi 17T Pro 12/256Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb blue"
+    ]
+  },
+  "Xiaomi 17T Pro 12/512Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb blue"
+    ]
+  },
+  "Xiaomi 17T 12/256gb black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb black"
+    ]
+  },
+  "Note 15 pro plus 8/256gb black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 8/256Gb black"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb black": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb black"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb gold": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb gold"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb blue": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb blue"
+    ]
+  },
+  "Note 14 pro plus 5G 8/256gb purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 8/256Gb violet"
+    ]
+  },
+  "Note 14 pro plus 5G 12/256gb purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro Plus 12/256Gb violet"
+    ]
+  },
+  "Note 14 pro 5G 12/256gb green": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 5G 12/256Gb green"
+    ]
+  },
+  "Redmi note 14 pro 12/512gb blue": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 12/512Gb blue"
+    ]
+  },
+  "Note 14 pro 8/256gb purple": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 8/256Gb violet"
+    ]
+  },
+  "Redmi A7 pro 4/128gb blue": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/128Gb blue"
+    ]
+  },
+  "Redmi A7 pro 4/64gb Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb blue"
+    ]
+  },
+  "Poco X7 pro 8/256gb Yellow": {
+    "parsed_name": [
+      "Poco X7 Pro 8/256Gb yellow"
+    ]
+  },
+  "Poco M7 6/128gb black": {
+    "parsed_name": [
+      "Poco M7 6/128Gb black"
+    ]
+  },
+  "Honor 200 8/256Gb Green": {
+    "parsed_name": [
+      "HONOR 200 8/256Gb green"
+    ]
+  },
+  "Honor 200 8/256Gb White": {
+    "parsed_name": [
+      "HONOR 200 8/256Gb white"
+    ]
+  },
+  "Realmi note 60x 3/64Gb Green": {
+    "parsed_name": [
+      "Realme Note 60X 3/64Gb green"
+    ]
+  },
+  "REALME P3 LITE 4/128 green": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb green"
+    ]
+  },
+  "REALME P3 LITE 4/128 white": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb white"
+    ]
+  },
+  "Infinix GT 30 Pro 12/256 gray": {
+    "parsed_name": [
+      "Infinix GT30 Pro 12/256Gb grey"
+    ]
+  },
+  "TECNO POVA 7 ULTRA 5G 8/256GB Black": {
+    "parsed_name": [
+      "Tecno Pova 7 Ultra 8/256Gb black"
+    ]
+  },
+  "TECNO POVA 7 ULTRA 5G 8/256GB White": {
+    "parsed_name": [
+      "Tecno Pova 7 Ultra 8/256Gb white"
+    ]
+  },
+  "Tecno pova 7 5G 8/128 Silver": {
+    "parsed_name": [
+      "Tecno Pova 7 8/128Gb silver"
+    ]
+  },
+  "Tecno pova 7 5G 8/128 Black": {
+    "parsed_name": [
+      "Tecno Pova 7 8/128Gb black"
+    ]
+  },
+  "Infinix note 60 8/256 Blue": {
+    "parsed_name": [
+      "Infinix Note 60 8/256Gb blue"
+    ]
+  },
+  "Infinix Hot 60 Pro Plus 8/256Gb Yellow": {
+    "parsed_name": [
+      "Infinix Hot 60 Pro Plus 8/256Gb yellow"
+    ]
+  },
+  "Infinix Smart 10 4/128 Black": {
+    "parsed_name": [
+      "Infinix Smart 10 4/128Gb black"
+    ]
+  },
+  "Infinix Smart 10 4/128 Silver": {
+    "parsed_name": [
+      "Infinix Smart 10 4/128Gb silver"
+    ]
+  },
+  "Infinix smart 10 3/64gb black": {
+    "parsed_name": [
+      "Infinix Smart 10 3/64Gb black"
+    ]
+  },
+  "Huawei MatePad 11.5 Wi-Fi 8/128gbGrey": {
+    "parsed_name": [
+      "Huawei MatePad 11.5” Wi-Fi 8/128Gb grey"
+    ]
+  },
+  "16/ gb": {
+    "parsed_name": [
+      "Unknown_manufacturer Unknown_model_name:(🇪🇺) 16/512Gb"
+    ]
+  },
+  "🔥": {
+    "parsed_name": [
+      "Unknown_manufacturer Unknown_model_name:(46500🔥)"
+    ]
+  },
+  "Xiaomi 17T Pro 12/512Gb Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "Xiaomi 17T pro 12/512gb Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb blue"
+    ]
+  },
+  "Xiaomi 17T 12/512GB Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb black"
+    ]
+  },
+  "Xiaomi 17T 12/512GB Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb blue"
+    ]
+  },
+  "Xiaomi 17T 12/512GB Violet": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb violet"
+    ]
+  },
+  "Poco X8 pro max 12/512gb blue": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb blue"
+    ]
+  },
+  "Honor X9d 8/256gb gold": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb gold"
+    ]
+  },
+  "Xiaomi 17T 12GB/512GB Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb black"
+    ]
+  },
+  "Xiaomi 17T 12GB/512GB Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb blue"
+    ]
+  },
+  "Xiaomi 17T 12GB/512GB Violet": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb violet"
+    ]
+  },
+  "Xiaomi 17T 12/512gb black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb black"
+    ]
+  },
+  "Redmi note 14 pro 5G 12/512gb black": {
+    "parsed_name": [
+      "Xiaomi Note 14 Pro 5G 12/512Gb black"
+    ]
+  },
+  "Realme 12 Pro 12/512Gb Blue": {
+    "parsed_name": [
+      "Realme 12 Pro 5G 12/512Gb blue"
+    ]
+  },
+  "Realme P3 Lite 8/256Gb White": {
+    "parsed_name": [
+      "Realme P3 Lite 8/256Gb white"
+    ]
+  },
+  "Realme P3 Lite 8/256Gb Green": {
+    "parsed_name": [
+      "Realme P3 Lite 8/256Gb green"
+    ]
+  },
+  "Realme P3 lite 4/128Gb Green": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb green"
+    ]
+  },
+  "Realme P3 lite 4/128Gb White": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb white"
+    ]
+  },
+  "Realme note 60x 3/64gb green": {
+    "parsed_name": [
+      "Realme Note 60X 3/64Gb green"
+    ]
+  },
+  "TEKNO POVA 7 5G 8/128 Black": {
+    "parsed_name": [
+      "Tecno Pova 7 8/128Gb black"
+    ]
+  },
+  "TEKNO POVA 7 5G 8/128 Silver": {
+    "parsed_name": [
+      "Tecno Pova 7 8/128Gb silver"
+    ]
+  },
+  "Tecno Camon 40 8/256Gb Black": {
+    "parsed_name": [
+      "Tecno Camon 40 8/256Gb black"
+    ]
+  },
+  "Tecnо Camon 40 8/256Gb Blue": {
+    "parsed_name": [
+      "Tecno Camon 40 8/256Gb blue"
+    ]
+  },
+  "Tecno Camon 40 8/256Gb titanium": {
+    "parsed_name": [
+      "Tecno Camon 40 8/256Gb titanium"
+    ]
+  },
+  "Tecno Camon 40 8/128Gb Black": {
+    "parsed_name": [
+      "Tecno Camon 40 8/128Gb black"
+    ]
+  },
+  "Tecno Camon 40 8/128Gb Titanium": {
+    "parsed_name": [
+      "Tecno Camon 40 8/128Gb titanium"
+    ]
+  },
+  "Tecno Camon 40 8/128Gb White": {
+    "parsed_name": [
+      "Tecno Camon 40 8/128Gb white"
+    ]
+  },
+  "TECNO spark 40 pro 8/128gb titanium": {
+    "parsed_name": [
+      "Tecno Spark 40 Pro 8/128Gb titanium"
+    ]
+  },
+  "INFINIX Smart 20 4/64 титан": {
+    "parsed_name": [
+      "Infinix Smart 20 4/64Gb grey"
+    ]
+  },
+  "INFINIX Smart 20 4/64 черный": {
+    "parsed_name": [
+      "Infinix Smart 20 4/64Gb black"
+    ]
+  },
+  "Redmi Pad 2 4G 4/256gb 🔥Green": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/256Gb green"
+    ]
+  },
+  "Redmi Pad 2 4/256gb Wi-FiPurple": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb violet"
+    ]
+  },
+  "Redmi Pad 2 4/256gb Wi-FiGreen": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb green"
+    ]
+  },
+  "Redmi Pad 2 4/256gb Wi-FiGrey": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb grey"
+    ]
+  },
+  "Xiaomi 17T 12/512Gb Violet": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb violet"
+    ]
+  },
+  "Realme note 60x 3/64gb Black": {
+    "parsed_name": [
+      "Realme Note 60X 3/64Gb black"
+    ]
+  },
+  "Huawei Pura 80 12/256gb Gold": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb gold"
+    ]
+  },
+  "Huawei Pura 80 12/256gb black": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb black"
+    ]
+  },
+  "Huawei Pura 80 12/256gb white": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb white"
+    ]
+  },
+  "Tecno Pova 7 Pro 5G 8/256Gb Black": {
+    "parsed_name": [
+      "Tecno Pova 7 Pro 8/256Gb black"
+    ]
+  },
+  "TECNO Camon 40 12/256gb black": {
+    "parsed_name": [
+      "Tecno Camon 40 12/256Gb black"
+    ]
+  },
+  "Xiaomi 17T 12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb black"
+    ]
+  },
+  "Google Pixel 6A 128gbGreen 20шт": {
+    "parsed_name": [
+      "Google Pixel 6A 128Gb green"
+    ]
+  },
+  "Google Pixel 6A 128gbWhite 10шт": {
+    "parsed_name": [
+      "Google Pixel 6A 128Gb white"
+    ]
+  },
+  "Google Pixel 6A 128gbblack 10шт": {
+    "parsed_name": [
+      "Google Pixel 6A 128Gb black"
+    ]
+  },
+  "Яндекс Макс Черный": {
+    "parsed_name": [
+      "Яндекс Станция Макс Чёрный"
+    ]
+  },
+  "Яндекс Макс Бежевый": {
+    "parsed_name": [
+      "Яндекс Станция Макс Бежевый"
+    ]
+  },
+  "Яндекс Миди черный": {
+    "parsed_name": [
+      "Яндекс Станция Миди Чёрный"
+    ]
+  },
+  "Яндекс Мини 3 с часами Лиловый": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 С Часами Фиолетовый"
+    ]
+  },
+  "Яндекс Мини 3 с часами Серый": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 С Часами Серый"
+    ]
+  },
+  "Яндекс Мини 3 с часамиЧерный": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 С Часами Чёрный"
+    ]
+  },
+  "Galaxy A57 8/128 Серый": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb grey"
+    ]
+  },
+  "Galaxy A57 8/128 Сиреневый": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb violet"
+    ]
+  },
+  "Galaxy A57 8/128 Синий": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb blue"
+    ]
+  },
+  "Redmi note 17 6/256gb black": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb black"
+    ]
+  },
+  "Яндекс ИИ-Дропс Белый": {
+    "parsed_name": [
+      "Яндекс Дропс Белый"
+    ]
+  },
+  "Яндекс ИИ-Дропс Черный": {
+    "parsed_name": [
+      "Яндекс Дропс Чёрный"
+    ]
+  }
+}

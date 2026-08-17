@@ -29,7 +29,8 @@ class MiHonorParser(BaseParser, ABC):
                     'SAMSUNG A17': {'LightBlue': 'blue'},
                     'X7D': {'grey': 'silver'},
                     'Станция Мини 3': {'Бирюзовый': 'Зелёный'},
-                    'X5C': {'blue': 'green'}
+                    'X5C': {'blue': 'green'},
+                    'S25 FE': {'JetBlack': 'black'},
                     }
 
     def line_validation(self, line) -> bool:
@@ -198,11 +199,11 @@ class MiHonorParser(BaseParser, ABC):
                 if self.line_validation(item):
 
                     # Преобразовываем строку
-                    clean_item = self.line_cleaner(item)                                   # Очистка от мусора
-                    raw_string, item_price = self.extract_price(clean_item)                # Экстракция цены
+                    clean_item = self.line_cleaner(item)  # Очистка от мусора
+                    raw_string, item_price = self.extract_price(clean_item)  # Экстракция цены
                     raw_item_name, item_regions = self.extract_regions(raw_string,
-                                                                   self.EMOJI_TO_COUNTRY)  # Экстракция регионов
-                    is_approved = self.check_approved_position(raw_string)              # Проверка по одобренному словарю
+                                                                       self.EMOJI_TO_COUNTRY)  # Экстракция регионов
+                    is_approved = self.check_approved_position(raw_item_name)  # Проверка по одобренному словарю
 
                     # Совпадение с одобренной позицией
                     if is_approved:

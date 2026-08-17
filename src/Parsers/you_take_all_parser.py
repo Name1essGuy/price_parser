@@ -16,7 +16,8 @@ class YouTakeAllParser(BaseParser, ABC):
     # Константы для пропуска позиций
     SKIP_PATTERNS = ['Roborock', 'Dreame', 'Vivo', 'Vacuum', 'Power Adapter', 'Intel Core', 'мятая коробка',
                      'Цены на Все товары', 'сплит', 'Ring', 'DJI', 'Sony', 'Fujifilm', 'Iron Man edition', 'Power Bank',
-                     'Galaxy Book', 'Hero', ' Asis ', ' CPO ', 'Glasses', 'Ray-Ban', 'Oakley', 'Forerunner']
+                     'Galaxy Book', 'Hero', ' Asis ', ' CPO ', 'Glasses', 'Ray-Ban', 'Oakley', 'Forerunner', 'Nintendo',
+                     '010-02694-04', 'HyperX', 'Harman', 'Sennheiser', 'Amazon', 'Kodak', 'Beats', 'Coros', 'GoPro']
 
     CHANGE_COLOR = {'A17 ': {'LightBlue': 'blue'},
                     'S25 FE ': {'JetBlack': 'black'},

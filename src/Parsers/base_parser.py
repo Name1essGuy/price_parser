@@ -109,66 +109,6 @@ class BaseParser(ABC):
     def extract_price(self, line: str) -> tuple[str, int]:
         pass
 
-    def extract_memory_old(self, model: str) -> tuple[str, str | None]:
-        """Извлекает память из модели и возвращает (модель_без_памяти, память)"""
-
-        # 1. Паттерн: цифры/цифры + опционально Gb/Tb (пример: 12/256gb, 8/1Tb)
-        memory_match = re.search(r'(\d+/\d+)\s*(GB?|TB?)?\b', model, re.IGNORECASE)
-
-        if memory_match:
-            memory = memory_match.group(1)  # Берем "12/256" или "8/1"
-            unit = memory_match.group(2) if memory_match.group(2) else ''
-
-            if '1024' in memory:
-                memory = memory.replace('1024', '1')
-                unit = 'TB'
-
-            # Нормализуем единицу измерения
-            if unit and unit.upper().startswith('T'):
-                memory = f"{memory}TB"
-            elif unit and unit.upper().startswith('G'):
-                memory = f"{memory}Gb"
-            else:
-                # Если единицы нет, проверяем вторую цифру
-                _, second_part = memory.split('/')
-                if second_part in ('1', '2'):
-                    memory = f"{memory}TB"
-                else:
-                    memory = f"{memory}Gb"
-
-            model_clean = model.replace(memory_match.group(0), '').strip()
-            model_clean = ' '.join(model_clean.split())
-            return model_clean, memory
-
-        # 2. Паттерн: цифры + Gb или Tb (пример: 256Gb, 2Tb)
-        memory_match = re.search(r'\b(\d+(?:\.\d+)?)\s*(GB?|TB?)\b', model, re.IGNORECASE)
-
-        if memory_match:
-            value = memory_match.group(1)
-            unit = memory_match.group(2)
-
-            # Нормализуем единицу измерения
-            if unit.upper().startswith('T'):
-                memory = f"{value}TB"
-            else:
-                memory = f"{value}Gb"
-
-            model_clean = model.replace(memory_match.group(0), '').strip()
-            model_clean = ' '.join(model_clean.split())
-            return model_clean, memory
-
-        # 3. Конкретные цифры: 32, 64, 128, 256, 512 (без единиц измерения)
-        memory_match = re.search(r'\b(32|64|128|256|512)\b', model)
-
-        if memory_match:
-            memory = memory_match.group(1) + 'Gb'  # По умолчанию добавляем Gb
-            model_clean = model.replace(memory_match.group(0), '').strip()
-            model_clean = ' '.join(model_clean.split())
-            return model_clean, memory
-
-        # 4. Ничего не нашли
-        return model, None
-
     def extract_memory(self, model: str) -> tuple[str, str | None]:
         """Извлекает память из модели и возвращает (модель_без_памяти, память)"""
 

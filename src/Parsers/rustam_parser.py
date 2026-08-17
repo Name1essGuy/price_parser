@@ -14,8 +14,8 @@ class RustamParser(BaseParser, ABC):
 
     # Константы для пропуска позиций
     SKIP_PATTERNS = ['Проблема с экраном', 'Уценка', 'Power Adapter', 'AirPods 4 Active Noise Cancellation',
-                     '◾', 'Dyson', 'СРО', 'ASIS', 'MacBook', 'Google',
-                     'Ray-Ban', 'USB-C to USB-C 1m', 'USB-C Cable']
+                     '◾', 'Dyson', 'СРО', 'ASIS', 'MacBook', 'Google', 'Ray-Ban', 'USB-C to USB-C 1m',
+                     'USB-C Cable', 'Canon', 'Marshall', 'Beats', 'PS5']
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['▫', '️']

@@ -52,6 +52,7 @@ class MitinoParser(BaseParser, ABC):
     GREY_MODELS = ['Watch 8', 'Pad X8B', 'Mate Pad ', 'Pad 8', 'Pad M1 ', 'Pad X1 ']
     YELLOW_MODELS = ['14 ', 'X7 Pro']
     TEAL_MODELS = ['16 ']
+    BEIGE_MODELS = ['Realme 16 Pro']
 
     YANDEX_COLORS = {'👗': 'Зелёный',
                      '⚫': 'Чёрный',
@@ -93,6 +94,8 @@ class MitinoParser(BaseParser, ABC):
     LIGHTGRAY_COLORS = {'⚙': 'LightGray',
                         '⚫': 'grey'}
 
+    REDMI_PAD_2_COLORS = {'⚫': 'grey'}
+
     # Константы для маппинга флага в текст
     EMOJI_TO_COUNTRY = variables.EMOJI_TO_COUNTRY
 
@@ -102,10 +105,12 @@ class MitinoParser(BaseParser, ABC):
                      'MacBook', 'Dyson', 'Asus', 'Мощность', 'PS5', 'DJI', 'GARMIN', 'Oscal', 'Unihertz', 'Nubia',
                      'BV ', 'JBL', 'Sony', 'Marshall', 'AKG', 'RedMagic', 'Pencil', 'Дефект', 'VK', 'Sber', 'HT01',
                      'Очиститель', 'GoPro', 'Dreame', 'Sinnheiser', 'предактив', '(1:1)', 'M4/16/512', 'MDH74⚪',
-                     'Диктофон', 'HS09 Ceramic Apricot', 'Power Bank']
+                     'Диктофон', 'HS09 Ceramic Apricot', 'Power Bank', 'MHFC', 'MDH', 'Фитнес-браслет', 'HS0',
+                     'обменка', 'царапка', 'MHFJ4', 'MDVQ4', 'EarPods', '1:1', 'MDV94', 'Монитор', 'Lenovo',
+                     'Sennheiser', '12-ступенчатая', 'Bowers', 'Акб', 'MHFA4']
 
     # Константы для удаления из строки
-    EXCLUDED_EMOJIS = ['💎', '⌚', '👍', '🎧', '❗', '️', '🆕', '🔥', '🚀', '🍋', '🍎', '🖤', '📹', '🎼']
+    EXCLUDED_EMOJIS = ['💎', '⌚', '👍', '🎧', '❗', '️', '🆕', '🔥', '🚀', '🍋', '🍎', '🖤', '📹', '🎼', '♻']
     EXCLUDED_WORDS = ['Планшет', 'Игровой планшет', 'дисплей', 'PaperMatte', 's/m', 'm/l']
 
     def line_validation(self, line):
@@ -197,6 +202,9 @@ class MitinoParser(BaseParser, ABC):
             color_pool_mitino = self.APPLE_WATCH_COLORS
 
         if any(line.lower().startswith(item.lower()) for item in self.LIGHTGRAY_MODELS):
+            color_pool_mitino.update(self.LIGHTGRAY_COLORS)
+
+        if 'redmipad2' in line.lower().replace(' ', ''):
             color_pool_mitino.update(self.LIGHTGRAY_COLORS)
 
         # 0. Сначала проверяем составные цвета из EMOJI_TO_COLOR
@@ -329,9 +337,10 @@ class MitinoParser(BaseParser, ABC):
                 if 'grey' in unique_colors:
                     index = unique_colors.index('grey')
                     unique_colors[index] = 'silver'
-            if '⚫' in line and self.SILVER_MODELS[8].lower() in cleaned_line.lower():
-                index = unique_colors.index('black')
-                unique_colors[index] = 'silver'
+            if '⚫' in line and self.SILVER_MODELS[7].lower() in cleaned_line.lower():
+                if 'black' in unique_colors:
+                    index = unique_colors.index('black')
+                    unique_colors[index] = 'silver'
 
         # Замена на WhiteSilver у некоторых моделей
         if any(item.lower() in cleaned_line.lower() for item in self.WHITE_SILVER_MODELS) \
@@ -368,8 +377,16 @@ class MitinoParser(BaseParser, ABC):
 
         if any(item.lower() in cleaned_line.lower() for item in self.YELLOW_MODELS):
             if '🟡' in line:
-                index = unique_colors.index('gold')
-                unique_colors[index] = 'yellow'
+                if 'gold' in unique_colors:
+                    index = unique_colors.index('gold')
+                    unique_colors[index] = 'yellow'
+
+        if any(item.lower() in cleaned_line.lower() for item in self.BEIGE_MODELS):
+            if '🟡' in line:
+                if 'gold' in unique_colors:
+                    index = unique_colors.index('gold')
+                    unique_colors[index] = 'beige'
+
 
         # Чуть-чуть замена названия для яндекс станций
         if cleaned_line in 'Яндекс Станция Мини 3':
