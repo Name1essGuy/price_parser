@@ -12329,21 +12329,6 @@
       "HONOR Choice Watch 2i black"
     ]
   },
-  "Huawei Watch Fit 4 Pro Black": {
-    "parsed_name": [
-      "Huawei Fit 4 Pro black"
-    ]
-  },
-  "Huawei Watch Fit 4 Pro Green": {
-    "parsed_name": [
-      "Huawei Fit 4 Pro green"
-    ]
-  },
-  "Huawei Watch Fit 4 Pro Blue": {
-    "parsed_name": [
-      "Huawei Fit 4 Pro blue"
-    ]
-  },
   "Huawei Watch GT 4 41mm Green": {
     "parsed_name": [
       "Huawei Watch GT 4 41mm green"
@@ -12492,21 +12477,6 @@
   "Huawei Watch 4 Pro Titanium": {
     "parsed_name": [
       "Huawei Watch 4 Pro titanium"
-    ]
-  },
-  "Huawei Fit 4 Pro Black": {
-    "parsed_name": [
-      "Huawei Fit 4 Pro black"
-    ]
-  },
-  "Huawei Fit 4 Pro Blue": {
-    "parsed_name": [
-      "Huawei Fit 4 Pro blue"
-    ]
-  },
-  "Huawei Fit 4 Pro Green": {
-    "parsed_name": [
-      "Huawei Fit 4 Pro green"
     ]
   },
   "Samsung Watch FE 40mm Black": {
@@ -12802,26 +12772,6 @@
   "Redmi Buds 8 Active White": {
     "parsed_name": [
       "Xiaomi Redmi Buds 8 Active white"
-    ]
-  },
-  "Redmi Pad 2 9.7 4+64Gb Graphite": {
-    "parsed_name": [
-      "Xiaomi Redmi Pad 2 Wi-Fi 4/64Gb grey"
-    ]
-  },
-  "Redmi Pad 2 9.7 4+64Gb Silver": {
-    "parsed_name": [
-      "Xiaomi Redmi Pad 2 Wi-Fi 4/64Gb silver"
-    ]
-  },
-  "Redmi Pad 2 9.7 4+128Gb Graphite": {
-    "parsed_name": [
-      "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb grey"
-    ]
-  },
-  "Redmi Pad 2 4G 9.7 4+128Gb Silver": {
-    "parsed_name": [
-      "Xiaomi Redmi Pad 2 LTE 4/128Gb silver"
     ]
   },
   "Fly F+ Life Tab Plus 10.1\" 4+32Gb LTE Grey": {
@@ -17269,11 +17219,6 @@
       "Xiaomi Redmi 17 8/256Gb violet"
     ]
   },
-  "Redmi Buds 8 Green": {
-    "parsed_name": [
-      "Xiaomi Redmi 8 green"
-    ]
-  },
   "Samsung Tab A11 Plus X230 8+256Gb Wi-Fi Grey": {
     "parsed_name": [
       "Samsung Tab A11 Wi-Fi 8/256Gb grey"
@@ -17642,6 +17587,2271 @@
   "Note 17 8+256Gb Purple": {
     "parsed_name": [
       "Xiaomi Note 17 8/256Gb violet"
+    ]
+  },
+  "Huawei Watch Fit 4 Pro Black": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 Pro black"
+    ]
+  },
+  "Huawei Watch Fit 4 Pro Green": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 Pro green"
+    ]
+  },
+  "Huawei Watch Fit 4 Pro Blue": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 Pro blue"
+    ]
+  },
+  "Huawei Fit 4 Pro Black": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 Pro black"
+    ]
+  },
+  "Huawei Fit 4 Pro Blue": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 Pro blue"
+    ]
+  },
+  "Huawei Fit 4 Pro Green": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 Pro green"
+    ]
+  },
+  "Redmi Pad 2 Pro 5G 8+256Gb Silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro LTE 8/256Gb silver"
+    ]
+  },
+  "Redmi 17 6+128Gb Black": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 6/128Gb black"
+    ]
+  },
+  "Redmi 17 6+128Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 6/128Gb blue"
+    ]
+  },
+  "Redmi 17 6+128Gb Green": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 6/128Gb green"
+    ]
+  },
+  "Redmi 17 6+128Gb Purple": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 6/128Gb violet"
+    ]
+  },
+  "Яндекс наушники  ИИ-Дропс Белый": {
+    "parsed_name": [
+      "Яндекс Дропс Белый"
+    ]
+  },
+  "Яндекс наушники  ИИ Дропс Черный": {
+    "parsed_name": [
+      "Яндекс Дропс Чёрный"
+    ]
+  },
+  "Infinix Note Edge 8+128Gb Grey": {
+    "parsed_name": [
+      "Infinix Note Edge 8/128Gb grey"
+    ]
+  },
+  "Note 17 Pro 6+128Gb Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 6/128Gb black"
+    ]
+  },
+  "Note 17 Pro 6+128Gb Purple": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 6/128Gb violet"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+512GB Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb black"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+512GB Cloud Blush": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb blue"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+512GB Green": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb green"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+512GB Purple": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb violet"
+    ]
+  },
+  "Note 17 8+256Gb Teal": {
+    "parsed_name": [
+      "Xiaomi Note 17 8/256Gb Teal"
+    ]
+  },
+  "Note 17 6+256Gb Teal": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb Teal"
+    ]
+  },
+  "Note 17 4+128Gb Teal": {
+    "parsed_name": [
+      "Xiaomi Note 17 4/128Gb Teal"
+    ]
+  },
+  "Realme 16 5G 8+256Gb Black": {
+    "parsed_name": [
+      "Realme 16 8/256Gb black"
+    ]
+  },
+  "Realme 16 5G 8+256Gb White": {
+    "parsed_name": [
+      "Realme 16 8/256Gb white"
+    ]
+  },
+  "Huawei Band 11 Purple": {
+    "parsed_name": [
+      "Huawei Band 11 violet"
+    ]
+  },
+  "Huawei Nova Y74 8+128Gb Black": {
+    "parsed_name": [
+      "Huawei Nova Y74 8/128Gb black"
+    ]
+  },
+  "Huawei Nova Y74 8+128Gb Blue": {
+    "parsed_name": [
+      "Huawei Nova Y74 8/128Gb blue"
+    ]
+  },
+  "Huawei Nova Y74 8+256Gb Blue": {
+    "parsed_name": [
+      "Huawei Nova Y74 8/256Gb blue"
+    ]
+  },
+  "Infinix Smart 20 4+128Gb Black": {
+    "parsed_name": [
+      "Infinix Smart 20 4/128Gb black"
+    ]
+  },
+  "Infinix Smart 20 4+128Gb Blue": {
+    "parsed_name": [
+      "Infinix Smart 20 4/128Gb blue"
+    ]
+  },
+  "Infinix Smart 20 4+128Gb Titanium": {
+    "parsed_name": [
+      "Infinix Smart 20 4/128Gb titanium"
+    ]
+  },
+  "Note 17 Pro 5G 6+128Gb Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 6/128Gb black"
+    ]
+  },
+  "Note 17 Pro 5G 6+128Gb Purple": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 6/128Gb violet"
+    ]
+  },
+  "Note 17 Pro 5G 6+128Gb Orange": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 6/128Gb orange"
+    ]
+  },
+  "Note 17 Pro 5G 8+256Gb Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb black"
+    ]
+  },
+  "Note 17 Pro 5G 8+256Gb Purple": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb violet"
+    ]
+  },
+  "Note 17 Pro 5G 8+256Gb Orange": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb orange"
+    ]
+  },
+  "Huawei Band 11 B19 Black": {
+    "parsed_name": [
+      "Huawei Band 11 black"
+    ]
+  },
+  "Huawei Band 11 B19 Purple": {
+    "parsed_name": [
+      "Huawei Band 11 violet"
+    ]
+  },
+  "Huawei Band 11 B29 Aluminium Black": {
+    "parsed_name": [
+      "Huawei Band 11 black"
+    ]
+  },
+  "Huawei Band 11 B29 Aluminium Beige": {
+    "parsed_name": [
+      "Huawei Band 11 beige"
+    ]
+  },
+  "Huawei Band 11 B29 Aluminium Purple": {
+    "parsed_name": [
+      "Huawei Band 11 violet"
+    ]
+  },
+  "Huawei Watch Fit 4 Black": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 black"
+    ]
+  },
+  "Huawei Nova 15 12+256Gb White": {
+    "parsed_name": [
+      "Huawei Nova 15 12/256Gb white"
+    ]
+  },
+  "Note 17 Pro 5G 8+512Gb Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb black"
+    ]
+  },
+  "Note 17 Pro 5G 8+512Gb Purple": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb violet"
+    ]
+  },
+  "Note 17 Pro 5G 8+512Gb Orange": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb orange"
+    ]
+  },
+  "Honor Turbo 5G 8+256Gb Black": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb black"
+    ]
+  },
+  "Honor Turbo 5G 8+256Gb Green": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb green"
+    ]
+  },
+  "Honor Turbo 5G 8+256Gb Gold": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb gold"
+    ]
+  },
+  "Honor Turbo 5G 8+256Gb Orange": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb orange"
+    ]
+  },
+  "Tecno Spark 50 4+256Gb Black": {
+    "parsed_name": [
+      "Tecno Spark 50 4/256Gb black"
+    ]
+  },
+  "Tecno Spark 50 4+256Gb Pink": {
+    "parsed_name": [
+      "Tecno Spark 50 4/256Gb pink"
+    ]
+  },
+  "Tecno Spark 50 4+256Gb Purple": {
+    "parsed_name": [
+      "Tecno Spark 50 4/256Gb violet"
+    ]
+  },
+  "Infinix Hot 70 4+128Gb Black": {
+    "parsed_name": [
+      "Infinix HOT 70 4/128Gb black"
+    ]
+  },
+  "Infinix Hot 70 4+128Gb Grey": {
+    "parsed_name": [
+      "Infinix HOT 70 4/128Gb grey"
+    ]
+  },
+  "Poco X8 Pro 12+512Gb Yellow": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb yellow"
+    ]
+  },
+  "Note 15 6+128Gb Green": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb green"
+    ]
+  },
+  "Яндекс наушники  ИИ-Дропс Черный": {
+    "parsed_name": [
+      "Яндекс Дропс Чёрный"
+    ]
+  },
+  "Redmi Buds 6  White": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 6 white"
+    ]
+  },
+  "Redmi Buds 8 Active Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Active blue"
+    ]
+  },
+  "Poco Pad C1 4+64Gb Black": {
+    "parsed_name": [
+      "Poco Pad C1 Wi-Fi 4/64Gb black"
+    ]
+  },
+  "Poco Pad C1 4+64Gb Blue": {
+    "parsed_name": [
+      "Poco Pad C1 Wi-Fi 4/64Gb blue"
+    ]
+  },
+  "Watch Ultra3 49 Natural Anchor Blue Ocean Band (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Blue Ocean Band"
+    ]
+  },
+  "Samsung S26 FE 8+256Gb Graphite": {
+    "parsed_name": [
+      "Samsung S26 FE 8/256Gb grey"
+    ]
+  },
+  "Samsung S26 FE 8+256Gb Blueberry": {
+    "parsed_name": [
+      "Samsung S26 FE 8/256Gb Berry"
+    ]
+  },
+  "Samsung S26 FE 8+256Gb Pistachio": {
+    "parsed_name": [
+      "Samsung S26 FE 8/256Gb green"
+    ]
+  },
+  "Huawei Band 11 B29 Aluminium Green": {
+    "parsed_name": [
+      "Huawei Band 11 green"
+    ]
+  },
+  "Huawei Watch D2 46mm White": {
+    "parsed_name": [
+      "Huawei Watch D2 46mm white"
+    ]
+  },
+  "Huawei Watch GT 7 41mm Grey": {
+    "parsed_name": [
+      "Huawei Watch GT 7 41mm grey"
+    ]
+  },
+  "Huawei Watch GT 7 41mm Pink": {
+    "parsed_name": [
+      "Huawei Watch GT 7 41mm pink"
+    ]
+  },
+  "Huawei Watch GT 7 41mm White": {
+    "parsed_name": [
+      "Huawei Watch GT 7 41mm white"
+    ]
+  },
+  "Huawei Watch GT 7 46mm Black": {
+    "parsed_name": [
+      "Huawei Watch GT 7 46mm black"
+    ]
+  },
+  "Huawei Watch GT 7 46mm Blue": {
+    "parsed_name": [
+      "Huawei Watch GT 7 46mm blue"
+    ]
+  },
+  "Huawei Watch GT 7 46mm Yellow": {
+    "parsed_name": [
+      "Huawei Watch GT 7 46mm yellow"
+    ]
+  },
+  "Huawei Watch GT 7 Pro 46mm Black": {
+    "parsed_name": [
+      "Huawei Watch GT 7 Pro 46mm black"
+    ]
+  },
+  "Huawei Watch GT 7 Pro 46mm Green": {
+    "parsed_name": [
+      "Huawei Watch GT 7 Pro 46mm green"
+    ]
+  },
+  "Huawei Watch GT 7 Pro 46mm Yellow": {
+    "parsed_name": [
+      "Huawei Watch GT 7 Pro 46mm yellow"
+    ]
+  },
+  "Samsung Watch 9 44mm Graphite": {
+    "parsed_name": [
+      "Samsung Watch 9 44mm grey"
+    ]
+  },
+  "Samsung Watch 9 44mm Silver": {
+    "parsed_name": [
+      "Samsung Watch 9 44mm silver"
+    ]
+  },
+  "Poco F9 Pro 12+512Gb Black": {
+    "parsed_name": [
+      "Poco F9 Pro 12/512Gb black"
+    ]
+  },
+  "Poco F9 Pro 12+512Gb Green": {
+    "parsed_name": [
+      "Poco F9 Pro 12/512Gb green"
+    ]
+  },
+  "Poco F9 Pro 12+512Gb White": {
+    "parsed_name": [
+      "Poco F9 Pro 12/512Gb white"
+    ]
+  },
+  "Poco F9 Ultra 16+512Gb Black": {
+    "parsed_name": [
+      "Poco F9 Ultra 16/512Gb black"
+    ]
+  },
+  "Poco F9 Ultra 16+512Gb Green": {
+    "parsed_name": [
+      "Poco F9 Ultra 16/512Gb green"
+    ]
+  },
+  "Poco F9 Ultra 16+512Gb White": {
+    "parsed_name": [
+      "Poco F9 Ultra 16/512Gb white"
+    ]
+  },
+  "Note 17 Pro 5G 8+256Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb blue"
+    ]
+  },
+  "Note 17 Pro 5G 8+512Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb blue"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+256GB Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/256Gb black"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+256GB Cloud Blush": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/256Gb blue"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+256GB Green": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/256Gb green"
+    ]
+  },
+  "Note 17 Pro Max 5G 8+256GB Purple": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/256Gb violet"
+    ]
+  },
+  "Honor 600 Pro 12+256Gb Black": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb black"
+    ]
+  },
+  "Honor 600 Pro 12+256Gb White": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb white"
+    ]
+  },
+  "Honor 600 Pro 12+256Gb Orange": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb orange"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 8+256Gb Titanium": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb titanium"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 12+256Gb Titanium": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/256Gb titanium"
+    ]
+  },
+  "Яндекс наушники  ИИ-Дропс Фиолетовый": {
+    "parsed_name": [
+      "Яндекс Дропс Фиолетовый"
+    ]
+  },
+  "Huawei Watch GT 7 41mm Black": {
+    "parsed_name": [
+      "Huawei Watch GT 7 41mm black"
+    ]
+  },
+  "Huawei Watch GT 7 41mm Yellow": {
+    "parsed_name": [
+      "Huawei Watch GT 7 41mm yellow"
+    ]
+  },
+  "Huawei Watch GT 7 41mm Blue": {
+    "parsed_name": [
+      "Huawei Watch GT 7 41mm blue"
+    ]
+  },
+  "Note 17 Pro 5G 6+128Gb Bue": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 6/128Gb"
+    ]
+  },
+  "Infinix XPAD 30E 4G 6+128Gb Green": {
+    "parsed_name": [
+      "Infinix XPAD 30E LTE 6/128Gb green"
+    ]
+  },
+  "Infinix XPAD 30E 4G 6+128Gb Blue": {
+    "parsed_name": [
+      "Infinix XPAD 30E LTE 6/128Gb blue"
+    ]
+  },
+  "Infinix XPAD 30E 4G 6+128Gb Purple": {
+    "parsed_name": [
+      "Infinix XPAD 30E LTE 6/128Gb violet"
+    ]
+  },
+  "Infinix XPAD 30E 4G 8+256Gb Green": {
+    "parsed_name": [
+      "Infinix XPAD 30E LTE 8/256Gb green"
+    ]
+  },
+  "Infinix XPAD 30E 4G 8+256Gb Blue": {
+    "parsed_name": [
+      "Infinix XPAD 30E LTE 8/256Gb blue"
+    ]
+  },
+  "Infinix XPAD 30E 4G 8+256Gb Purple": {
+    "parsed_name": [
+      "Infinix XPAD 30E LTE 8/256Gb violet"
+    ]
+  },
+  "Realme 16 Pro Plus 8+256Gb Grey": {
+    "parsed_name": [
+      "Realme 16 Pro Plus 8/256Gb grey"
+    ]
+  },
+  "Redmi Buds 4 Active Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 4 Active black"
+    ]
+  },
+  "Redmi Buds 6  Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 6 black"
+    ]
+  },
+  "Redmi Buds 8 Green": {
+    "parsed_name": [
+      "Xiaomi Redmi 8 green"
+    ]
+  },
+  "Honor Turbo 5G 8+256Gb Beige": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb beige"
+    ]
+  },
+  "Redmi Watch 6 Active Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Watch 6 black"
+    ]
+  },
+  "Redmi Watch 6 Active Silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Watch 6 silver"
+    ]
+  },
+  "Redmi Watch 6 Active Orange": {
+    "parsed_name": [
+      "Xiaomi Redmi Watch 6 orange"
+    ]
+  },
+  "Redmi Watch 6 Lite Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Watch 6 black"
+    ]
+  },
+  "Redmi Watch 6 Lite Grey": {
+    "parsed_name": [
+      "Xiaomi Redmi Watch 6 grey"
+    ]
+  },
+  "Samsung Tab Tab S11 12+512Gb 5G Graphite": {
+    "parsed_name": [
+      "Samsung Tab S11 LTE 12/512Gb grey"
+    ]
+  },
+  "Яндекс Станция Мини 3 Про Зелёная": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 Про Зелёный"
+    ]
+  },
+  "Redmi Buds 8 Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 black"
+    ]
+  },
+  "Redmi Buds 8 White": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 white"
+    ]
+  },
+  "Redmi Buds 8 Lite Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Lite black"
+    ]
+  },
+  "Redmi Buds 8 Lite Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Lite blue"
+    ]
+  },
+  "Redmi Buds 8 Lite White": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Lite white"
+    ]
+  },
+  "Redmi Buds 8 Pro Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Pro black"
+    ]
+  },
+  "Redmi Buds 8 Pro Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Pro blue"
+    ]
+  },
+  "Redmi Buds 8 Pro White": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Pro white"
+    ]
+  },
+  "Яндекс Станция 3 Серая": {
+    "parsed_name": [
+      "Яндекс Станция 3 Серый"
+    ]
+  },
+  "Яндекс Станция 3 Фиолетовая": {
+    "parsed_name": [
+      "Яндекс Станция 3 Фиолетовый"
+    ]
+  },
+  "iPhone 18 Pro 256GB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb Burgundy"
+    ]
+  },
+  "iPhone 18 Pro 256GB Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb Glacier"
+    ]
+  },
+  "iPhone 18 Pro 256GB Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb black"
+    ]
+  },
+  "iPhone 18 Pro 256GB Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb silver"
+    ]
+  },
+  "iPhone 18 Pro 512GB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb Burgundy"
+    ]
+  },
+  "iPhone 18 Pro 512GB Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb Glacier"
+    ]
+  },
+  "iPhone 18 Pro 512GB Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb black"
+    ]
+  },
+  "iPhone 18 Pro 512GB Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb silver"
+    ]
+  },
+  "iPhone 18 Pro 1TB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB Burgundy"
+    ]
+  },
+  "iPhone 18 Pro 1TB  Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB Glacier"
+    ]
+  },
+  "iPhone 18 Pro 1TB  Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB black"
+    ]
+  },
+  "iPhone 18 Pro 1TB  Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB silver"
+    ]
+  },
+  "iPhone 18 Pro 2TB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 2TB Burgundy"
+    ]
+  },
+  "iPhone 18 Pro 2TB  Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 2TB Glacier"
+    ]
+  },
+  "iPhone 18 Pro 2TB  Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 2TB black"
+    ]
+  },
+  "iPhone 18 Pro 2TB  Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 2TB silver"
+    ]
+  },
+  "iPhone 18 Pro Max 256GB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 256GB Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb Glacier"
+    ]
+  },
+  "iPhone 18 Pro Max 256GB Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb black"
+    ]
+  },
+  "iPhone 18 Pro Max 256GB Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb silver"
+    ]
+  },
+  "iPhone 18 Pro Max 512GB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 512GB Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb Glacier"
+    ]
+  },
+  "iPhone 18 Pro Max 512GB Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb black"
+    ]
+  },
+  "iPhone 18 Pro Max 512GB Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb silver"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB  Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB Glacier"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB  Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB black"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB  Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB silver"
+    ]
+  },
+  "iPhone 18 Pro Max 2TB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 2TB Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 2TB  Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 2TB Glacier"
+    ]
+  },
+  "iPhone 18 Pro Max 2TB  Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 2TB black"
+    ]
+  },
+  "iPhone 18 Pro Max 2TB  Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 2TB silver"
+    ]
+  },
+  "Tecno Spark 50 8+128Gb Black": {
+    "parsed_name": [
+      "Tecno Spark 50 8/128Gb black"
+    ]
+  },
+  "Tecno Spark 50 8+128Gb Blue": {
+    "parsed_name": [
+      "Tecno Spark 50 8/128Gb blue"
+    ]
+  },
+  "Tecno Spark 50 8+128Gb Grey": {
+    "parsed_name": [
+      "Tecno Spark 50 8/128Gb grey"
+    ]
+  },
+  "Poco F9 Pro 12+256Gb Black": {
+    "parsed_name": [
+      "Poco F9 Pro 12/256Gb black"
+    ]
+  },
+  "Poco F9 Pro 12+256Gb Green": {
+    "parsed_name": [
+      "Poco F9 Pro 12/256Gb green"
+    ]
+  },
+  "Poco F9 Pro 12+256Gb White": {
+    "parsed_name": [
+      "Poco F9 Pro 12/256Gb white"
+    ]
+  },
+  "Poco F9 Ultra 12+256Gb Black": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/256Gb black"
+    ]
+  },
+  "Poco F9 Ultra 12+256Gb Green": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/256Gb green"
+    ]
+  },
+  "Poco F9 Ultra 12+256Gb White": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/256Gb white"
+    ]
+  },
+  "Poco F9 Ultra 12+512Gb Black": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/512Gb black"
+    ]
+  },
+  "Poco F9 Ultra 12+512Gb Green": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/512Gb green"
+    ]
+  },
+  "Poco F9 Ultra 12+512Gb White": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/512Gb white"
+    ]
+  },
+  "Honor Play 10 3+64Gb Black": {
+    "parsed_name": [
+      "HONOR Play 10 3/64Gb black"
+    ]
+  },
+  "Honor Play 10 3+64Gb Ocean Cyan": {
+    "parsed_name": [
+      "HONOR Play 10 3/64Gb blue"
+    ]
+  },
+  "Samsung Watch 9 40mm Graphite": {
+    "parsed_name": [
+      "Samsung Watch 9 40mm grey"
+    ]
+  },
+  "Samsung Watch 9 40mm Cream": {
+    "parsed_name": [
+      "Samsung Watch 9 40mm Cream"
+    ]
+  },
+  "Realme 16 Pro 5G 8+256Gb Beige": {
+    "parsed_name": [
+      "Realme 16 Pro 8/256Gb beige"
+    ]
+  },
+  "Realme P4 Power 8+256Gb Grey": {
+    "parsed_name": [
+      "Realme P4 Power 8/256Gb grey"
+    ]
+  },
+  "Realme P4 Power 8+256Gb Orange": {
+    "parsed_name": [
+      "Realme P4 Power 8/256Gb orange"
+    ]
+  },
+  "Poco M8S 6+128Gb Black": {
+    "parsed_name": [
+      "Poco M8S 6/128Gb black"
+    ]
+  },
+  "Samsung Tab A11 Plus X230 6+128Gb Wi-Fi Grey": {
+    "parsed_name": [
+      "Samsung Tab A11 Wi-Fi 6/128Gb grey"
+    ]
+  },
+  "Samsung Tab A11 Plus X236 6+128Gb 5G Grey": {
+    "parsed_name": [
+      "Samsung Tab A11 Wi-Fi 6/128Gb grey"
+    ]
+  },
+  "Tecno Camon 50 8+256Gb Malachite Green": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb green"
+    ]
+  },
+  "Tecno Camon 50 12+256Gb Malachite Green": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb green"
+    ]
+  },
+  "Tecno Camon 50 12+256Gb Pine Green": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb green"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 8+512Gb Black": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/512Gb black"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 8+512Gb Titanium": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/512Gb titanium"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 8+512Gb Green": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/512Gb green"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 12+512Gb Black": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/512Gb black"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 12+512Gb Titanium": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/512Gb titanium"
+    ]
+  },
+  "Tecno Camon 50 Ultra 5G 12+512Gb Green": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/512Gb green"
+    ]
+  },
+  "Poco F9 Ultra 12+256Gb Blue": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/256Gb blue"
+    ]
+  },
+  "Poco F9 Ultra 12+256Gb Red": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/256Gb red"
+    ]
+  },
+  "Poco F9 Ultra 16+512Gb Blue": {
+    "parsed_name": [
+      "Poco F9 Ultra 16/512Gb blue"
+    ]
+  },
+  "Poco F9 Ultra 16+512Gb Red": {
+    "parsed_name": [
+      "Poco F9 Ultra 16/512Gb red"
+    ]
+  },
+  "Vivo X300 Pro 5G 16+512Gb Black": {
+    "parsed_name": [
+      "Vivo X300 Pro 16/512Gb black"
+    ]
+  },
+  "Vivo X300 Pro 5G 16+512Gb White": {
+    "parsed_name": [
+      "Vivo X300 Pro 16/512Gb white"
+    ]
+  },
+  "Huawei Watch Fit 4 Grey": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 grey"
+    ]
+  },
+  "Realme Watch 5 Black": {
+    "parsed_name": [
+      "Realme Watch 5 black"
+    ]
+  },
+  "Redmi Buds 6 Play  Blue": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 6 blue"
+    ]
+  },
+  "Redmi Buds 6 Play  Pink": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 6 pink"
+    ]
+  },
+  "Redmi Buds 6 Play  White": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 6 white"
+    ]
+  },
+  "Honor Pad X9B Max PaperLink 6+256Gb WiFi Gray  +Keyboard": {
+    "parsed_name": [
+      "HONOR Pad X9B Max Wi-Fi PaperLink (С клавиатурой) 6/256Gb grey"
+    ]
+  },
+  "Huawei MatePad 11.5S 12+512Gb WiFi Gray": {
+    "parsed_name": [
+      "Huawei MatePad 11.5S Wi-Fi 12/512Gb grey"
+    ]
+  },
+  "Samsung A07S 4+64Gb Black": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb black"
+    ]
+  },
+  "Samsung A07S 4+64Gb Green": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb green"
+    ]
+  },
+  "Samsung A07S 4+64Gb Violet": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb violet"
+    ]
+  },
+  "Samsung A07S 4+128Gb Black": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb black"
+    ]
+  },
+  "Samsung A07S 4+128Gb Green": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb green"
+    ]
+  },
+  "Samsung A07S 4+128Gb Violet": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb violet"
+    ]
+  },
+  "Samsung A08 4+64Gb Dark Blue": {
+    "parsed_name": [
+      "Samsung A08 4/64Gb DarkBlue"
+    ]
+  },
+  "Samsung A08 4+64Gb Green": {
+    "parsed_name": [
+      "Samsung A08 4/64Gb green"
+    ]
+  },
+  "Samsung A08 4+64Gb Silver": {
+    "parsed_name": [
+      "Samsung A08 4/64Gb silver"
+    ]
+  },
+  "Samsung A08 6+128Gb Dark Blue": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb DarkBlue"
+    ]
+  },
+  "Samsung A08 6+128Gb Green": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb green"
+    ]
+  },
+  "Samsung A08 6+128Gb Silver": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb silver"
+    ]
+  },
+  "Poco C95 Pro 8+256Gb Blаск": {
+    "parsed_name": [
+      "Poco C95 Pro 8/256Gb black"
+    ]
+  },
+  "Poco C95 Pro 8+256Gb Green": {
+    "parsed_name": [
+      "Poco C95 Pro 8/256Gb green"
+    ]
+  },
+  "Poco C95 Pro 8+256Gb Blue": {
+    "parsed_name": [
+      "Poco C95 Pro 8/256Gb blue"
+    ]
+  },
+  "Blackview Fort 1 6+256Gb Black": {
+    "parsed_name": [
+      "Blackview Fort 1 6/256Gb black"
+    ]
+  },
+  "Blackview Fort 200 5G 12+256Gb Black": {
+    "parsed_name": [
+      "Blackview Fort 200 12/256Gb black"
+    ]
+  },
+  "Blackview Rock 1 Pro 8+256Gb Black": {
+    "parsed_name": [
+      "Blackview Rock 1 Pro 8/256Gb black"
+    ]
+  },
+  "Blackview Rock 2 5G 8+256Gb Black": {
+    "parsed_name": [
+      "Blackview Rock 2 8/256Gb black"
+    ]
+  },
+  "Infinix Note 60 8+256Gb Rose Gold": {
+    "parsed_name": [
+      "Infinix Note 60 8/256Gb RoseGold"
+    ]
+  },
+  "Tecno Spark 50 8+128Gb Purple": {
+    "parsed_name": [
+      "Tecno Spark 50 8/128Gb violet"
+    ]
+  },
+  "Samsung Watch 8 46mm Classic White": {
+    "parsed_name": [
+      "Samsung Watch 8 46mm white"
+    ]
+  },
+  "Blackview Tab Active 8 Pro 8+256 LTE Black": {
+    "parsed_name": [
+      "Blackview Tab Active 8 Pro LTE 8/256Gb black"
+    ]
+  },
+  "Infinix Note 60 Pro 12+256Gb Blue": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 12/256Gb blue"
+    ]
+  },
+  "Infinix Note 60 Pro 12+256Gb Titanium": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 12/256Gb titanium"
+    ]
+  },
+  "Samsung A08 4+128Gb Dark Blue": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb DarkBlue"
+    ]
+  },
+  "Samsung A08 4+128Gb Green": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb green"
+    ]
+  },
+  "Samsung A08 4+128Gb Silver": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb silver"
+    ]
+  },
+  "Samsung A37 6+128Gb Charcoal": {
+    "parsed_name": [
+      "Samsung A37 6/128Gb black"
+    ]
+  },
+  "Samsung A37 6+128Gb Lavander": {
+    "parsed_name": [
+      "Samsung A37 6/128Gb violet"
+    ]
+  },
+  "Samsung A37 6+128Gb GreyGreen": {
+    "parsed_name": [
+      "Samsung A37 6/128Gb green"
+    ]
+  },
+  "Samsung A37 6+128Gb White": {
+    "parsed_name": [
+      "Samsung A37 6/128Gb white"
+    ]
+  },
+  "Honor 600 8+512Gb Black": {
+    "parsed_name": [
+      "HONOR 600 8/512Gb black"
+    ]
+  },
+  "Honor 600 8+512Gb Orange": {
+    "parsed_name": [
+      "HONOR 600 8/512Gb orange"
+    ]
+  },
+  "Honor 600 8+512Gb Gold": {
+    "parsed_name": [
+      "HONOR 600 8/512Gb gold"
+    ]
+  },
+  "Realme P4 Lite 4+64Gb Grey": {
+    "parsed_name": [
+      "Realme P4 Lite 4/64Gb grey"
+    ]
+  },
+  "Poco Pad C1 4+64Gb Grey": {
+    "parsed_name": [
+      "Poco Pad C1 Wi-Fi 4/64Gb grey"
+    ]
+  },
+  "Poco Pad C1 6+128Gb Grey": {
+    "parsed_name": [
+      "Poco Pad C1 Wi-Fi 6/128Gb grey"
+    ]
+  },
+  "Samsung A18 4+128Gb Black": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb black"
+    ]
+  },
+  "Samsung A18 4+128Gb Blue": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb blue"
+    ]
+  },
+  "Samsung A18 4+128Gb Silver": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb silver"
+    ]
+  },
+  "Mi 17 8+256Gb Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17 8/256Gb black"
+    ]
+  },
+  "Mi 17 8+256Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Mi 17 8/256Gb blue"
+    ]
+  },
+  "Mi 17 8+256Gb Green": {
+    "parsed_name": [
+      "Xiaomi Mi 17 8/256Gb green"
+    ]
+  },
+  "Watch S12 42 Black": {
+    "parsed_name": [
+      "Apple Watch S12 42mm black"
+    ]
+  },
+  "Watch S12 42 Grey": {
+    "parsed_name": [
+      "Apple Watch S12 42mm grey"
+    ]
+  },
+  "Watch S12 42 Light Gold": {
+    "parsed_name": [
+      "Apple Watch S12 42mm yellow"
+    ]
+  },
+  "Watch S12 46 Black": {
+    "parsed_name": [
+      "Apple Watch S12 46mm black"
+    ]
+  },
+  "Watch S12 46 Grey": {
+    "parsed_name": [
+      "Apple Watch S12 46mm grey"
+    ]
+  },
+  "Watch S12 46 Light Gold": {
+    "parsed_name": [
+      "Apple Watch S12 46mm yellow"
+    ]
+  },
+  "Huawei Nova 14 12+256Gb Black": {
+    "parsed_name": [
+      "Huawei Nova 14 12/256Gb black"
+    ]
+  },
+  "Huawei Nova 14 12+256Gb White": {
+    "parsed_name": [
+      "Huawei Nova 14 12/256Gb white"
+    ]
+  },
+  "Huawei Nova 14 12+512Gb Black": {
+    "parsed_name": [
+      "Huawei Nova 14 12/512Gb black"
+    ]
+  },
+  "Huawei Nova 14 12+512Gb White": {
+    "parsed_name": [
+      "Huawei Nova 14 12/512Gb white"
+    ]
+  },
+  "Realme C100i 4+64Gb Grey": {
+    "parsed_name": [
+      "Realme C100i 4/64Gb grey"
+    ]
+  },
+  "Realme C100i 4+128Gb Grey": {
+    "parsed_name": [
+      "Realme C100i 4/128Gb grey"
+    ]
+  },
+  "Realme P4 8+256Gb Purple": {
+    "parsed_name": [
+      "Realme P4 8/256Gb violet"
+    ]
+  },
+  "Redmi Watch 5 Lite Black": {
+    "parsed_name": [
+      "Xiaomi Watch 5 Lite black"
+    ]
+  },
+  "Redmi Watch 5 Lite Gold": {
+    "parsed_name": [
+      "Xiaomi Watch 5 Lite gold"
+    ]
+  },
+  "Redmi Buds 6 Play  Black": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 6 black"
+    ]
+  },
+  "Realme P4 Lite 4+128Gb Green": {
+    "parsed_name": [
+      "Realme P4 Lite 4/128Gb green"
+    ]
+  },
+  "Watch S12 42 Dark Bronze": {
+    "parsed_name": [
+      "Apple Watch S12 42mm Bronze"
+    ]
+  },
+  "Watch S12 46 Dark Bronze": {
+    "parsed_name": [
+      "Apple Watch S12 46mm Bronze"
+    ]
+  },
+  "Oppo A6 Pro 8+256Gb Blue": {
+    "parsed_name": [
+      "Oppo A6 Pro 8/256Gb blue"
+    ]
+  },
+  "Realme P4 Lite 4+64Gb Green": {
+    "parsed_name": [
+      "Realme P4 Lite 4/64Gb green"
+    ]
+  },
+  "Realme P4 Lite 4+64Gb Purple": {
+    "parsed_name": [
+      "Realme P4 Lite 4/64Gb violet"
+    ]
+  },
+  "Realme P4 6+128Gb Green": {
+    "parsed_name": [
+      "Realme P4 6/128Gb green"
+    ]
+  },
+  "Tecno Pova 8 5G 8+256Gb Black": {
+    "parsed_name": [
+      "Tecno Pova 8 8/256Gb black"
+    ]
+  },
+  "Realme P4 Lite 4+128Gb Grey": {
+    "parsed_name": [
+      "Realme P4 Lite 4/128Gb grey"
+    ]
+  },
+  "Realme P4 Lite 4+128Gb Purple": {
+    "parsed_name": [
+      "Realme P4 Lite 4/128Gb violet"
+    ]
+  },
+  "Blackview Fort 100 6+128Gb Black": {
+    "parsed_name": [
+      "Blackview Fort 100 6/128Gb black"
+    ]
+  },
+  "Blackview Fort 100 6+128Gb White": {
+    "parsed_name": [
+      "Blackview Fort 100 6/128Gb white"
+    ]
+  },
+  "Blackview Fort 200 5G 6+256Gb Black": {
+    "parsed_name": [
+      "Blackview Fort 200 6/256Gb black"
+    ]
+  },
+  "Blackview Fort 200 5G 6+256Gb Orange": {
+    "parsed_name": [
+      "Blackview Fort 200 6/256Gb orange"
+    ]
+  },
+  "Blackview Rock 3 5G 8+256Gb Black": {
+    "parsed_name": [
+      "Blackview Rock 3 8/256Gb black"
+    ]
+  },
+  "Blackview Xplore 1 5G 12+256Gb Black": {
+    "parsed_name": [
+      "Blackview Xplore 1 12/256Gb black"
+    ]
+  },
+  "Infinix XPAD 20 Pro 8+128Gb Blue": {
+    "parsed_name": [
+      "Infinix XPAD 20 Pro Wi-Fi 8/128Gb blue"
+    ]
+  },
+  "Infinix XPAD 20 Pro 8+128Gb Grey": {
+    "parsed_name": [
+      "Infinix XPAD 20 Pro Wi-Fi 8/128Gb grey"
+    ]
+  },
+  "Samsung A18 6+128Gb Black": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb black"
+    ]
+  },
+  "Samsung A18 6+128Gb Blue": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb blue"
+    ]
+  },
+  "Samsung A18 6+128Gb Silver": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb silver"
+    ]
+  },
+  "Samsung A18 8+256Gb Black": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb black"
+    ]
+  },
+  "Samsung A18 8+256Gb Blue": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb blue"
+    ]
+  },
+  "Samsung A18 8+256Gb Silver": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb silver"
+    ]
+  },
+  "Samsung A27 6+128Gb Green": {
+    "parsed_name": [
+      "Samsung A27 6/128Gb green"
+    ]
+  },
+  "Poco C95 Pro 6+128Gb Blаск": {
+    "parsed_name": [
+      "Poco C95 Pro 6/128Gb black"
+    ]
+  },
+  "Poco C95 Pro 6+128Gb Green": {
+    "parsed_name": [
+      "Poco C95 Pro 6/128Gb green"
+    ]
+  },
+  "Poco C95 Pro 6+128Gb Blue": {
+    "parsed_name": [
+      "Poco C95 Pro 6/128Gb blue"
+    ]
+  },
+  "Honor Magic V6 16+512Gb Black": {
+    "parsed_name": [
+      "HONOR Magic V6 16/512Gb black"
+    ]
+  },
+  "Honor Magic V6 16+512Gb White": {
+    "parsed_name": [
+      "HONOR Magic V6 16/512Gb white"
+    ]
+  },
+  "Honor Magic V6 16+512Gb Gold": {
+    "parsed_name": [
+      "HONOR Magic V6 16/512Gb gold"
+    ]
+  },
+  "Honor Magic 8 Pro 12+512Gb Black": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 12/512Gb black"
+    ]
+  },
+  "Honor Magic 8 Pro 12+512Gb Grey": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 12/512Gb grey"
+    ]
+  },
+  "Honor Magic 8 Pro 12+512Gb Blue": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 12/512Gb blue"
+    ]
+  },
+  "Honor Pad X8D 4+128Gb WiFi Gray": {
+    "parsed_name": [
+      "HONOR Pad X8D Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "Honor Pad X8D 6+256Gb WiFi Gray": {
+    "parsed_name": [
+      "HONOR Pad X8D Wi-Fi 6/256Gb grey"
+    ]
+  },
+  "Huawei Nova 16S 12+256Gb Black": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/256Gb black"
+    ]
+  },
+  "Huawei Nova 16S 12+256Gb Blue": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/256Gb blue"
+    ]
+  },
+  "Huawei Nova 16S 12+256Gb Pink": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/256Gb pink"
+    ]
+  },
+  "Huawei Nova 16S 12+256Gb White": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/256Gb white"
+    ]
+  },
+  "Huawei Nova 16S 12+512Gb Black": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/512Gb black"
+    ]
+  },
+  "Huawei Nova 16S 12+512Gb Blue": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/512Gb blue"
+    ]
+  },
+  "Huawei Nova 16S 12+512Gb Pink": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/512Gb pink"
+    ]
+  },
+  "Huawei Nova 16S 12+512Gb White": {
+    "parsed_name": [
+      "Huawei Nova 16s 12/512Gb white"
+    ]
+  },
+  "Honor X9E Pro 6+256Gb Black": {
+    "parsed_name": [
+      "HONOR X9 6/256Gb black"
+    ]
+  },
+  "Honor X9E Pro 6+256Gb Brown": {
+    "parsed_name": [
+      "HONOR X9 6/256Gb brown"
+    ]
+  },
+  "Honor X9E Pro 6+256Gb Gold": {
+    "parsed_name": [
+      "HONOR X9 6/256Gb gold"
+    ]
+  },
+  "Honor X9E Pro 6+256Gb Purple": {
+    "parsed_name": [
+      "HONOR X9 6/256Gb violet"
+    ]
+  },
+  "Honor X9E Pro 8+256Gb Black": {
+    "parsed_name": [
+      "HONOR X9 8/256Gb black"
+    ]
+  },
+  "Honor X9E Pro 8+256Gb Brown": {
+    "parsed_name": [
+      "HONOR X9 8/256Gb brown"
+    ]
+  },
+  "Honor X9E Pro 8+256Gb Gold": {
+    "parsed_name": [
+      "HONOR X9 8/256Gb gold"
+    ]
+  },
+  "Honor X9E Pro 8+256Gb Purple": {
+    "parsed_name": [
+      "HONOR X9 8/256Gb violet"
+    ]
+  },
+  "Honor X5ES 4+64Gb Black": {
+    "parsed_name": [
+      "HONOR X5Es 4/64Gb black"
+    ]
+  },
+  "Honor X6E 4+256Gb Black": {
+    "parsed_name": [
+      "HONOR X6E 4/256Gb black"
+    ]
+  },
+  "Honor X9e Pro 6+256Gb Black": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb black"
+    ]
+  },
+  "Honor X9e Pro 6+256Gb Brown": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb brown"
+    ]
+  },
+  "Honor X9e Pro 6+256Gb Gold": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb gold"
+    ]
+  },
+  "Honor X9e Pro 6+256Gb Purple": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb violet"
+    ]
+  },
+  "Honor X9e Pro 8+256Gb Black": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb black"
+    ]
+  },
+  "Honor X9e Pro 8+256Gb Brown": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb brown"
+    ]
+  },
+  "Honor X9e Pro 8+256Gb Gold": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb gold"
+    ]
+  },
+  "Honor X9e Pro 8+256Gb Purple": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb violet"
+    ]
+  },
+  "Huawei Nova 15 Max 8+256Gb Gold": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/256Gb gold"
+    ]
+  },
+  "Huawei FreeBuds  SE 3 Black": {
+    "parsed_name": [
+      "Huawei FreeBuds SE 3 black"
+    ]
+  },
+  "Huawei FreeBuds  SE 3 Beige": {
+    "parsed_name": [
+      "Huawei FreeBuds SE 3 beige"
+    ]
+  },
+  "Huawei FreeBuds  SE 4 White": {
+    "parsed_name": [
+      "Huawei FreeBuds SE 4 white"
+    ]
+  },
+  "Honor Pad 20 PaperLike 8+256Gb WiFi Gray  +Keyboard": {
+    "parsed_name": [
+      "HONOR Pad 20 PaperLike WiFi (С клавиатурой) 8/256Gb grey"
+    ]
+  },
+  "Honor Pad 20 8+256Gb 5G Gray": {
+    "parsed_name": [
+      "HONOR Pad 20 LTE 8/256Gb grey"
+    ]
+  },
+  "Honor Pad 20 Pro PaperLike 8+256Gb WiFi Gray  +Keyboard": {
+    "parsed_name": [
+      "HONOR Pad 20 Pro PaperLike WiFi (С клавиатурой) 8/256Gb grey"
+    ]
+  },
+  "Huawei Nova 16Z 12+256Gb Black": {
+    "parsed_name": [
+      "Huawei Nova 16Z 12/256Gb black"
+    ]
+  },
+  "Huawei Nova 16Z 12+256Gb Purple": {
+    "parsed_name": [
+      "Huawei Nova 16Z 12/256Gb violet"
+    ]
+  },
+  "Huawei Nova 16Z 12+256Gb White": {
+    "parsed_name": [
+      "Huawei Nova 16Z 12/256Gb white"
+    ]
+  },
+  "Realme P4 8+256Gb Green": {
+    "parsed_name": [
+      "Realme P4 8/256Gb green"
+    ]
+  },
+  "Inoi Kids Watch Green": {
+    "parsed_name": [
+      "Inoi Kids Watch green"
+    ]
+  },
+  "Inoi Kids Watch Red": {
+    "parsed_name": [
+      "Inoi Kids Watch red"
+    ]
+  },
+  "Inoi Kids Watch Yellow": {
+    "parsed_name": [
+      "Inoi Kids Watch yellow"
+    ]
+  },
+  "Blackview Zeno 10 8+256 5G Black": {
+    "parsed_name": [
+      "Blackview Zeno 10 8/256Gb black"
+    ]
+  },
+  "Huawei MatePad 11.5 PaperMatte WiFi 8+256Gb Gray": {
+    "parsed_name": [
+      "Huawei MatePad 11.5” Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "Samsung S26 FE 8+512Gb Graphite": {
+    "parsed_name": [
+      "Samsung S26 FE 8/512Gb grey"
+    ]
+  },
+  "Samsung S26 FE 8+512Gb Blueberry": {
+    "parsed_name": [
+      "Samsung S26 FE 8/512Gb Berry"
+    ]
+  },
+  "Samsung S26 FE 8+512Gb Pistachio": {
+    "parsed_name": [
+      "Samsung S26 FE 8/512Gb green"
+    ]
+  },
+  "AirPods 5": {
+    "parsed_name": [
+      "Apple AirPods 5"
+    ]
+  },
+  "AirPods 5 ANC  (Wireless Charging Case)": {
+    "parsed_name": [
+      "Apple AirPods 5 ANC (Wireless Charging Case)"
+    ]
+  },
+  "AirPods 5 ANC (Wireless Charging Case)": {
+    "parsed_name": [
+      "Apple AirPods 5 ANC (Wireless Charging Case)"
+    ]
+  },
+  "Honor X6E 4+256Gb Gold": {
+    "parsed_name": [
+      "HONOR X6E 4/256Gb gold"
+    ]
+  },
+  "Huawei Nova 15 Max 8+512Gb Black": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/512Gb black"
+    ]
+  },
+  "Huawei Nova 15 Max 8+512Gb Blue": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/512Gb blue"
+    ]
+  },
+  "Huawei Nova 15 Max 8+512Gb Pink": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/512Gb pink"
+    ]
+  },
+  "Huawei Nova 15 Max 8+512Gb Gold": {
+    "parsed_name": [
+      "Huawei Nova 15 Max 8/512Gb gold"
+    ]
+  },
+  "Huawei Nova 16Z 12+512Gb Black": {
+    "parsed_name": [
+      "Huawei Nova 16Z 12/512Gb black"
+    ]
+  },
+  "Huawei Nova 16Z 12+512Gb Purple": {
+    "parsed_name": [
+      "Huawei Nova 16Z 12/512Gb violet"
+    ]
+  },
+  "Huawei Nova 16Z 12+512Gb White": {
+    "parsed_name": [
+      "Huawei Nova 16Z 12/512Gb white"
+    ]
+  },
+  "Tecno Buds 4 Air Black": {
+    "parsed_name": [
+      "Tecno Buds 4 black"
+    ]
+  },
+  "Realme P4 6+128Gb Purple": {
+    "parsed_name": [
+      "Realme P4 6/128Gb violet"
+    ]
+  },
+  "Redmi Pad 2 9.7 4+64Gb Graphite": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 9.7 Wi-Fi 4/64Gb grey"
+    ]
+  },
+  "Redmi Pad 2 9.7 4+64Gb Silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 9.7 Wi-Fi 4/64Gb silver"
+    ]
+  },
+  "Redmi Pad 2 9.7 4+128Gb Graphite": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 9.7 Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "Redmi Pad 2 9.7 4+128Gb Silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 9.7 Wi-Fi 4/128Gb silver"
+    ]
+  },
+  "Redmi Pad 2 4G 9.7 4+128Gb Silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 9.7 LTE 4/128Gb silver"
+    ]
+  },
+  "Honor Pad X7 4+64Gb LTE Gray": {
+    "parsed_name": [
+      "HONOR Pad X7 LTE 4/64Gb grey"
+    ]
+  },
+  "Honor X7E 6+128Gb Black": {
+    "parsed_name": [
+      "HONOR X7E 6/128Gb black"
+    ]
+  },
+  "Honor X7E 6+128Gb Blue": {
+    "parsed_name": [
+      "HONOR X7E 6/128Gb blue"
+    ]
+  },
+  "Honor X7E 6+128Gb Orange": {
+    "parsed_name": [
+      "HONOR X7E 6/128Gb orange"
+    ]
+  },
+  "Honor 600 Lite 8+256Gb Green": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb green"
+    ]
+  },
+  "Honor X8E 6+256Gb Black": {
+    "parsed_name": [
+      "HONOR X8E 6/256Gb black"
+    ]
+  },
+  "Honor X8E 6+256Gb Gold": {
+    "parsed_name": [
+      "HONOR X8E 6/256Gb gold"
+    ]
+  },
+  "Honor X8E 6+256Gb Orange": {
+    "parsed_name": [
+      "HONOR X8E 6/256Gb orange"
+    ]
+  },
+  "Tecno Pova 8 5G 8+128Gb Black": {
+    "parsed_name": [
+      "Tecno Pova 8 8/128Gb black"
+    ]
+  },
+  "InoiPad Max LTE 6+128Gb Black": {
+    "parsed_name": [
+      "Inoi Pad Max LTE 6/128Gb black"
+    ]
+  },
+  "Honor X5ES 4+64Gb Blue": {
+    "parsed_name": [
+      "HONOR X5Es 4/64Gb blue"
+    ]
+  },
+  "Honor X5ES 4+64Gb Purple": {
+    "parsed_name": [
+      "HONOR X5Es 4/64Gb violet"
+    ]
+  },
+  "Honor X6E 4+256Gb Blue": {
+    "parsed_name": [
+      "HONOR X6E 4/256Gb blue"
+    ]
+  },
+  "Honor X5ES 4+128Gb Black": {
+    "parsed_name": [
+      "HONOR X5Es 4/128Gb black"
+    ]
+  },
+  "Honor X5ES 4+128Gb Purple": {
+    "parsed_name": [
+      "HONOR X5Es 4/128Gb violet"
+    ]
+  },
+  "Honor X5ES 4+128Gb Blue": {
+    "parsed_name": [
+      "HONOR X5Es 4/128Gb blue"
+    ]
+  },
+  "Honor Pad X7b 4+64Gb WiFi Gray": {
+    "parsed_name": [
+      "HONOR Pad X7b Wi-Fi 4/64Gb grey"
+    ]
+  },
+  "Honor Pad X7b 4+128Gb WiFi Gray": {
+    "parsed_name": [
+      "HONOR Pad X7b Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "Note 17 Pro 5G 6+128Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 6/128Gb blue"
+    ]
+  },
+  "Poco C71 4+64Gb Blаск": {
+    "parsed_name": [
+      "Poco C71 4/64Gb black"
+    ]
+  },
+  "Poco C71 4+64Gb Blue": {
+    "parsed_name": [
+      "Poco C71 4/64Gb blue"
+    ]
+  },
+  "Poco C71 4+64Gb Gold": {
+    "parsed_name": [
+      "Poco C71 4/64Gb gold"
+    ]
+  },
+  "Infinix Hot 70 8+256Gb Black": {
+    "parsed_name": [
+      "Infinix HOT 70 8/256Gb black"
+    ]
+  },
+  "Huawei Watch GT 6 41mm Gold": {
+    "parsed_name": [
+      "Huawei Watch GT 6 41mm gold"
+    ]
+  },
+  "Huawei Watch GT 7 46mm Grey": {
+    "parsed_name": [
+      "Huawei Watch GT 7 46mm grey"
+    ]
+  },
+  "Redmi Pad 2 4G 6+128Gb Graphite": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 6/128Gb grey"
+    ]
+  },
+  "Realme P4 Power 8+256Gb Silver": {
+    "parsed_name": [
+      "Realme P4 Power 8/256Gb silver"
+    ]
+  },
+  "Realme P4 Power 12+256Gb Silver": {
+    "parsed_name": [
+      "Realme P4 Power 12/256Gb silver"
+    ]
+  },
+  "Realme P4 Power 12+256Gb Orange": {
+    "parsed_name": [
+      "Realme P4 Power 12/256Gb orange"
+    ]
+  },
+  "Realme 16 Pro 12+512Gb Beige": {
+    "parsed_name": [
+      "Realme 16 Pro 12/512Gb beige"
+    ]
+  },
+  "Realme 16 Pro 12+512Gb Graphite": {
+    "parsed_name": [
+      "Realme 16 Pro 12/512Gb grey"
+    ]
+  },
+  "Realme 16 Pro 12+512Gb Purple": {
+    "parsed_name": [
+      "Realme 16 Pro 12/512Gb violet"
+    ]
+  },
+  "Realme P4X 4+128Gb White": {
+    "parsed_name": [
+      "Realme P4X 4/128Gb white"
+    ]
+  },
+  "Blackview Zeno 10 6+256 Black": {
+    "parsed_name": [
+      "Blackview Zeno 10 6/256Gb black"
+    ]
+  },
+  "Яндекс Станция Bork с Алисой AI": {
+    "parsed_name": [
+      "Яндекс Станция Bork"
+    ]
+  },
+  "Redmi Pad 2 4G 9.7 4+128Gb Graphite": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 9.7 LTE 4/128Gb grey"
+    ]
+  },
+  "Realme P4X 4+128Gb Blue": {
+    "parsed_name": [
+      "Realme P4X 4/128Gb blue"
+    ]
+  },
+  "Honor Choice T20 4+64Gb Black": {
+    "parsed_name": [
+      "HONOR Choice T20 4/64Gb black"
+    ]
+  },
+  "Honor Choice T20 4+64Gb Silver": {
+    "parsed_name": [
+      "HONOR Choice T20 4/64Gb silver"
+    ]
+  },
+  "Honor Pad 20 6+128Gb WiFi Gray": {
+    "parsed_name": [
+      "HONOR Pad 20 Wi-Fi 6/128Gb grey"
+    ]
+  },
+  "Honor Pad X8B 4+64Gb LTE Gray": {
+    "parsed_name": [
+      "HONOR Pad X8B LTE 4/64Gb grey"
+    ]
+  },
+  "Tecno Spark Go 3 4+64Gb White": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/64Gb white"
+    ]
+  },
+  "Honor Pad X9B Max 4+128 WiFi Gray": {
+    "parsed_name": [
+      "HONOR Pad X9B Max Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "Tecno Spark Go 3 3+64Gb Black": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb black"
+    ]
+  },
+  "Tecno Spark Go 3 3+64Gb Blue": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb blue"
+    ]
+  },
+  "Tecno Spark Go 3 3+64Gb Grey": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb grey"
+    ]
+  },
+  "Tecno Spark Go 3 3+64Gb Purple": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb violet"
+    ]
+  },
+  "Tecno Spark Go 3 3+64Gb White": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb white"
+    ]
+  },
+  "Xiaomi Mi Band 11 Black": {
+    "parsed_name": [
+      "Xiaomi Mi Band 11 black"
+    ]
+  },
+  "Яндекс Датчик Движения Освещенности 00528": {
+    "parsed_name": [
+      "Яндекс Датчик Движения Освещенности"
+    ]
+  },
+  "Яндекс Датчик Открытия Дверей Окон 00526": {
+    "parsed_name": [
+      "Яндекс Датчик Открытия Дверей Окон"
+    ]
+  },
+  "Яндекс Датчик Присутствия 00525": {
+    "parsed_name": [
+      "Яндекс Датчик Присутствия"
+    ]
+  },
+  "Яндекс Датчик Протечки Воды 00527": {
+    "parsed_name": [
+      "Яндекс Датчик Протечки Воды"
+    ]
+  },
+  "Яндекс Кнопка Беспроводная 00524": {
+    "parsed_name": [
+      "Яндекс Кнопка Беспроводная"
+    ]
+  },
+  "Яндекс Лампа Е27 Белая 00554": {
+    "parsed_name": [
+      "Яндекс Лампа Е27 Белый"
+    ]
+  },
+  "Яндекс Реле Двухканальное Белое 00538": {
+    "parsed_name": [
+      "Яндекс Реле Двухканальное Белый"
+    ]
+  },
+  "Яндекс Реле Одноканальное Белое 00537": {
+    "parsed_name": [
+      "Яндекс Реле Одноканальное Белый"
+    ]
+  },
+  "Яндекс Выключатель Белый 00531": {
+    "parsed_name": [
+      "Яндекс Выключатель 00531 Белый"
+    ]
+  },
+  "Яндекс Выключатель Белый 00534": {
+    "parsed_name": [
+      "Яндекс Выключатель 00534 Белый"
+    ]
+  },
+  "Яндекс Выключатель Белый 00535": {
+    "parsed_name": [
+      "Яндекс Выключатель 00535 Белый"
+    ]
+  },
+  "Яндекс Выключатель Белый 00532": {
+    "parsed_name": [
+      "Яндекс Выключатель 00532 Белый"
+    ]
+  },
+  "Яндекс ИК-Пульт 00572": {
+    "parsed_name": [
+      "Яндекс ИК-Пульт"
+    ]
+  },
+  "Яндекс Карниз Автоматический 1.8-3М Белый 00591": {
+    "parsed_name": [
+      "Яндекс Карниз Автоматический 1.8-3М Белый"
+    ]
+  },
+  "Яндекс Карниз Автоматический 2.5-4.5М Белый 00592": {
+    "parsed_name": [
+      "Яндекс Карниз Автоматический 2.5-4.5М Белый"
+    ]
+  },
+  "Xiaomi Pad 8 Pro 8+256Gb Blue": {
+    "parsed_name": [
+      "Xiaomi Pad 8 Pro Wi-Fi 8/256Gb blue"
+    ]
+  },
+  "Redmi Pad 2 Pro 5G 6+128Gb Silver": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro LTE 6/128Gb silver"
+    ]
+  },
+  "Tecno Spark 50 4+256Gb Blue": {
+    "parsed_name": [
+      "Tecno Spark 50 4/256Gb blue"
+    ]
+  },
+  "Tecno Spark 50 4+256Gb Grey": {
+    "parsed_name": [
+      "Tecno Spark 50 4/256Gb grey"
+    ]
+  },
+  "Tecno Spark 50 4+256Gb Orange": {
+    "parsed_name": [
+      "Tecno Spark 50 4/256Gb orange"
+    ]
+  },
+  "Watch SE3 40 Sarlight 2026": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2026 gold"
+    ]
+  },
+  "Watch SE3 44 Sarlight 2023": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2023 gold"
+    ]
+  },
+  "Watch SE3 44 Black 2026": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2026 black"
+    ]
+  },
+  "Watch SE3 40 Black 2026": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2026 black"
+    ]
+  },
+  "Watch SE3 40 Starlight 2026": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2026 gold"
+    ]
+  },
+  "Watch SE3 44 Starlight 2026": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2026 gold"
+    ]
+  },
+  "Honor Choice T20 4+64Gb Orange": {
+    "parsed_name": [
+      "HONOR Choice T20 4/64Gb orange"
+    ]
+  },
+  "Honor Play 20C 4+64Gb Black": {
+    "parsed_name": [
+      "HONOR Play 20c 4/64Gb black"
+    ]
+  },
+  "Honor Play 20C 4+64Gb Green": {
+    "parsed_name": [
+      "HONOR Play 20c 4/64Gb green"
+    ]
+  },
+  "Honor Play 20C 4+64Gb Gold": {
+    "parsed_name": [
+      "HONOR Play 20c 4/64Gb gold"
+    ]
+  },
+  "Samsung A36 8+128Gb Green": {
+    "parsed_name": [
+      "Samsung A36 8/128Gb green"
+    ]
+  },
+  "Samsung A36 8+128Gb Blue": {
+    "parsed_name": [
+      "Samsung A36 8/128Gb blue"
+    ]
+  },
+  "Infinix Smart 20E 4+64Gb Blue": {
+    "parsed_name": [
+      "Infinix Smart 20E 4/64Gb blue"
+    ]
+  },
+  "Infinix Smart 20E 4+64Gb Black": {
+    "parsed_name": [
+      "Infinix Smart 20E 4/64Gb black"
+    ]
+  },
+  "Infinix Smart 20E 4+64Gb Red": {
+    "parsed_name": [
+      "Infinix Smart 20E 4/64Gb red"
+    ]
+  },
+  "Tecno Camon 50 8+256Gb Fir Green": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb green"
+    ]
+  },
+  "Яндекс Станция 2 Красная": {
+    "parsed_name": [
+      "Яндекс Станция 2 Красный"
+    ]
+  },
+  "Honor Magic 8 Pro 16+1Tb Black": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 16/1TB black"
     ]
   }
 }

@@ -366,7 +366,7 @@
   },
   "Watch S11 42 Jet Black": {
     "parsed_name": [
-      "Apple Watch S11 42mm Black"
+      "Apple Watch S11 42mm black"
     ]
   },
   "Watch S11 42 Space Gray": {
@@ -766,7 +766,7 @@
   },
   "S25 FE 8/128 Jet Black 5G": {
     "parsed_name": [
-      "Samsung S25 FE 8/128Gb JetBlack"
+      "Samsung S25 FE 8/128Gb black"
     ]
   },
   "S25 FE 8/128 Navi 5G": {
@@ -781,7 +781,7 @@
   },
   "S25 FE 8/256 Jet Black 5G": {
     "parsed_name": [
-      "Samsung S25 FE 8/256Gb JetBlack"
+      "Samsung S25 FE 8/256Gb black"
     ]
   },
   "S25+ 12/256 Navi 5G": {
@@ -1199,11 +1199,6 @@
       "Apple iPad 11 Wi-Fi 128Gb pink"
     ]
   },
-  "Блок 20W": {
-    "parsed_name": [
-      "Unknown_manufacturer Unknown_model_name:(Блок 20W)"
-    ]
-  },
   "A27 6/128 Black 5G": {
     "parsed_name": [
       "Samsung A27 6/128Gb black"
@@ -1492,6 +1487,986 @@
   "iPad Pro 11\" M5 256 Silver Wi-Fi (2025)": {
     "parsed_name": [
       "Apple iPad Pro 11” M5 Wi-Fi 256Gb silver"
+    ]
+  },
+  "S26 12/256 Cobalt Violet S9420": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb violet"
+    ]
+  },
+  "Galaxy Watch Ultra2 47 Titanium Silver LTE L715 (2026)": {
+    "parsed_name": [
+      "Samsung Watch Ultra 2 47mm LTE silver"
+    ]
+  },
+  "POCO X8 Pro 12/512 White": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb white"
+    ]
+  },
+  "POCO PAD X1 8/512 Blue": {
+    "parsed_name": [
+      "Poco Pad X1 Wi-Fi 8/512Gb blue"
+    ]
+  },
+  "POCO F8 Pro 12/512 Black": {
+    "parsed_name": [
+      "Poco F8 Pro 12/512Gb black"
+    ]
+  },
+  "S25 12/128 Ice Blue 5G": {
+    "parsed_name": [
+      "Samsung S25 12/128Gb blue"
+    ]
+  },
+  "S25 12/128 Navi 5G": {
+    "parsed_name": [
+      "Samsung S25 12/128Gb navy"
+    ]
+  },
+  "S25 Ultra 12/256 JadeGreen 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb green"
+    ]
+  },
+  "S26 12/256 Silver": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb silver"
+    ]
+  },
+  "S25 12/128 Silver 5G": {
+    "parsed_name": [
+      "Samsung S25 12/128Gb silver"
+    ]
+  },
+  "iPhone 16E 128 Black": {
+    "parsed_name": [
+      "Apple iPhone 16E 128Gb black"
+    ]
+  },
+  "S25 Ultra 12/512 Jet Black 5G": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/512Gb JetBlack"
+    ]
+  },
+  "S26 12/256 Pink Gold": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb PinkGold"
+    ]
+  },
+  "Z Fold8 Ultra 12/512 Cream": {
+    "parsed_name": [
+      "Samsung Fold 8 Ultra 12/512Gb Cream"
+    ]
+  },
+  "iPhone 16 Plus 256 Black": {
+    "parsed_name": [
+      "Apple iPhone 16 Plus 256Gb black"
+    ]
+  },
+  "iPad Air 11 M4 256 Blue Wi-Fi (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 256Gb blue"
+    ]
+  },
+  "iPad Air 11 M4 256 Purple Wi-Fi (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 256Gb violet"
+    ]
+  },
+  "iPad Air 11 M4 256 Space Gray Wi-Fi (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 256Gb grey"
+    ]
+  },
+  "iPad Air 11 M4 256 Starlight Wi-Fi (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 256Gb gold"
+    ]
+  },
+  "Galaxy Buds4 White R540": {
+    "parsed_name": [
+      "Samsung Buds 4 white"
+    ]
+  },
+  "S26 FE 8/256 BlueBerry": {
+    "parsed_name": [
+      "Samsung S26 FE 8/256Gb Berry"
+    ]
+  },
+  "S26 FE 8/256 Graphite": {
+    "parsed_name": [
+      "Samsung S26 FE 8/256Gb grey"
+    ]
+  },
+  "S26 FE 8/256 Pistachio": {
+    "parsed_name": [
+      "Samsung S26 FE 8/256Gb green"
+    ]
+  },
+  "Galaxy SmartTag2 Black": {
+    "parsed_name": [
+      "Samsung SmartTag2 black"
+    ]
+  },
+  "Galaxy Watch 9 40 Cream L340": {
+    "parsed_name": [
+      "Samsung Watch 9 40mm Cream"
+    ]
+  },
+  "Galaxy Watch 9 40 Cream LTE L345F": {
+    "parsed_name": [
+      "Samsung Watch 9 40mm Cream"
+    ]
+  },
+  "Galaxy Watch 9 40 Graphite L340": {
+    "parsed_name": [
+      "Samsung Watch 9 40mm grey"
+    ]
+  },
+  "Galaxy Watch 9 44 Graphite L350": {
+    "parsed_name": [
+      "Samsung Watch 9 44mm grey"
+    ]
+  },
+  "Redmi 17 4/128 Black": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/128Gb black"
+    ]
+  },
+  "Redmi Note 17 8/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 8/256Gb black"
+    ]
+  },
+  "Redmi Note 17 Pro Max 8/512 Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb black"
+    ]
+  },
+  "Sony PlayStation 5 Slim с дисководом": {
+    "parsed_name": [
+      "Sony PlayStation 5 Slim"
+    ]
+  },
+  "Watch S12 42 Al Space Gray N BlueM/L": {
+    "parsed_name": [
+      "Apple Watch S12 42mm blue"
+    ]
+  },
+  "Watch S12 46": {
+    "parsed_name": [
+      "Apple Watch S12 46mm"
+    ]
+  },
+  "Watch S12 46 Al Space Gray N BlueM/L": {
+    "parsed_name": [
+      "Apple Watch S12 46mm blue"
+    ]
+  },
+  "Watch Ultra4 49 Ti Black Ocean Band Translucent Black (2026)": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm black"
+    ]
+  },
+  "iPhone 14 128 Purple": {
+    "parsed_name": [
+      "Apple iPhone 14 128Gb violet"
+    ]
+  },
+  "iPhone 15 128 Pink": {
+    "parsed_name": [
+      "Apple iPhone 15 128Gb pink"
+    ]
+  },
+  "iPhone 17 Pro Max 512 Silver (Active)": {
+    "parsed_name": [
+      "Apple iPhone 17 Pro Max 512Gb silver"
+    ]
+  },
+  "iPhone 18 Pro 256 Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb Burgundy"
+    ]
+  },
+  "iPhone 18 Pro 256 Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb silver"
+    ]
+  },
+  "iPhone 18 Pro 512 Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb black"
+    ]
+  },
+  "iPhone 18 Pro 512 Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb Glacier"
+    ]
+  },
+  "iPhone 18 Pro 1TB Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB black"
+    ]
+  },
+  "iPhone 18 Pro Max 512 Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb black"
+    ]
+  },
+  "iPhone 18 Pro Max 512 Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb silver"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB black"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB Glacier"
+    ]
+  },
+  "A07S 4/64 Black": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb black"
+    ]
+  },
+  "A07S 4/64 Violet": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb violet"
+    ]
+  },
+  "A07S 4/128 Black": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb black"
+    ]
+  },
+  "A08 4/64 Green": {
+    "parsed_name": [
+      "Samsung A08 4/64Gb green"
+    ]
+  },
+  "A08 4/64 Silver": {
+    "parsed_name": [
+      "Samsung A08 4/64Gb silver"
+    ]
+  },
+  "A08 6/128 Silver": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb silver"
+    ]
+  },
+  "AirPods 5 ANC (USB-C Charging Case)": {
+    "parsed_name": [
+      "Apple AirPods 5 ANC"
+    ]
+  },
+  "iPhone 18 Pro 256 Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb black"
+    ]
+  },
+  "iPhone 18 Pro 1TB Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB Burgundy"
+    ]
+  },
+  "iPhone 18 Pro 1TB Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB Glacier"
+    ]
+  },
+  "iPhone 18 Pro Max 256 Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 256 Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb Glacier"
+    ]
+  },
+  "A07S 4/64 Green": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb green"
+    ]
+  },
+  "A07S 4/128 Green": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb green"
+    ]
+  },
+  "A07S 4/128 Violet": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb violet"
+    ]
+  },
+  "AirTag (4 Pack)": {
+    "parsed_name": [
+      "Apple AirTag"
+    ]
+  },
+  "iPhone 18 Pro 256 Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 256Gb Glacier"
+    ]
+  },
+  "iPhone 18 Pro 512 Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb silver"
+    ]
+  },
+  "iPhone 18 Pro Max 1TB Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 1TB silver"
+    ]
+  },
+  "Watch S12 42 Light Gold Al Sand": {
+    "parsed_name": [
+      "Apple Watch S12 42mm yellow"
+    ]
+  },
+  "Watch S12 42 Space Gray Al N Blue": {
+    "parsed_name": [
+      "Apple Watch S12 42mm gray"
+    ]
+  },
+  "Watch S12 46 Black M/L": {
+    "parsed_name": [
+      "Apple Watch S12 46mm black"
+    ]
+  },
+  "Watch S12 46 Light Gold Al SandM/L": {
+    "parsed_name": [
+      "Apple Watch S12 46mm yellow"
+    ]
+  },
+  "Watch Ultra4 49 Ti Black Alpine Loop Burgundy (2026) L": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Burgundy"
+    ]
+  },
+  "Watch Ultra4 49 Ti Black Trail Loop Burgundy (2026) M/L": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Burgundy"
+    ]
+  },
+  "Watch Ultra4 49 Ti Natural Alpine Loop Desert (2026) L": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Natural"
+    ]
+  },
+  "iPhone 18 Pro Max 512 Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb Burgundy"
+    ]
+  },
+  "Watch S12 42 Black": {
+    "parsed_name": [
+      "Apple Watch S12 42mm black"
+    ]
+  },
+  "Watch S12 42 Dark Bronze Al OliveM/L": {
+    "parsed_name": [
+      "Apple Watch S12 42mm Bronze"
+    ]
+  },
+  "Watch S12 46 Dark Bronze Al OliveM/L": {
+    "parsed_name": [
+      "Apple Watch S12 46mm Bronze"
+    ]
+  },
+  "Watch S12 46 Space Gray Al N BlueM/L": {
+    "parsed_name": [
+      "Apple Watch S12 46mm blue"
+    ]
+  },
+  "iPhone 16 Pro Max 512 White  (2 sim)": {
+    "parsed_name": [
+      "Apple iPhone 16 Pro Max 512Gb white"
+    ]
+  },
+  "Honor 600 Pro 12/512 Black": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb black"
+    ]
+  },
+  "Honor 600 Pro 12/512 Golden White": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb white"
+    ]
+  },
+  "A08 4/64 Dark Blue": {
+    "parsed_name": [
+      "Samsung A08 4/64Gb DarkBlue"
+    ]
+  },
+  "iPhone 18 Pro 512 Burgundy": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 512Gb Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 512 Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 512Gb Glacier"
+    ]
+  },
+  "A08 6/128 Dark Blue": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb DarkBlue"
+    ]
+  },
+  "A08 6/128 Green": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb green"
+    ]
+  },
+  "A18 4/128 Black": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb black"
+    ]
+  },
+  "A18 4/128 Blue": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb blue"
+    ]
+  },
+  "A18 4/128 Silver": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb silver"
+    ]
+  },
+  "A18 6/128 Black": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb black"
+    ]
+  },
+  "A18 6/128 Blue": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb blue"
+    ]
+  },
+  "A18 6/128 Silver": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb silver"
+    ]
+  },
+  "A18 8/256 Black": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb black"
+    ]
+  },
+  "A18 8/256 Blue": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb blue"
+    ]
+  },
+  "A18 8/256 Silver": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb silver"
+    ]
+  },
+  "Watch Ultra4 49 Ti Black Alpine Loop Burgundy (2026) M": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Burgundy"
+    ]
+  },
+  "iPhone 18 Pro Max 256 Black": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb black"
+    ]
+  },
+  "Note 15 Pro 8/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb black"
+    ]
+  },
+  "Note 15 Pro 8/256 Blue": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb blue"
+    ]
+  },
+  "Note 15 Pro 8/256 Titanium": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb titanium"
+    ]
+  },
+  "Watch Ultra4 49 Ti Natural Alpine Loop Desert (2026) M": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Natural"
+    ]
+  },
+  "Watch S12 46 Dark Bronze Al Olive": {
+    "parsed_name": [
+      "Apple Watch S12 46mm Bronze"
+    ]
+  },
+  "iPhone 18 Pro Max 256 Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 256Gb silver"
+    ]
+  },
+  "Watch S11 46 Space Gray": {
+    "parsed_name": [
+      "Apple Watch S11 46mm grey"
+    ]
+  },
+  "Watch S12 42 Dark Bronze Al Olive": {
+    "parsed_name": [
+      "Apple Watch S12 42mm Bronze"
+    ]
+  },
+  "Z Fold8 12/256 Lavender (OPEN)": {
+    "parsed_name": [
+      "Samsung Fold 8 12/256Gb violet"
+    ]
+  },
+  "Яндекс Станция Мини 3 Серый": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 С Часами Серый"
+    ]
+  },
+  "Яндекс Станция Мини 3 Черный": {
+    "parsed_name": [
+      "Яндекс Станция Мини 3 С Часами Чёрный"
+    ]
+  },
+  "AirPods 5 ANC (Wireless Charging Case)": {
+    "parsed_name": [
+      "Apple AirPods 5 ANC (Wireless Charging Case)"
+    ]
+  },
+  "Watch S12 46 Dark Bronze M/L": {
+    "parsed_name": [
+      "Apple Watch S12 46mm Bronze"
+    ]
+  },
+  "Galaxy Watch Ultra2 47 Titanium Gray LTE L715 (2026)": {
+    "parsed_name": [
+      "Samsung Watch Ultra 2 47mm LTE grey"
+    ]
+  },
+  "Galaxy Watch 9 44 Silver L350": {
+    "parsed_name": [
+      "Samsung Watch 9 44mm silver"
+    ]
+  },
+  "A08 4/128 Dark Blue": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb DarkBlue"
+    ]
+  },
+  "Honor 600 12/256 Black": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb black"
+    ]
+  },
+  "Watch S12 42 Light Gold M/L": {
+    "parsed_name": [
+      "Apple Watch S12 42mm yellow"
+    ]
+  },
+  "iPad Air 11 M4 128 Space Gray Wi-Fi + Cellular (2026)": {
+    "parsed_name": [
+      "Apple iPad Air 11 M4 Wi-Fi 128Gb grey"
+    ]
+  },
+  "Watch Ultra4 49 Ti Natural Trail Loop Sand (2026)": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Natural"
+    ]
+  },
+  "A08 4/128 Silver": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb silver"
+    ]
+  },
+  "Redmi Note 17 4/128 Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 4/128Gb black"
+    ]
+  },
+  "Redmi Note 17 6/256 Black": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb black"
+    ]
+  },
+  "Redmi Note 17 Pro 8/512 Black 5G": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb black"
+    ]
+  },
+  "Redmi Note 17 Pro Max 8/512 Green 5G": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb green"
+    ]
+  },
+  "Redmi Note 17 Pro Max 8/512 Purple 5G": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb violet"
+    ]
+  },
+  "Sony PlayStation 5 Slim без дисковода": {
+    "parsed_name": [
+      "Sony PlayStation 5 Slim"
+    ]
+  },
+  "Honor 600 12/256 Golden White": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb white"
+    ]
+  },
+  "Honor 600 12/256 Orange": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb orange"
+    ]
+  },
+  "Honor 600 Pro 12/256 Golden White": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb white"
+    ]
+  },
+  "Honor 600 Pro 12/512 Orange": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb orange"
+    ]
+  },
+  "Honor Magic 8 Pro 12/512 Black": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 12/512Gb black"
+    ]
+  },
+  "Honor Magic 8 Pro 12/512 Sky Cyan": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 12/512Gb blue"
+    ]
+  },
+  "Honor Magic 8 Pro 12/512 Sunrise Gold": {
+    "parsed_name": [
+      "HONOR Magic 8 Pro 12/512Gb gold"
+    ]
+  },
+  "POCO X8 Pro 8/512 Black": {
+    "parsed_name": [
+      "Poco X8 Pro 8/512Gb black"
+    ]
+  },
+  "Honor Turbo 8/256 Beige": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb beige"
+    ]
+  },
+  "Honor Turbo 8/256 Black": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb black"
+    ]
+  },
+  "Honor Turbo 8/256 Green": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb green"
+    ]
+  },
+  "Watch S11 42 Space Gray M/L": {
+    "parsed_name": [
+      "Apple Watch S11 42mm grey"
+    ]
+  },
+  "Watch S11 46 Silver": {
+    "parsed_name": [
+      "Apple Watch S11 46mm silver"
+    ]
+  },
+  "Xiaomi 17T Pro 12/512 Black": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "Honor 600 Pro 12/256 Black": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb black"
+    ]
+  },
+  "POCO F8 Pro 12/256 Blue": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb blue"
+    ]
+  },
+  "Watch S12 46 Al Light Gold Sand": {
+    "parsed_name": [
+      "Apple Watch S12 46mm yellow"
+    ]
+  },
+  "Honor 600 Pro 12/256 Orange": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb orange"
+    ]
+  },
+  "Watch Ultra3 49 Black Ti Black Alpine Loop M (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm black"
+    ]
+  },
+  "Watch Ultra4 49 Ti Natural Ocean Band Translucent Gray (2026)": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Natural"
+    ]
+  },
+  "Pixel 9A 8/256 Obsidian": {
+    "parsed_name": [
+      "Google Pixel 9A 8/256Gb black"
+    ]
+  },
+  "Pixel 10 12/256 Obsidian": {
+    "parsed_name": [
+      "Google Pixel 10 12/256Gb black"
+    ]
+  },
+  "Pixel 10 Pro 16/128 Obsidian": {
+    "parsed_name": [
+      "Google Pixel 10 Pro 16/128Gb black"
+    ]
+  },
+  "Pixel 10A 8/128 Obsidian": {
+    "parsed_name": [
+      "Google Pixel 10a 8/128Gb black"
+    ]
+  },
+  "Pixel 10A 8/256 Obsidian": {
+    "parsed_name": [
+      "Google Pixel 10a 8/256Gb black"
+    ]
+  },
+  "S26 FE 8/128 BlueBerry": {
+    "parsed_name": [
+      "Samsung S26 FE 8/128Gb Berry"
+    ]
+  },
+  "S26 FE 8/128 Graphite": {
+    "parsed_name": [
+      "Samsung S26 FE 8/128Gb grey"
+    ]
+  },
+  "S26 FE 8/128 Pistachio": {
+    "parsed_name": [
+      "Samsung S26 FE 8/128Gb green"
+    ]
+  },
+  "Watch Ultra3 49 Natural Blue Alpine Loop L (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Blue Alpine Loop"
+    ]
+  },
+  "Honor Pad 10 8/256 Gray": {
+    "parsed_name": [
+      "HONOR Pad 10 Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "Xiaomi Pad 7 8/256 Green": {
+    "parsed_name": [
+      "Xiaomi Pad 7 Wi-Fi 8/256Gb green"
+    ]
+  },
+  "Honor 600 12/256 Golden White USA": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb white"
+    ]
+  },
+  "Honor 600 12/256 Orange USA": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb orange"
+    ]
+  },
+  "Honor 600 Pro 12/256 Golden White  – 🚗": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb white"
+    ]
+  },
+  "S25 FE 8/256 White 5G  – 🚗": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb white"
+    ]
+  },
+  "S26 12/512 Sky Blue  – 🚗": {
+    "parsed_name": [
+      "Samsung S26 12/512Gb blue"
+    ]
+  },
+  "S26 Ultra 12/256 White  – 🚗": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb white"
+    ]
+  },
+  "Z Flip8 12/256 Graphite  – 🚗": {
+    "parsed_name": [
+      "Samsung Flip 8 12/256Gb grey"
+    ]
+  },
+  "Z Flip8 12/512 Graphite  – 🚗": {
+    "parsed_name": [
+      "Samsung Flip 8 12/512Gb grey"
+    ]
+  },
+  "Z Fold8 Ultra 12/512 Graphite  – 🚗": {
+    "parsed_name": [
+      "Samsung Fold 8 Ultra 12/512Gb grey"
+    ]
+  },
+  "Яндекс Станция Стрит Черный": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Чёрный"
+    ]
+  },
+  "Watch SE3 40 Starlight Al Sand(2026)": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2026 gold"
+    ]
+  },
+  "Watch SE3 44 Starlight Al SandM/L (2026)": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2026 gold"
+    ]
+  },
+  "Watch Ultra3 49 Natural Blue Alpine Loop M (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Blue Alpine Loop"
+    ]
+  },
+  "iPhone 12 64 White": {
+    "parsed_name": [
+      "Apple iPhone 12 64Gb white"
+    ]
+  },
+  "iPhone 12 Pro 512 Pacific Blue": {
+    "parsed_name": [
+      "Apple iPhone 12 Pro 512Gb blue"
+    ]
+  },
+  "iPhone 12 Pro 512 Silver": {
+    "parsed_name": [
+      "Apple iPhone 12 Pro 512Gb silver"
+    ]
+  },
+  "Яндекс Станция Макс Зеленый с zigbee": {
+    "parsed_name": [
+      "Яндекс Станция Макс Зелёный"
+    ]
+  },
+  "POCO F9 Pro 12/256 Green": {
+    "parsed_name": [
+      "Poco F9 Pro 12/256Gb green"
+    ]
+  },
+  "iPhone 18 Pro 1TB Silver": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro 1TB silver"
+    ]
+  },
+  "Watch Ultra3 49 Black Ti Black Charcoal Loop (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm black"
+    ]
+  },
+  "Watch Ultra4 49 Ti Natural Trail Loop Sand M/L (2026)": {
+    "parsed_name": [
+      "Apple Watch Ultra4 49mm Natural"
+    ]
+  },
+  "Watch SE3 40 Midnight Al Navi Blue(2026)": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2026 black"
+    ]
+  },
+  "A17 4/128 Blue (мятая коробка)": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb blue"
+    ]
+  },
+  "Watch SE3 44 Midnight Al Navy Blue (2026)": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2026 black"
+    ]
+  },
+  "Watch SE3 44 Starlight Al Sand (2026)": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2026 gold"
+    ]
+  },
+  "Watch Ultra3 49 Natural Light Blue Alpine Loop L (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Blue Alpine Loop"
+    ]
+  },
+  "Watch Ultra3 49 Natural Light Blue Alpine Loop M (2025)": {
+    "parsed_name": [
+      "Apple Watch Ultra3 49mm Blue Alpine Loop"
+    ]
+  },
+  "Watch SE3 44 Midnight Al Navy BlueM/L (2026)": {
+    "parsed_name": [
+      "Apple Watch SE3 44mm 2026 black"
+    ]
+  },
+  "Z Fold5 12/1TB Phantom Black": {
+    "parsed_name": [
+      "Samsung Fold 5 12/1TB black"
+    ]
+  },
+  "A08 6/128 Dark Blue  – 🚗": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb DarkBlue"
+    ]
+  },
+  "A18 8/256 Blue  – 🚗": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb blue"
+    ]
+  },
+  "S25 Ultra 12/256 Gray 5G  – 🚗": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb grey"
+    ]
+  },
+  "S25 Ultra 12/512 WhiteSilver 5G  – 🚗": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/512Gb WhiteSilver"
+    ]
+  },
+  "Z Fold5 12/1TB Phantom Black  – 🚗": {
+    "parsed_name": [
+      "Samsung Fold 5 12/1TB black"
+    ]
+  },
+  "Z Fold8 12/256 Cream  – 🚗": {
+    "parsed_name": [
+      "Samsung Fold 8 12/256Gb Cream"
+    ]
+  },
+  "Watch SE3 40 Starlight Al Sand(2026) M/L": {
+    "parsed_name": [
+      "Apple Watch SE3 40mm 2026 gold"
+    ]
+  },
+  "Galaxy Watch 9 40 Graphite L345F LTE": {
+    "parsed_name": [
+      "Samsung Watch 9 40mm grey"
+    ]
+  },
+  "Watch S11 46 Jet Black": {
+    "parsed_name": [
+      "Apple Watch S11 46mm black"
+    ]
+  },
+  "iPhone 18 Pro Max 2TB Glacier": {
+    "parsed_name": [
+      "Apple iPhone 18 Pro Max 2TB Glacier"
     ]
   }
 }

@@ -9,6 +9,7 @@ class YouTakeAllParser(BaseParser, ABC):
 
     # Константы для маппинга флага в текст
     EMOJI_TO_COUNTRY = variables.EMOJI_TO_COUNTRY
+    EMOJI_TO_COUNTRY['🇰🇿'] = 'RU'
 
     # Константы для сбора цвета
     COLOR = variables.COLORS
@@ -17,7 +18,10 @@ class YouTakeAllParser(BaseParser, ABC):
     SKIP_PATTERNS = ['Roborock', 'Dreame', 'Vivo', 'Vacuum', 'Power Adapter', 'Intel Core', 'мятая коробка',
                      'Цены на Все товары', 'сплит', 'Ring', 'DJI', 'Sony', 'Fujifilm', 'Iron Man edition', 'Power Bank',
                      'Galaxy Book', 'Hero', ' Asis ', ' CPO ', 'Glasses', 'Ray-Ban', 'Oakley', 'Forerunner', 'Nintendo',
-                     '010-02694-04', 'HyperX', 'Harman', 'Sennheiser', 'Amazon', 'Kodak', 'Beats', 'Coros', 'GoPro']
+                     '010-02694-04', 'HyperX', 'Harman', 'Sennheiser', 'Amazon', 'Kodak', 'Beats', 'Coros', 'GoPro',
+                     'Poly Voyager', 'LG', 'Netgear', 'GARMIN', 'EcoFlow', 'DeLonghi', 'Whoop', 'Steam Machine',
+                     'Insta', 'RODE', 'Dyson', 'Solar Panel', 'Plaud', 'JBL', 'Steam', 'Bose', '💻', 'Жесткий диск',
+                     'Жёсткий диск', 'OPPO', 'CMF', '🔋', 'PS5', 'деффект коробки', 'Glass Xreal', 'Meta', 'Nubia']
 
     CHANGE_COLOR = {'A17 ': {'LightBlue': 'blue'},
                     'S25 FE ': {'JetBlack': 'black'},
@@ -25,7 +29,8 @@ class YouTakeAllParser(BaseParser, ABC):
                     'Fold7 ': {'JetBlack': 'black',
                                'Серый': 'grey'},
                     'Buds 3 FE': {'black': 'grey'},
-                    'Fit3': {'PinkGold': 'pink'}}
+                    'Fit3': {'PinkGold': 'pink'},
+                    'Fold 8 Ultra': {'black': 'grey'}}
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['•']

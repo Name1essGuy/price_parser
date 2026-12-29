@@ -15,7 +15,8 @@ class RustamParser(BaseParser, ABC):
     # Константы для пропуска позиций
     SKIP_PATTERNS = ['Проблема с экраном', 'Уценка', 'Power Adapter', 'AirPods 4 Active Noise Cancellation',
                      '◾', 'Dyson', 'СРО', 'ASIS', 'MacBook', 'Google', 'Ray-Ban', 'USB-C to USB-C 1m',
-                     'USB-C Cable', 'Canon', 'Marshall', 'Beats', 'PS5']
+                     'USB-C Cable', 'Canon', 'Marshall', 'Beats', 'PS5', 'Mouse 3', 'Проблема', 'Мятая коробка',
+                     'Блок 20W', 'царапины', 'Ноутбук', 'Nintendo']
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['▫', '️']
@@ -23,7 +24,8 @@ class RustamParser(BaseParser, ABC):
 
     CHANGE_COLOR = {'Z Flip7': {'JetBlack': 'black'},
                     'Z Fold7': {'JetBlack': 'black'},
-                    'Watch S11': {'JetBlack': 'black'}
+                    'Watch S11': {'JetBlack': 'black'},
+                    's25 fe': {'JetBlack': 'black'}
                     }
 
     def extract_price(self, line: str) -> tuple[str, int]:

@@ -12,7 +12,7 @@ class ShukhratParser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['Intel', 'Asus']
+    SKIP_PATTERNS = ['Intel', 'Asus', 'Ray Ban', 'RW', 'Ноутбук']
     SKIP_EMOJIS = ['☄', '🔥', '📱']
 
     YANDEX_COLORS = {'Бирюзовый': ['Берюзовый', 'Бирюзовая'],
@@ -32,8 +32,15 @@ class ShukhratParser(BaseParser, ABC):
                      'Антрацит': [],
                      'Песочный': ['Песочная'],
                      'Медный': ['Медная'],
-                     'Кобальт': []
+                     'Кобальт': [],
+                     'Белый': []
                      }
+
+    CHANGE_COLOR = {'GT30 Pro': {'grey': 'black'},
+                    'honor 400': {'grey': 'silver'},
+                    'honor 600': {'white': 'gold'},
+                    'note 17 pro max': {'white': 'blue'},
+                    'note 60 pro': {'grey': 'titanium'}}
 
     def line_validation(self, line) -> bool:
         if not any(char.isdigit() for char in line):
@@ -167,10 +174,14 @@ class ShukhratParser(BaseParser, ABC):
         print(f'        best_color_key = {best_color_key}')
         print(f'        cleaned_line = {cleaned_line}')
 
-        # Замена цвета у Honor 400
-        if cleaned_line.lower().startswith('honor 400'):
-            if best_color_key == 'grey':
-                best_color_key = 'silver'
+        # Меняем цвета для некоторых позиций
+        if self.CHANGE_COLOR:
+            for key, color_map in self.CHANGE_COLOR.items():
+                if key.lower() in cleaned_line.lower():
+                    for color in color_map:
+                        if color == best_color_key:
+                            best_color_key = color_map[color]
+                            break
 
         return cleaned_line, best_color_key
 

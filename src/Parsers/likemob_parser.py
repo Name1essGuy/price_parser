@@ -13,7 +13,7 @@ class LikeMobParser(BaseParser, ABC):
 
     # Константы для пропуска позиций
     SKIP_PATTERNS = ['SM-', 'штук', 'AirPods Pro 2 USB-C  R', 'AirPods Pro 2 USB-C  L', 'AirPods Pro 2 USB-C Box',
-                     'ОТ 5 ШТУК', 'Чехол-клавиатура', 'Book Cover', 'ОТ 10 ШТУК']
+                     'ОТ 5 ШТУК', 'Чехол-клавиатура', 'Book Cover', 'ОТ 10 ШТУК', 'DRP', 'Apple Pods USB C']
 
     CHANGE_COLOR = {'X7d 8': {'grey': 'silver'},
                     'Мини 3 Про': {'blue': 'Синий',
@@ -22,7 +22,9 @@ class LikeMobParser(BaseParser, ABC):
                     'Fold 7': {'JetBlack': 'black'},
                     'Flip 7': {'JetBlack': 'black'},
                     'Станция Мини 3': {'Бирюзовый': 'Зелёный'},
-                    'Honor 600': {'beige': 'white'}}
+                    'Honor 600': {'beige': 'white'},
+                    '10 46': {'JetBlack': 'black'},
+                    'HONOR 400': {'grey': 'silver'}}
 
     YANDEX_COLORS = {'Бирюзовый': ['Берюзовый', 'Бирюзовая'],
                      'Фиолетовый': ['Фиолетовая'],
@@ -45,7 +47,7 @@ class LikeMobParser(BaseParser, ABC):
                      }
 
     def line_validation(self, line) -> bool:
-        if '-' not in line:
+        if '-' not in line.replace('LikeMob Опт-П53', ''):
             return False
         if any(skip_pattern in line for skip_pattern in self.SKIP_PATTERNS):
             return False
@@ -95,7 +97,11 @@ class LikeMobParser(BaseParser, ABC):
 
         color_pool_likemob = color_pool.copy()
 
-        if 'Станция'.lower() in line.lower():
+        if 'Станция'.lower() in line.lower() \
+                or 'Стрит'.lower() in line.lower() \
+                or 'Лайт 2'.lower() in line.lower() \
+                or 'Макс'.lower() in line.lower() \
+                or 'Zigbee'.lower() in line.lower():
             color_pool_likemob = self.YANDEX_COLORS
 
         candidates = []

@@ -12,14 +12,15 @@ class A24Parser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['без блока', 'От 10шт', 'От 10 шт']
+    SKIP_PATTERNS = ['без блока', 'От 10шт', 'От 10 шт', 'SLIM']
 
     # Константы для удаления из строки
     EXCLUDED_LINES = []
 
     SILVER_MODELS = ['HONOR 400 5G']
 
-    CHANGE_COLOR = {'HONOR 400 5G': {'grey': 'silver'}}
+    CHANGE_COLOR = {'HONOR 400 5G': {'grey': 'silver'},
+                    'SAMSUNG A08': {'blue': 'DarkBlue'}}
 
     def line_validation(self, line) -> bool:
 

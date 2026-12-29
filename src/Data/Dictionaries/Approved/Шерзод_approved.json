@@ -209,16 +209,6 @@
       "Huawei MatePad 11.5” Wi-Fi 8/128Gb grey"
     ]
   },
-  "16/ gb": {
-    "parsed_name": [
-      "Unknown_manufacturer Unknown_model_name:(🇪🇺) 16/512Gb"
-    ]
-  },
-  "🔥": {
-    "parsed_name": [
-      "Unknown_manufacturer Unknown_model_name:(46500🔥)"
-    ]
-  },
   "Xiaomi 17T Pro 12/512Gb Black": {
     "parsed_name": [
       "Xiaomi Mi 17T Pro 12/512Gb black"
@@ -497,6 +487,36 @@
   "Яндекс ИИ-Дропс Черный": {
     "parsed_name": [
       "Яндекс Дропс Чёрный"
+    ]
+  },
+  "Tecno Camon 50 8/128Gb Black": {
+    "parsed_name": [
+      "Tecno Camon 50 8/128Gb black"
+    ]
+  },
+  "Tecno Camon 50 8/128Gb Titanium": {
+    "parsed_name": [
+      "Tecno Camon 50 8/128Gb titanium"
+    ]
+  },
+  "Infinix Gt 30 8/256Gb Black": {
+    "parsed_name": [
+      "Infinix GT30 8/256Gb black"
+    ]
+  },
+  "Infinix Gt 30 8/256Gb White": {
+    "parsed_name": [
+      "Infinix GT30 8/256Gb white"
+    ]
+  },
+  "TECNO POVA 7 ULTRA 5G 8/256GB BLACK": {
+    "parsed_name": [
+      "Tecno Pova 7 Ultra 8/256Gb black"
+    ]
+  },
+  "Huawei pura 80 12/256gb gold": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb gold"
     ]
   }
 }

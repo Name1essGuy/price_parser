@@ -13,10 +13,11 @@ class MiHonorParser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = ['🛴', '🎮', 'ЧЕХОЛ', 'Станция']
+    SKIP_PATTERNS = ['🛴', '🎮', 'ЧЕХОЛ', 'Станция', 'Marshall', '🔸', 'Без каробки', 'без зарядки',
+                     'Зарядное устройство', 'Наушники Samsung', 'Кабель']
 
     # Константы для удаления из строки
-    EXCLUDED_LINES = ['NEW ']
+    EXCLUDED_LINES = ['NEW ', '📱', '🎧']
 
     ADDITIONAL_REGION_POOL = {'RU': 'RU'}
 
@@ -31,6 +32,9 @@ class MiHonorParser(BaseParser, ABC):
                     'Станция Мини 3': {'Бирюзовый': 'Зелёный'},
                     'X5C': {'blue': 'green'},
                     'S25 FE': {'JetBlack': 'black'},
+                    'Honor 600': {'beige': 'gold'},
+                    'X5D Plus': {'grey': 'silver'},
+                    'SAMSUNG A18': {'LightBlue': 'blue'}
                     }
 
     def line_validation(self, line) -> bool:
@@ -118,7 +122,7 @@ class MiHonorParser(BaseParser, ABC):
         # 4. Ничего не нашли
         return model, None
 
-    def extract_price(self, line: str) -> tuple[str, int]:
+    def extract_price_old(self, line: str) -> tuple[str, int]:
         """
         Выделяет цену из строки и возвращает очищенную строку и цену.
 
@@ -154,6 +158,53 @@ class MiHonorParser(BaseParser, ABC):
         # Извлекаем числовое значение из цены (убираем ₽ и все нецифровые символы)
         price_value = ''.join(filter(str.isdigit, price_str))
         price = int(price_value) if price_value else 0
+
+        return cleaned_line, price
+
+    def extract_price(self, line: str) -> tuple[str, int]:
+        """
+        Выделяет цену из строки и возвращает очищенную строку и цену.
+
+        Args:
+            line: Строка вида "Honor X5C 4/64GB Gray 6000₽🇷🇺"
+
+        Returns:
+            Кортеж (очищенная_строка, цена_в_копейках)
+        """
+        # Находим позицию знака рубля
+        rub_pos = line.find('₽')
+
+        if rub_pos == -1:
+            # Если знак рубля не найден, возвращаем исходную строку и 0
+            return line, 0
+
+        # Идем влево от знака рубля и собираем цифры и пробелы
+        price_chars = []
+        i = rub_pos - 1
+
+        while i >= 0 and (line[i].isdigit() or line[i] == ' '):
+            price_chars.append(line[i])
+            i -= 1
+
+        # Разворачиваем собранные символы и удаляем пробелы
+        price_chars.reverse()
+        price_str = ''.join(price_chars).replace(' ', '')
+
+        # Преобразуем в число
+        try:
+            price = int(price_str)
+        except ValueError:
+            price = 0
+
+        # Очищаем строку от цены
+        # Находим начало цены (после последнего пробела перед ценой)
+        price_start = i + 1
+        # Находим конец цены (включая знак рубля)
+        price_end = rub_pos + 1
+
+        # Если после знака рубля есть флаг или другие символы, не удаляем их
+        # Удаляем только часть с ценой и знаком рубля
+        cleaned_line = line[:price_start] + line[price_end:].lstrip()
 
         return cleaned_line, price
 

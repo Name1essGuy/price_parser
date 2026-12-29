@@ -196,6 +196,9 @@ class BaseParser(ABC):
 
         normalized_line = line.lower().replace(' ', '')
 
+        if 'яндекс' in line.lower():
+            color_pool = variables.YANDEX_COLORS
+
         candidates = []
         for color_key, synonyms in color_pool.items():
             norm_key = color_key.lower().replace(' ', '')
@@ -292,7 +295,7 @@ class BaseParser(ABC):
         return cleaned_line, best_color_key
 
     def csv_list_crafter(self, manufacturer, model, memory, color, region, price) -> list[str, int]:
-        """Возвращает список для записи в csv файл. Добавляет в список только те перенные, которые определены и
+        """Возвращает список для записи в csv файл. Добавляет в список только те перменные, которые определены и
         цену"""
         parts = [str(x) for x in (manufacturer, model, memory, color, region) if x is not None]
         return [' '.join(parts), price]
@@ -333,18 +336,19 @@ class BaseParser(ABC):
     def determine_manufacturer(self, manufacturers: dict, model: str, memory: str):
         manufacturer = None
         standardized_model_name = ''
-        if 'Apple' in manufacturers.keys():
+        if 'Apple' in manufacturers:
             if memory and '/' not in memory:
                 for element in sorted(manufacturers['Apple'], key=len, reverse=True):
                     if element.lower().replace(' ', '') in model.lower().replace(' ', ''):
                         manufacturer = 'Apple'
                         # standardized_model_name = element
-        elif 'Apple' in manufacturers.keys() and not memory:
-            for element in sorted(manufacturers['Apple'], key=len, reverse=True):
-                if element.lower().replace(' ', '') in model.lower().replace(' ', ''):
-                    manufacturer = 'Apple'
-        elif 'Apple' in manufacturers:
-            manufacturers.pop('Apple')
+            elif not memory:
+                for element in sorted(manufacturers['Apple'], key=len, reverse=True):
+                    if element.lower().replace(' ', '') in model.lower().replace(' ', ''):
+                        manufacturer = 'Apple'
+            else:
+                # Удаляем Apple во всех остальных случаях
+                manufacturers.pop('Apple')
 
         for manufacturer_name, model_list in manufacturers.items():
             for model_name in model_list:
@@ -509,30 +513,6 @@ class BaseParser(ABC):
         if new_positions_json_data:
             self.save_to_json(new_positions_json_data, f'{self.new_positions_json_dir}/{self.file_path.stem}_dictionary')
         return self.parsed_data
-
-    # def validate(self, manufacturer: str, model: str, memory: str | None, color: str, region: str, price: int) -> bool:
-    #     """Проверка данных после парсинга"""
-    #     manufacturers = None
-    #     if manufacturer not in manufacturers:
-    #         return False
-    #
-    #     if not model:
-    #         return False
-    #
-    #     if memory:
-    #         pattern = r'\d+(?:/\d+)?[GT]B'
-    #
-    #         pass
-    #
-    #     if color:
-    #         pass
-    #
-    #     if region:
-    #         pass
-    #
-    #     if price:
-    #         pass
-    #     return True
 
     def execute(self) -> bool:
         """Выполнение полного цикла парсинга"""

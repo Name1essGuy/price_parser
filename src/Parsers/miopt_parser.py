@@ -16,10 +16,12 @@ class MiOptParser(BaseParser, ABC):
     # Константы для пропуска позиций
     REPLACE_PATTERNS = ['NFC']
 
-    SKIP_PATTERNS = ['Slim']
+    SKIP_PATTERNS = ['Slim', 'ViVO', 'Huawei SE  Pad SE 11.5', 'Hayluo', 'тонкий каробка']
 
     CHANGE_COLOR = {'X5C 4/64GB': {'blue': 'green'},
-                    'X7D 8/256GB': {'grey': 'silver'}}
+                    'X7D 8/256GB': {'grey': 'silver'},
+                    'GT 30 Pro': {'grey': 'black'},
+                    'Pad X8B': {'black': 'grey'}}
 
     CHANGE_REGION = {'60X 3/64GB': 'RU'}
 

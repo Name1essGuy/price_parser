@@ -1,4 +1,5 @@
 from abc import ABC
+from typing import Dict
 from base_parser import BaseParser
 import re
 import variables
@@ -96,6 +97,7 @@ class MitinoParser(BaseParser, ABC):
 
     REDMI_PAD_2_COLORS = {'⚫': 'grey'}
 
+
     # Константы для маппинга флага в текст
     EMOJI_TO_COUNTRY = variables.EMOJI_TO_COUNTRY
 
@@ -107,7 +109,7 @@ class MitinoParser(BaseParser, ABC):
                      'Очиститель', 'GoPro', 'Dreame', 'Sinnheiser', 'предактив', '(1:1)', 'M4/16/512', 'MDH74⚪',
                      'Диктофон', 'HS09 Ceramic Apricot', 'Power Bank', 'MHFC', 'MDH', 'Фитнес-браслет', 'HS0',
                      'обменка', 'царапка', 'MHFJ4', 'MDVQ4', 'EarPods', '1:1', 'MDV94', 'Монитор', 'Lenovo',
-                     'Sennheiser', '12-ступенчатая', 'Bowers', 'Акб', 'MHFA4']
+                     'Sennheiser', '12-ступенчатая', 'Bowers', 'Акб', 'MHFA4', 'Vacuum Cleaner', 'коцка', 'Обменки']
 
     # Константы для удаления из строки
     EXCLUDED_EMOJIS = ['💎', '⌚', '👍', '🎧', '❗', '️', '🆕', '🔥', '🚀', '🍋', '🍎', '🖤', '📹', '🎼', '♻']
@@ -138,6 +140,53 @@ class MitinoParser(BaseParser, ABC):
         match = re.search(self.headline_manufacturer_pattern, line)
         result = match.group(1)
         self.headline_manufacturer = result
+
+    def standardize_model_name(self, model, memory) -> tuple[str, str]:
+        manufacturer_mapping = variables.MANUFACTURER_MAPPING
+        manufacturer = None
+        standardized_model = None
+        estimated_manufacturers = None
+
+        for key in manufacturer_mapping.keys():
+            if key.lower() in model.lower():
+                manufacturer = key
+                standardized_model = self.format_model_name(manufacturer, (re.sub(re.escape(manufacturer), '', model,
+                                                                                  flags=re.IGNORECASE).strip()),
+                                                            manufacturer_mapping)
+        if not manufacturer:
+            estimated_manufacturers = self.mapping_value_search(model, manufacturer_mapping)
+            if estimated_manufacturers:
+                manufacturer = self.determine_manufacturer(estimated_manufacturers, model, memory)
+                standardized_model = self.format_model_name(manufacturer, model, manufacturer_mapping)
+
+        return manufacturer if manufacturer else 'Unknown_manufacturer', standardized_model if standardized_model else f'Unknown_model_name:({model})'
+
+    def determine_manufacturer(self, manufacturers: dict, model: str, memory: str):
+        manufacturer = None
+        standardized_model_name = ''
+        print(f' memory = {memory}')
+        print(f' manufacturers = {manufacturers}')
+        if 'Apple' in manufacturers:
+            if memory and '/' not in memory:
+                for element in sorted(manufacturers['Apple'], key=len, reverse=True):
+                    if element.lower().replace(' ', '') in model.lower().replace(' ', ''):
+                        manufacturer = 'Apple'
+                        # standardized_model_name = element
+            elif not memory:
+                for element in sorted(manufacturers['Apple'], key=len, reverse=True):
+                    if element.lower().replace(' ', '') in model.lower().replace(' ', ''):
+                        manufacturer = 'Apple'
+            else:
+                # Удаляем Apple во всех остальных случаях
+                manufacturers.pop('Apple')
+
+        for manufacturer_name, model_list in manufacturers.items():
+            for model_name in model_list:
+                if len(model_name) > len(standardized_model_name):
+                    manufacturer = manufacturer_name
+                    standardized_model_name = model_name
+
+        return manufacturer
 
     def line_cleaner(self, line):
         pattern = r'\[.*?\].*?: '
@@ -364,11 +413,12 @@ class MitinoParser(BaseParser, ABC):
         # Замена на grey у некоторых моделей
         if any(item.lower() in cleaned_line.lower() for item in self.GREY_MODELS):
             if any(emoji in line for emoji in ['⚫']):
-                index = unique_colors.index('black')
-                if 'Watch 8 Ultra'.lower() in line.lower():
-                    unique_colors[index] = 'silver'
-                else:
-                    unique_colors[index] = 'grey'
+                if 'black' in unique_colors:
+                    index = unique_colors.index('black')
+                    if 'Watch 8 Ultra'.lower() in line.lower():
+                        unique_colors[index] = 'silver'
+                    else:
+                        unique_colors[index] = 'grey'
 
         if any(cleaned_line.startswith(item) for item in self.TEAL_MODELS):
             if '🟢' in line:
@@ -386,6 +436,23 @@ class MitinoParser(BaseParser, ABC):
                 if 'gold' in unique_colors:
                     index = unique_colors.index('gold')
                     unique_colors[index] = 'beige'
+
+        if 'fold8ultra' in cleaned_line.lower().replace(' ', ''):
+            if '⚫' in line:
+                if 'black' in unique_colors:
+                    index = unique_colors.index('black')
+                    unique_colors[index] = 'cream'
+            if '⚪' in line:
+                if 'white' in unique_colors:
+                    index = unique_colors.index('white')
+                    unique_colors[index] = 'cream'
+
+        if '90s Pro Max' in cleaned_line.lower().replace(' ', ''):
+            if '⚫' in line:
+                if 'black' in unique_colors:
+                    index = unique_colors.index('black')
+                    unique_colors[index] = 'grey'
+
 
 
         # Чуть-чуть замена названия для яндекс станций
