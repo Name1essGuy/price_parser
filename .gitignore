@@ -3,4 +3,7 @@ src/Parsed_Data/*
 .idea/*
 __pycache__/*
 src/Data/Dictionaries/New/*
+src/Parsers/__pycache__/*
 Результат.csv
+Debug/*
+Отсутствующие_позиции.csv

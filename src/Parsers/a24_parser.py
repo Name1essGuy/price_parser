@@ -1,3 +1,4 @@
+import re
 from abc import ABC
 from base_parser import BaseParser
 import variables
@@ -11,10 +12,15 @@ class A24Parser(BaseParser, ABC):
     COLOR = variables.COLORS
 
     # Константы для пропуска позиций
-    SKIP_PATTERNS = []
+    SKIP_PATTERNS = ['без блока', 'От 10шт', 'От 10 шт', 'SLIM']
 
     # Константы для удаления из строки
     EXCLUDED_LINES = []
+
+    SILVER_MODELS = ['HONOR 400 5G']
+
+    CHANGE_COLOR = {'HONOR 400 5G': {'grey': 'silver'},
+                    'SAMSUNG A08': {'blue': 'DarkBlue'}}
 
     def line_validation(self, line) -> bool:
 
@@ -27,9 +33,12 @@ class A24Parser(BaseParser, ABC):
         return True
 
     def line_cleaner(self, line) -> str:
-        return line
+        pattern = r'\[.*?\].*?: '
+        result = re.sub(pattern, '', line)
 
-    def remove_price(self, line: str) -> tuple[str, int]:
+        return result
+
+    def extract_price(self, line: str) -> tuple[str, int]:
         """
         Выделяет цену из строки и возвращает очищенную строку и цену.
 
@@ -62,27 +71,6 @@ class A24Parser(BaseParser, ABC):
         cleaned_line = line[:start].strip() + line[ruble_pos + 1:]
 
         return cleaned_line, price
-
-    def line_parser(self, line):
-        """Генератор комбинаций региона и цвета для позиции"""
-        # Сбор всех регионов позиции
-        line, flags = self.determine_regions(line, self.EMOJI_TO_COUNTRY)
-
-        # Выделение цвета/цветов позиции
-        line, color = self.determine_color(line, self.COLOR)
-
-        model_part, price_part = line.rsplit(' ', 1)
-        price_int = int(price_part.replace('₽', ''))
-        model = ' '.join(model_part.split()).strip()
-        model, memory = self.extract_memory(model)
-
-        if flags:
-            for flag in flags:
-                if not memory:
-                    memory = None
-                yield [model, memory, color, flag, price_int]
-        else:
-            yield [model, memory, color, flags, price_int]
 
 
 raw_data_path = '../Raw_Data/A24.txt'

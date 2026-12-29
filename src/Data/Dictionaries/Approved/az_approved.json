@@ -1,0 +1,737 @@
+﻿{
+  "REDMI A3 4/128 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi A3 4/128Gb blue"
+    ]
+  },
+  "REDMI A7 PRO 4/64 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb blue"
+    ]
+  },
+  "REDMI 17 8/256 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 8/256Gb black"
+    ]
+  },
+  "NOTE 15 6/128 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb black"
+    ]
+  },
+  "NOTE 15 6/128 PURPLE NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb violet"
+    ]
+  },
+  "NOTE 15 8/256 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb black"
+    ]
+  },
+  "NOTE 15 8/256 BLUE NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb blue"
+    ]
+  },
+  "NOTE 15 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb black"
+    ]
+  },
+  "NOTE 15 8/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb blue"
+    ]
+  },
+  "NOTE 15 PRO 8/256 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb black"
+    ]
+  },
+  "NOTE 15 PRO 12/512 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 12/512Gb black"
+    ]
+  },
+  "NOTE 15 PRO PLUS 5G 12/512 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 12/512Gb black"
+    ]
+  },
+  "NOTE 15 PRO PLUS 5G 12/512 BLUE NFC": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 12/512Gb blue"
+    ]
+  },
+  "NOTE 17 4/128 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 17 4/128Gb black"
+    ]
+  },
+  "NOTE 17 6/256 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb black"
+    ]
+  },
+  "NOTE 17 6/256 PURPLE NFC": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb violet"
+    ]
+  },
+  "NOTE 17 8/256 TEAL NFC": {
+    "parsed_name": [
+      "Xiaomi Note 17 8/256Gb Teal"
+    ]
+  },
+  "NOTE 17 PRO 5G 8/256 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb black"
+    ]
+  },
+  "XIAOMI 17T 5G 12/256 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb black"
+    ]
+  },
+  "XIAOMI 17T 5G 12/256 VIOLET NFC": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb violet"
+    ]
+  },
+  "XIAOMI 17T 5G 12/512 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb black"
+    ]
+  },
+  "XIAOMI 17T 5G 12/512 BLUE NFC": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb blue"
+    ]
+  },
+  "XIAOMI 17T 5G 12/512 VIOLET NFC": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb violet"
+    ]
+  },
+  "XIAOMI 17T PRO 5G 12/512 BLACK NFC": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "POCO C81 PRO 4/128 BLACK": {
+    "parsed_name": [
+      "Poco C81 Pro 4/128Gb black"
+    ]
+  },
+  "POCO C81 PRO 4/128 GOLD": {
+    "parsed_name": [
+      "Poco C81 Pro 4/128Gb gold"
+    ]
+  },
+  "POCO C81 PRO 4/256 BLACK": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb black"
+    ]
+  },
+  "POCO C81 PRO 4/256 GREEN": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb green"
+    ]
+  },
+  "POCO C81 PRO 4/256 GOLD": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb gold"
+    ]
+  },
+  "POCO C85 6/128 PURPLE": {
+    "parsed_name": [
+      "Poco C85 6/128Gb violet"
+    ]
+  },
+  "POCO C85 8/256 BLACK": {
+    "parsed_name": [
+      "Poco C85 8/256Gb black"
+    ]
+  },
+  "POCO F8 PRO 5G 12/256 BLUE NFC": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb blue"
+    ]
+  },
+  "SAMSUNG A07 4/64 BLACK": {
+    "parsed_name": [
+      "Samsung A07 4/64Gb black"
+    ]
+  },
+  "SAMSUNG A07 4/128 BLACK": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A07 4/128 GREEN": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb green"
+    ]
+  },
+  "SAMSUNG A07 4/128 VIOLET": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb violet"
+    ]
+  },
+  "SAMSUNG A16 8/256 BLACK NFC": {
+    "parsed_name": [
+      "Samsung A16 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A17 4/128 BLUE NFC": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb blue"
+    ]
+  },
+  "SAMSUNG A17 6/128 BLACK NFC": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb black"
+    ]
+  },
+  "SAMSUNG A17 6/128 BLUE NFC": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb blue"
+    ]
+  },
+  "SAMSUNG A17 6/128 GREY NFC": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb grey"
+    ]
+  },
+  "SAMSUNG A17 8/256 BLACK NFC": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A17 8/256 BLUE NFC": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb blue"
+    ]
+  },
+  "SAMSUNG A17 8/256 GREY NFC": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb grey"
+    ]
+  },
+  "SAMSUNG A37 5G 8/256 CHARCOAL NFC": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 8/256 LAVENDER NFC": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb violet"
+    ]
+  },
+  "SAMSUNG A37 5G 8/256 GRAYGREEN NFC": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb green"
+    ]
+  },
+  "HUAWEI PURA 70 ULTRA 16/512 BROWN NFC": {
+    "parsed_name": [
+      "Huawei Pura 70 Ultra 16/512Gb brown"
+    ]
+  },
+  "HUAWEI PURA 80 12/256 GOLD NFC": {
+    "parsed_name": [
+      "Huawei Pura 80 12/256Gb gold"
+    ]
+  },
+  "HUAWEI PURA 90S PRO 12/256 BLACK NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro 12/256Gb black"
+    ]
+  },
+  "HUAWEI PURA 90S PRO 12/256 PINK GREEN NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro 12/256Gb green"
+    ]
+  },
+  "HUAWEI PURA 90S PRO 12/256 ORANGE NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro 12/256Gb orange"
+    ]
+  },
+  "HUAWEI PURA 90S PRO 12/512 BLACK NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro 12/512Gb black"
+    ]
+  },
+  "HUAWEI PURA 90S PRO 12/512 PINK GREEN NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro 12/512Gb green"
+    ]
+  },
+  "HUAWEI PURA 90S PRO 12/512 ORANGE NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro 12/512Gb orange"
+    ]
+  },
+  "HUAWEI PURA 90S PRO 12/512 WHITE NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro 12/512Gb white"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/256 GRAPHITE NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/256Gb grey"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/256 BEIGE VIOLET NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/256Gb violet"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/256 ORANGE BLUE NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/256Gb orange"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/256 PINK NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/256Gb pink"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/512 GRAPHITE NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/512Gb grey"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/512 BEIGE VIOLET NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/512Gb violet"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/512 ORANGE BLUE NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/512Gb orange"
+    ]
+  },
+  "HUAWEI PURA 90S PRO MAX 12/512 PINK NFC": {
+    "parsed_name": [
+      "Huawei Pura 90s Pro Max 12/512Gb pink"
+    ]
+  },
+  "HUAWEI NOVA 15 12/256 BLACK": {
+    "parsed_name": [
+      "Huawei Nova 15 12/256Gb black"
+    ]
+  },
+  "HUAWEI NOVA 15 12/256 GREEN": {
+    "parsed_name": [
+      "Huawei Nova 15 12/256Gb green"
+    ]
+  },
+  "HUAWEI NOVA 15 12/256 PURPLE": {
+    "parsed_name": [
+      "Huawei Nova 15 12/256Gb violet"
+    ]
+  },
+  "HUAWEI NOVA 15 12/512 BLACK": {
+    "parsed_name": [
+      "Huawei Nova 15 12/512Gb black"
+    ]
+  },
+  "HUAWEI NOVA 15 12/512 GREEN": {
+    "parsed_name": [
+      "Huawei Nova 15 12/512Gb green"
+    ]
+  },
+  "HUAWEI NOVA 15 12/512 WHITE": {
+    "parsed_name": [
+      "Huawei Nova 15 12/512Gb white"
+    ]
+  },
+  "HUAWEI NOVA Y74 8/128 BLACK": {
+    "parsed_name": [
+      "Huawei Nova Y74 8/128Gb black"
+    ]
+  },
+  "HUAWEI NOVA Y74 8/128 BLUE": {
+    "parsed_name": [
+      "Huawei Nova Y74 8/128Gb blue"
+    ]
+  },
+  "HUAWEI NOVA Y74 8/256 BLACK": {
+    "parsed_name": [
+      "Huawei Nova Y74 8/256Gb black"
+    ]
+  },
+  "HUAWEI NOVA Y74 8/256 BLUE": {
+    "parsed_name": [
+      "Huawei Nova Y74 8/256Gb blue"
+    ]
+  },
+  "HONOR 400 PRO 12/512 GREY": {
+    "parsed_name": [
+      "HONOR 400 Pro 12/512Gb grey"
+    ]
+  },
+  "HONOR 600 LITE 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb black"
+    ]
+  },
+  "HONOR 600 8/256 GOLD": {
+    "parsed_name": [
+      "HONOR 600 8/256Gb gold"
+    ]
+  },
+  "HONOR 600 12/256 BLACK": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb black"
+    ]
+  },
+  "HONOR 600 12/256 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb orange"
+    ]
+  },
+  "HONOR 600 PRO 12/512 BLACK": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb black"
+    ]
+  },
+  "HONOR 600 PRO 12/512 GOLD": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb gold"
+    ]
+  },
+  "HONOR X5D PLUS 4/128 BLACK": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/128Gb black"
+    ]
+  },
+  "HONOR X5D PLUS 4/256 BLACK": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/256Gb black"
+    ]
+  },
+  "HONOR X5D PLUS 4/256 BLUE": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/256Gb blue"
+    ]
+  },
+  "HONOR X5D PLUS 4/256 SILVER": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/256Gb silver"
+    ]
+  },
+  "HONOR X7D 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb black"
+    ]
+  },
+  "HONOR X7E 6/256 BLACK": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb black"
+    ]
+  },
+  "HONOR X7E 6/256 ORANGE": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb orange"
+    ]
+  },
+  "HONOR X9D 8/256 BEIGE NFC": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb gold"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 8/256 BLACK NFC": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb black"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 8/256 TITANIUM NFC": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb titanium"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 8/256 GREEN NFC": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb green"
+    ]
+  },
+  "TECNO POVA 7 5G 8/128 BLACK NFC": {
+    "parsed_name": [
+      "Tecno Pova 7 8/128Gb black"
+    ]
+  },
+  "TECNO SPARK GO 3 4/128 BLACK": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb black"
+    ]
+  },
+  "TECNO SPARK GO 3 4/128 BLUE": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb blue"
+    ]
+  },
+  "TECNO SPARK GO 3 4/128 GREY": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb grey"
+    ]
+  },
+  "REALME C100X 4/128 WHITE": {
+    "parsed_name": [
+      "Realme C100X 4/128Gb white"
+    ]
+  },
+  "REALME NOTE 60X 3/64 BLACK": {
+    "parsed_name": [
+      "Realme Note 60X 3/64Gb black"
+    ]
+  },
+  "REALME NOTE 60X 3/64 GREEN": {
+    "parsed_name": [
+      "Realme Note 60X 3/64Gb green"
+    ]
+  },
+  "INFINIX SMART 20 4/64 BLACK": {
+    "parsed_name": [
+      "Infinix Smart 20 4/64Gb black"
+    ]
+  },
+  "INFINIX SMART 20 4/128 BLACK": {
+    "parsed_name": [
+      "Infinix Smart 20 4/128Gb black"
+    ]
+  },
+  "HONOR EARBUDS X7 PRO WHITE": {
+    "parsed_name": [
+      "HONOR Earbuds X7 Pro white"
+    ]
+  },
+  "HUAWEI FREEBUDS SE 2 BLUE": {
+    "parsed_name": [
+      "Huawei FreeBuds SE 2 blue"
+    ]
+  },
+  "HUAWEI FREEBUDS 6i BLACK": {
+    "parsed_name": [
+      "Huawei FreeBuds 6i black"
+    ]
+  },
+  "HUAWEI FREEBUDS 6i PURPLE": {
+    "parsed_name": [
+      "Huawei FreeBuds 6i violet"
+    ]
+  },
+  "REDMI BUDS 4 ACTIVE BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 4 Active black"
+    ]
+  },
+  "REDMI BUDS 8 ACTIVE BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi Buds 8 Active black"
+    ]
+  },
+  "REDMI BUDS 8 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi 8 green"
+    ]
+  },
+  "SAMSUNG BUDS 3 FE BLACK": {
+    "parsed_name": [
+      "Samsung Buds 3 FE black"
+    ]
+  },
+  "SAMSUNG BUDS 3 FE GREY": {
+    "parsed_name": [
+      "Samsung Buds 3 FE grey"
+    ]
+  },
+  "SAMSUNG BUDS 4 BLACK": {
+    "parsed_name": [
+      "Samsung Buds 4 black"
+    ]
+  },
+  "TECNO BUDS 4 ANC BLACK": {
+    "parsed_name": [
+      "Tecno Buds 4 ANC black"
+    ]
+  },
+  "TECNO BUDS 4 ANC BLUE": {
+    "parsed_name": [
+      "Tecno Buds 4 ANC blue"
+    ]
+  },
+  "TECNO BUDS 4 ANC WHITE": {
+    "parsed_name": [
+      "Tecno Buds 4 ANC white"
+    ]
+  },
+  "HONOR CHOICE WATCH 2i BLACK": {
+    "parsed_name": [
+      "HONOR Choice Watch 2i black"
+    ]
+  },
+  "HONOR CHOICE WATCH 2i WHITE": {
+    "parsed_name": [
+      "HONOR Choice Watch 2i white"
+    ]
+  },
+  "HUAWEI BAND 11 B19 BLACK": {
+    "parsed_name": [
+      "Huawei Band 11 black"
+    ]
+  },
+  "HUAWEI BAND 11 B19 PURPLE": {
+    "parsed_name": [
+      "Huawei Band 11 violet"
+    ]
+  },
+  "HUAWEI BAND 11 B29 ALUMINIUM BLACK": {
+    "parsed_name": [
+      "Huawei Band 11 black"
+    ]
+  },
+  "HUAWEI BAND 11 B29 ALUMINIUM BEIGE": {
+    "parsed_name": [
+      "Huawei Band 11 beige"
+    ]
+  },
+  "HUAWEI BAND 11 B29 ALUMINIUM PURPLE": {
+    "parsed_name": [
+      "Huawei Band 11 violet"
+    ]
+  },
+  "HUAWEI WATCH FIT 4 BLACK": {
+    "parsed_name": [
+      "Huawei Watch Fit 4 black"
+    ]
+  },
+  "HUAWEI WATCH GT 5 PRO 46MM BLACK": {
+    "parsed_name": [
+      "Huawei Watch GT 5 Pro 46mm black"
+    ]
+  },
+  "HUAWEI WATCH GT 6 46MM BLACK": {
+    "parsed_name": [
+      "Huawei Watch GT 6 46mm black"
+    ]
+  },
+  "HUAWEI WATCH GT 6 46MM GREEN": {
+    "parsed_name": [
+      "Huawei Watch GT 6 46mm green"
+    ]
+  },
+  "HUAWEI WATCH GT 6 46MM GREY": {
+    "parsed_name": [
+      "Huawei Watch GT 6 46mm grey"
+    ]
+  },
+  "HUAWEI WATCH GT 6 PRO 46MM BROWN": {
+    "parsed_name": [
+      "Huawei Watch GT 6 Pro 46mm brown"
+    ]
+  },
+  "HUAWEI WATCH GT RUNNER 2 BLACK": {
+    "parsed_name": [
+      "Huawei Watch GT Runner 2 black"
+    ]
+  },
+  "HUAWEI WATCH GT RUNNER 2 BLUE": {
+    "parsed_name": [
+      "Huawei Watch GT Runner 2 blue"
+    ]
+  },
+  "HUAWEI WATCH GT RUNNER 2 ORANGE": {
+    "parsed_name": [
+      "Huawei Watch GT Runner 2 orange"
+    ]
+  },
+  "SAMSUNG WATCH 8 40MM GRAPHITE": {
+    "parsed_name": [
+      "Samsung Watch 8 40mm grey"
+    ]
+  },
+  "HUAWEI MATEPAD SE 11 6/128 WIFI GREY": {
+    "parsed_name": [
+      "Huawei MatePad SE 11” Wi-Fi 6/128Gb grey"
+    ]
+  },
+  "POCO PAD X1 8/512 GREY": {
+    "parsed_name": [
+      "Poco Pad X1 Wi-Fi 8/512Gb grey"
+    ]
+  },
+  "REDMI PAD 2 4/128 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb violet"
+    ]
+  },
+  "REDMI PAD 2 4/256 GREY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb grey"
+    ]
+  },
+  "REDMI PAD 2 4/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb green"
+    ]
+  },
+  "REDMI PAD 2 4/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb violet"
+    ]
+  },
+  "REDMI PAD 2 4G 4/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/256Gb green"
+    ]
+  },
+  "SAMSUNG A11 X130 8/128 WIFI GREY": {
+    "parsed_name": [
+      "Samsung Tab A11 Wi-Fi 8/128Gb grey"
+    ]
+  },
+  "TECNO MEGAPAD 11 SE 4G 4/128 GREY": {
+    "parsed_name": [
+      "Tecno MegaPad SE LTE 4/128Gb grey"
+    ]
+  },
+  "XIAOMI PAD 8 PRO 12/512 BLUE": {
+    "parsed_name": [
+      "Xiaomi Pad 8 Pro Wi-Fi 12/512Gb blue"
+    ]
+  },
+  "XIAOMI PAD 8 PRO 12/512 GREEN": {
+    "parsed_name": [
+      "Xiaomi Pad 8 Pro Wi-Fi 12/512Gb green"
+    ]
+  },
+  "ЯНДЕКС ЛАЙТ 2 БЕЗ ЧАСОВ ЗЕЛЁНАЯ": {
+    "parsed_name": [
+      "Яндекс Станция Лайт 2 Без Часов Зелёный"
+    ]
+  },
+  "ЯНДЕКС ЛАЙТ 2 БЕЗ ЧАСОВ СИНЯЯ": {
+    "parsed_name": [
+      "Яндекс Станция Лайт 2 Без Часов Синий"
+    ]
+  },
+  "ЯНДЕКС ЛАЙТ 2 БЕЗ ЧАСОВ ФИОЛЕТОВАЯ": {
+    "parsed_name": [
+      "Яндекс Станция Лайт 2 Без Часов Фиолетовый"
+    ]
+  },
+  "ЯНДЕКС МИДИ ЧЁРНАЯ": {
+    "parsed_name": [
+      "Яндекс Станция Миди Чёрный"
+    ]
+  },
+  "ЯНДЕКС МАКС БИРЮЗОВАЯ": {
+    "parsed_name": [
+      "Яндекс Станция Макс Бирюзовый"
+    ]
+  }
+}

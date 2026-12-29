@@ -1,114 +1,3022 @@
 ﻿{
-  "🇦🇪SAMSUNG A16 4/128 BLACK": "Samsung A16 4/128Gb black AE",
-  "🇦🇪SAMSUNG A16 4/128 GREEN": "Samsung A16 4/128Gb green AE",
-  "🇦🇪SAMSUNG A16 4/128 GREY": "Samsung A16 4/128Gb grey AE",
-  "🇦🇪SAMSUNG A17 4/128 BLUE": "Samsung A17 4/128Gb blue AE",
-  "🇦🇪SAMSUNG A17 6/128 BLACK": "Samsung A17 6/128Gb black AE",
-  "🇦🇪SAMSUNG A17 6/128 BLUE": "Samsung A17 6/128Gb blue AE",
-  "🇦🇪SAMSUNG A17 6/128 GREY": "Samsung A17 6/128Gb grey AE",
-  "🇦🇪SAMSUNG A17 8/256 GREY": "Samsung A17 8/256Gb grey AE",
-  "🇦🇪SAMSUNG A26 5G 8/256 BLACK": "Samsung A26 8/256Gb black AE",
-  "🇦🇪SAMSUNG A26 5G 8/256 PINK": "Samsung A26 8/256Gb pink AE",
-  "🇦🇪SAMSUNG A26 5G 8/256 WHITE": "Samsung A26 8/256Gb white AE",
-  "🇦🇪SAMSUNG A56 5G 8/128 GRAPHITE": "Samsung A56 8/128Gb graphite AE",
-  "🇦🇪SAMSUNG A56 5G 8/256 BLACK": "Samsung A56 8/256Gb black AE",
-  "🇦🇪SAMSUNG A57 5G 8/256 GREY": "Samsung A57 8/256Gb grey AE",
-  "🇦🇪SAMSUNG A57 5G 8/256 LILAC": "Samsung A57 8/256Gb violet AE",
-  "🇦🇪SAMSUNG A57 5G 8/256 NAVY": "Samsung A57 8/256Gb navy AE",
-  "🇦🇪SAMSUNG S25 FE 5G 8/256 ICYBLUE": "Samsung S25 FE 8/256Gb blue AE",
-  "🇦🇪SAMSUNG S25 FE 5G 8/256 JETBLACK": "Samsung S25 FE 8/256Gb JetBlack AE",
-  "🇦🇪SAMSUNG S25 FE 5G 8/256 NAVY": "Samsung S25 FE 8/256Gb navy AE",
-  "🇦🇪SAMSUNG S25 ULTRA 5G 12/512 JETBLACK": "Samsung S25 Ultra 12/512Gb JetBlack AE",
-  "🇦🇪SAMSUNG S25 ULTRA 5G 12/512 SILVERBLUE": "Samsung S25 Ultra 12/512Gb SilverBlue AE",
-  "🇦🇪SAMSUNG S26 ULTRA 5G 12/256 BLACK": "Samsung S26 Ultra 12/256Gb black AE",
-  "🇦🇪SAMSUNG S26 ULTRA 5G 12/512 BLACK": "Samsung S26 Ultra 12/512Gb black AE",
-  "🇦🇪SAMSUNG S26 ULTRA 5G 12/512 BLUE": "Samsung S26 Ultra 12/512Gb blue AE",
-  "🇪🇺HONOR 400 5G 12/256 BLACK": "HONOR 400 12/256Gb black EU",
-  "🇪🇺HONOR 400 5G 12/256 GOLD": "HONOR 400 12/256Gb gold EU",
-  "🇪🇺HONOR 400 5G 12/256 GREY": "HONOR 400 12/256Gb grey EU",
-  "🇪🇺HONOR 400 5G 12/512 BLACK": "HONOR 400 12/512Gb black EU",
-  "🇪🇺HONOR 400 5G 12/512 GOLD": "HONOR 400 12/512Gb gold EU",
-  "🇪🇺HONOR 400 5G 12/512 GREY": "HONOR 400 12/512Gb grey EU",
-  "🇪🇺HONOR 400 LITE 5G 8/256 GREEN": "HONOR 400 Lite 8/256Gb green EU",
-  "🇪🇺HONOR 400 LITE 5G 8/256 GREY": "HONOR 400 Lite 8/256Gb grey EU",
-  "🇪🇺HONOR X8D 8/256 BLACK": "HONOR X8D 8/256Gb black EU",
-  "🇪🇺HONOR X8D 8/256 BLUE": "HONOR X8D 8/256Gb blue EU",
-  "🇪🇺POCO X7 PRO 5G 12/512 BLACK": "Poco X7 Pro 12/512Gb black EU",
-  "🇪🇺POCO X7 PRO 5G 12/512 GREEN": "Poco X7 Pro 12/512Gb green EU",
-  "🇪🇺POCO X8 PRO MAX 5G 12/255 BLACK": "Poco X8 Pro Max 12/255Gb black EU",
-  "🇪🇺POCO X8 PRO MAX 5G 12/256 BLUE": "Poco X8 Pro Max 12/256Gb blue EU",
-  "🇪🇺REDMI NOTE 15 PRO 5G 8/256": "Xiaomi Redmi Note 15 Pro 5G 8/256Gb EU",
-  "🇪🇺REDMI NOTE 15 PRO 8/256 BLACK": "Xiaomi Redmi Note 15 Pro 8/256Gb black EU",
-  "🇪🇺REDMI NOTR 15 PRO 5G 8/256": "Xiaomi Redmi Note 15 Pro 5G 8/256Gb EU",
-  "🇪🇺SAMSUNG М17 5G 4/128 BLACK": "Samsung M17 4/128Gb black EU",
-  "🇮🇩SAMSUNG A57 5G 8/256 BLUE": "Samsung A57 8/256Gb blue ID",
-  "🇮🇩SAMSUNG A57 5G 8/256 GREY": "Samsung A57 8/256Gb grey ID",
-  "🇮🇩SAMSUNG A57 5G 8/256 LILAC": "Samsung A57 8/256Gb violet ID",
-  "🇮🇩SAMSUNG A57 5G 8/256 NAVY": "Samsung A57 8/256Gb navy ID",
-  "🇲🇾SAMSUNG A17 8/256 BLACK": "Samsung A17 8/256Gb black MY",
-  "🇲🇾SAMSUNG A17 8/256 BLUE": "Samsung A17 8/256Gb blue MY",
-  "🇲🇾SAMSUNG A17 8/256 GREY": "Samsung A17 8/256Gb grey MY",
-  "🇲🇾SAMSUNG A36 5G 12/256 BLACK": "Samsung A36 12/256Gb black MY",
-  "🇲🇾SAMSUNG A36 5G 12/256 WHITE": "Samsung A36 12/256Gb white MY",
-  "🇲🇾SANSUNG A36 5G 12/256 LIME": "Samsung A36 12/256Gb green MY",
-  "🇷🇺HONOR 400 5G 12/256 BLACK": "HONOR 400 12/256Gb black RU",
-  "🇷🇺HONOR 400 PRO 5G 12/256 GREY": "HONOR 400 Pro 12/256Gb grey RU",
-  "🇷🇺HONOR X6C 6/256 BLACK": "HONOR X6C 6/256Gb black RU",
-  "🇷🇺HONOR X7D 8/128 BLACK": "HONOR X7D 8/128Gb black RU",
-  "🇷🇺HONOR X7D 8/128 GOLD": "HONOR X7D 8/128Gb gold RU",
-  "🇷🇺HONOR X7D 8/128 GREY": "HONOR X7D 8/128Gb grey RU",
-  "🇷🇺HONOR X9D 5G 12/256 BLACK": "HONOR X9D 12/256Gb black RU",
-  "🇷🇺HONOR X9D 5G 12/256 BROWN": "HONOR X9D 12/256Gb brown RU",
-  "🇷🇺HONOR X9D 5G 8/255 BROWN": "HONOR X9D 8/255Gb brown RU",
-  "🇷🇺HONOR X9D 5G 8/256 GOLD": "HONOR X9D 8/256Gb gold RU",
-  "🇷🇺INFINIX GT 30 8/256 BLACK": "Infinix GT30 8/256Gb black RU",
-  "🇷🇺INFINIX GT 30 8/256 BLUE": "Infinix GT30 8/256Gb blue RU",
-  "🇷🇺INFINIX GT 30 8/256 GREEN": "Infinix GT30 8/256Gb green RU",
-  "🇷🇺INFINIX GT 30 PRO 8/256 BLACK": "Infinix GT30 Pro 8/256Gb black RU",
-  "🇷🇺INFINIX HOT 60 PRO PLUS 8/256 BLACK": "Infinix Hot 60 Pro Plus 8/256Gb black RU",
-  "🇷🇺INFINIX NOTE 60 PRO 8/256 BLUE": "Infinix Note 60 Pro 8/256Gb blue RU",
-  "🇷🇺INFINIX NOTE 60 PRO 8/256 TITANIUM": "Infinix Note 60 Pro 8/256Gb titanium RU",
-  "🇷🇺INFINIX SMART 10 4/128 BLACK": "Infinix Smart 10 4/128Gb black RU",
-  "🇷🇺INFINIX SMART 10 4/128 SILVER": "Infinix Smart 10 4/128Gb silver RU",
-  "🇷🇺INFINX GT 30 PRO 12/256 WHITE": "Infinix GT30 Pro 12/256Gb white RU",
-  "🇷🇺INFINX HOT 60 PRO PLUS 8/256 SILVER": "Infinix Hot 60 Pro Plus 8/256Gb silver RU",
-  "🇷🇺POCO PAD M1 8/256 GREY": "Poco Pad M1 8/256Gb grey RU",
-  "🇷🇺REALME C71 8/256 GREEN": "Realme C71 8/256Gb green RU",
-  "🇷🇺REALME C71 8/256 WHITE": "Realme C71 8/256Gb white RU",
-  "🇷🇺REALME P3 LITE 4/128 GREEN": "Realme P3 Lite 4/128Gb green RU",
-  "🇷🇺REDMI A3 PRO 4/128 BLACK": "Xiaomi Redmi A3 Pro 4/128Gb black RU",
-  "🇷🇺REDMI A3 PRO 4/128 BLUE": "Xiaomi Redmi A3 Pro 4/128Gb blue RU",
-  "🇷🇺REDMI A5 4/128 GREEN": "Xiaomi Redmi A5 4/128Gb green RU",
-  "🇷🇺REDMI NOTE 15 6/128 BLACK": "Xiaomi Redmi Note 15 6/128Gb black RU",
-  "🇷🇺REDMI NOTE 15 6/128 BLUE": "Xiaomi Redmi Note 15 6/128Gb blue RU",
-  "🇷🇺REDMI NOTE 15 6/128 PURPLE": "Xiaomi Redmi Note 15 6/128Gb violet RU",
-  "🇷🇺REDMI NOTE 15 8/128 BLACK": "Xiaomi Redmi Note 15 8/128Gb black RU",
-  "🇷🇺REDMI NOTE 15 8/128 BLUE": "Xiaomi Redmi Note 15 8/128Gb blue RU",
-  "🇷🇺REDMI NOTE 15 8/128 PURPLE": "Xiaomi Redmi Note 15 8/128Gb violet RU",
-  "🇷🇺REDMI NOTE 15 8/256 BLUE": "Xiaomi Redmi Note 15 8/256Gb blue RU",
-  "🇷🇺REDMI NOTE 15 8/256 PURPLE": "Xiaomi Redmi Note 15 8/256Gb violet RU",
-  "🇷🇺REDMI NOTE 15 PRO 12/256 BLACK": "Xiaomi Redmi Note 15 Pro 12/256Gb black RU",
-  "🇷🇺REDMI NOTE 15 PRO 12/256 TITANIUM": "Xiaomi Redmi Note 15 Pro 12/256Gb titanium RU",
-  "🇷🇺REDMI NOTE 15 PRO 12/512 BLACK": "Xiaomi Redmi Note 15 Pro 12/512Gb black RU",
-  "🇷🇺REDMI NOTE 15 PRO 8/255 TITANIUM": "Xiaomi Redmi Note 15 Pro 8/255Gb titanium RU",
-  "🇷🇺REDMI NOTE 15 PRO 8/256 BLACK": "Xiaomi Redmi Note 15 Pro 8/256Gb black RU",
-  "🇷🇺REDMI NOTE 15 PRO PLUS 5G 12/512 BLACK": "Xiaomi Redmi Note 15 Pro Plus 5G 12/512Gb black RU",
-  "🇷🇺REDMI NOTE 15 PRO PLUS 5G 12/512 BLUE": "Xiaomi Redmi Note 15 Pro Plus 5G 12/512Gb blue RU",
-  "🇷🇺REDMI NOTE 15 PRO PLUS 5G 8/256 BLACK": "Xiaomi Redmi Note 15 Pro Plus 5G 8/256Gb black RU",
-  "🇷🇺REDMI NOTE 15 PRO PLUS 5G 8/256 BLUE": "Xiaomi Redmi Note 15 Pro Plus 5G 8/256Gb blue RU",
-  "🇷🇺REDMI NOTE 15 PRO PLUS 5G 8/256 BROWN": "Xiaomi Redmi Note 15 Pro Plus 5G 8/256Gb brown RU",
-  "🇷🇺SAMSUNG A07 4/128 GREEN": "Samsung A07 4/128Gb green RU",
-  "🇷🇺SAMSUNG A17 4/128 BLACK": "Samsung A17 4/128Gb black RU",
-  "🇷🇺TECNO CAMON 40 12/256 TITANIUM": "Tecno Camon 40 12/256Gb titanium RU",
-  "🇷🇺TECNO CAMON 40 PRO 5G 8/256 BLACK": "Tecno Camon 40 Pro 5G 8/256Gb black RU",
-  "🇷🇺TECNO CAMON 40 PRO 5G 8/256 GREEN": "Tecno Camon 40 Pro 5G 8/256Gb green RU",
-  "🇷🇺TECNO CAMON 40 PRO 5G 8/256 TITANIUM": "Tecno Camon 40 Pro 5G 8/256Gb titanium RU",
-  "🇷🇺TECNO CAMON 50 12/256 GREEN": "Tecno Camon 50 12/256Gb green RU",
-  "🇷🇺TECNO CAMON 50 12/256 TITANIUM": "Tecno Camon 50 12/256Gb titanium RU",
-  "🇷🇺TECNO CAMON 50 8/256 GREEN": "Tecno Camon 50 8/256Gb green RU",
-  "🇷🇺TECNO SPARK 40C 4/128 BLACK": "Tecno Spark 40C 4/128Gb black RU",
-  "🇷🇺TECNO SPARK GO3 4/128 PURPLE": "Tecno Spark GO 3 4/128Gb violet RU",
-  "🇷🇺TECNO SPARK GO3 4/64 BLACK": "Tecno Spark GO 3 4/64Gb black RU",
-  "🇷🇺TECNO SPARK GO3 4/64 BLUE": "Tecno Spark GO 3 4/64Gb blue RU",
-  "🇷🇺TECNO SPARK GO3 4/64 GREY": "Tecno Spark GO 3 4/64Gb grey RU"
+  "SAMSUNG M17 4/128 BLACK": {
+    "parsed_name": [
+      "Samsung M17 4/128Gb black"
+    ]
+  },
+  "SAMSUNG M17 4/128 SILVER": {
+    "parsed_name": [
+      "Samsung M17 4/128Gb silver"
+    ]
+  },
+  "SAMSUNG A07 4/128 BLACK": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A07 6/128 BLACK": {
+    "parsed_name": [
+      "Samsung A07 6/128Gb black"
+    ]
+  },
+  "SAMSUNG A07 6/128 GREEN": {
+    "parsed_name": [
+      "Samsung A07 6/128Gb green"
+    ]
+  },
+  "SAMSUNG A17 6/128 BLACK": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb black"
+    ]
+  },
+  "SAMSUNG A17 6/128 BLUE": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb blue"
+    ]
+  },
+  "SAMSUNG A17 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A17 8/256 GRAY": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb grey"
+    ]
+  },
+  "SAMSUNG A17 8/256 BLUE": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb blue"
+    ]
+  },
+  "SAMSUNG A26 5G 8/256 PINK": {
+    "parsed_name": [
+      "Samsung A26 8/256Gb pink"
+    ]
+  },
+  "SAMSUNG A36 5G 8/128 BLACK": {
+    "parsed_name": [
+      "Samsung A36 8/128Gb black"
+    ]
+  },
+  "SAMSUNG A36 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung A36 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A36 5G 8/256 LAVANDER": {
+    "parsed_name": [
+      "Samsung A36 8/256Gb violet"
+    ]
+  },
+  "SAMSUNG A36 5G 8/256 LIME": {
+    "parsed_name": [
+      "Samsung A36 8/256Gb green"
+    ]
+  },
+  "SAMSUNG A36 5G 12/256 LIME": {
+    "parsed_name": [
+      "Samsung A36 12/256Gb green"
+    ]
+  },
+  "SAMSUNG M56 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung M56 8/256Gb grey"
+    ]
+  },
+  "SAMSUNG A56 5G 8/256 OLIVE": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb green"
+    ]
+  },
+  "SAMSUNG A56 5G 12/256 GRAPHITE": {
+    "parsed_name": [
+      "Samsung A56 12/256Gb grey"
+    ]
+  },
+  "SAMSUNG A56 5G 12/256 LIGHTGRAY": {
+    "parsed_name": [
+      "Samsung A56 12/256Gb LightGray"
+    ]
+  },
+  "SAMSUNG A37 5G 8/256 CHARCOAL": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 8/256 LAVANDER": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb violet"
+    ]
+  },
+  "SAMSUNG A37 5G 8/256 WHITE": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb white"
+    ]
+  },
+  "SAMSUNG A37 5G 12/256 CHARCOAL": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 12/256 GRAYGREEN": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb green"
+    ]
+  },
+  "SAMSUNG A57 5G 8/256 NAVY": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb navy"
+    ]
+  },
+  "SAMSUNG A57 5G 8/256 GRAY": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb grey"
+    ]
+  },
+  "SAMSUNG A57 5G 8/256 BLUE": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb blue"
+    ]
+  },
+  "SAMSUNG A57 5G 8/256 LILAC": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb violet"
+    ]
+  },
+  "SAMSUNG A57 5G 12/512 NAVY": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb navy"
+    ]
+  },
+  "SAMSUNG A57 5G 12/512 GRAY": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb grey"
+    ]
+  },
+  "SAMSUNG A57 5G 12/512 BLUE": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb blue"
+    ]
+  },
+  "SAMSUNG S26 5G 12/256 BLACK": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb black"
+    ]
+  },
+  "SAMSUNG S26 5G 12/256 VIOLET": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb violet"
+    ]
+  },
+  "SAMSUNG S25 ULTRA 5G 12/256 BLACK": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb black"
+    ]
+  },
+  "SAMSUNG S26 ULTRA 5G 12/256 BLACK": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb black"
+    ]
+  },
+  "SAMSUNG S26 ULTRA 5G 12/256 WHITE": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb white"
+    ]
+  },
+  "SANSUNG S26 ULTRA 5G 12/256 VIOLET": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb violet"
+    ]
+  },
+  "SAMSUNG S26 ULTRA 5G 12/256 BLUE": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb blue"
+    ]
+  },
+  "SAMSUNG S26 ULTRA 5G 12/512 BLACK": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb black"
+    ]
+  },
+  "SAMSUNG S26 ULTRA 5G 12/512 VIOLET": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/512Gb violet"
+    ]
+  },
+  "REDMI A5 4/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi A5 4/128Gb black"
+    ]
+  },
+  "POCO X7 PRO 5G 12/512 BLACK": {
+    "parsed_name": [
+      "Poco X7 Pro 12/512Gb black"
+    ]
+  },
+  "POCO X8 PRO 8/256 BLACK": {
+    "parsed_name": [
+      "Poco X8 Pro 8/256Gb black"
+    ]
+  },
+  "POCO X8 PRO 12/512 GREEN": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb green"
+    ]
+  },
+  "POCO X8 PRO MAX 12/256 BLACK": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/256Gb black"
+    ]
+  },
+  "POCO X8 PRO MAX 12/256 BLUE": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/256Gb blue"
+    ]
+  },
+  "POCO X8 PRO MAX 12/512 BLACK": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb black"
+    ]
+  },
+  "POCO X8 PRO MAX 12/512 BLUE": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb blue"
+    ]
+  },
+  "POCO X8 PRO MAX 12/512 ORANGE": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb orange"
+    ]
+  },
+  "HONOR X7D 8/256 GOLD": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb gold"
+    ]
+  },
+  "HONOR X8D 8/128 BLACK": {
+    "parsed_name": [
+      "HONOR X8D 8/128Gb black"
+    ]
+  },
+  "HONOR X8D 8/128 GRAY": {
+    "parsed_name": [
+      "HONOR X8D 8/128Gb grey"
+    ]
+  },
+  "HONOR X8D 8/128 BLUE": {
+    "parsed_name": [
+      "HONOR X8D 8/128Gb blue"
+    ]
+  },
+  "HONOR X8D 8/256 GRAY": {
+    "parsed_name": [
+      "HONOR X8D 8/256Gb grey"
+    ]
+  },
+  "HONOR X8D 8/256 BLUE": {
+    "parsed_name": [
+      "HONOR X8D 8/256Gb blue"
+    ]
+  },
+  "HONOR X8D 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR X8D 8/256Gb black"
+    ]
+  },
+  "HONOR 400 LITE 5G 8/256 GRAY": {
+    "parsed_name": [
+      "HONOR 400 Lite 8/256Gb grey"
+    ]
+  },
+  "HONOR 400 5G 8/256 GRAY": {
+    "parsed_name": [
+      "HONOR 400 8/256Gb silver"
+    ]
+  },
+  "HONOR 400 5G 12/256 BLACK": {
+    "parsed_name": [
+      "HONOR 400 12/256Gb black"
+    ]
+  },
+  "HONOR 400 5G 12/256 GRAY": {
+    "parsed_name": [
+      "HONOR 400 12/256Gb silver"
+    ]
+  },
+  "HONOR 400 5G 12/256 GOLD": {
+    "parsed_name": [
+      "HONOR 400 12/256Gb gold"
+    ]
+  },
+  "HONOR 600 LITE 5G 8/256 GRAY": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb grey"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb black"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 8/256 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb titanium"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 8/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb green"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 12/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/256Gb black"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 12/256 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/256Gb titanium"
+    ]
+  },
+  "INFINIX NOTE 60 8/256 BLACK": {
+    "parsed_name": [
+      "Infinix Note 60 8/256Gb black"
+    ]
+  },
+  "INFINIX NOTE 60 8/256 BLUE": {
+    "parsed_name": [
+      "Infinix Note 60 8/256Gb blue"
+    ]
+  },
+  "INFINIX NOTE 50 PRO 12/256 RACING EDITION": {
+    "parsed_name": [
+      "Infinix Note 50 Pro 12/256Gb grey"
+    ]
+  },
+  "INFINIX GT 30 PRO 12/256 BLACK": {
+    "parsed_name": [
+      "Infinix GT30 Pro 12/256Gb black"
+    ]
+  },
+  "INOI A54 4/256 VIOLET": {
+    "parsed_name": [
+      "Inoi A54 4/256Gb violet"
+    ]
+  },
+  "SAMSUNG A17 4/128 GRAY": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb grey"
+    ]
+  },
+  "TECNO CAMON 50 12/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb black"
+    ]
+  },
+  "TECNO CAMON 50 12/256 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb titanium"
+    ]
+  },
+  "TECNO CAMON 50 12/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb green"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 12/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/256Gb green"
+    ]
+  },
+  "SAMSUNG A57 5G 12/256 NAVY": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb navy"
+    ]
+  },
+  "SAMSUNG A57 5G 12/256 LILAC": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb violet"
+    ]
+  },
+  "SANSUNG A57 5G 12/256 BLUE": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb blue"
+    ]
+  },
+  "SAMSUNG A57 5G 12/256 GRAY": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb grey"
+    ]
+  },
+  "REDMI A7 PRO 4/64 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb black"
+    ]
+  },
+  "TECNO CAMON 50 8/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb black"
+    ]
+  },
+  "TECNO CAMON 50 8/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb green"
+    ]
+  },
+  "SAMSUNG A17 4/128 BLACK": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 8/256 GRAYGREEN": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb green"
+    ]
+  },
+  "POCO X8 PRO 8/512 GREEN": {
+    "parsed_name": [
+      "Poco X8 Pro 8/512Gb green"
+    ]
+  },
+  "POCO X8 PRO MAX 12/512 WHITE": {
+    "parsed_name": [
+      "Poco X8 Pro Max 12/512Gb white"
+    ]
+  },
+  "HONOR X9D 5G 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb black"
+    ]
+  },
+  "HONOR X9D 5G 8/256 GREEN": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb green"
+    ]
+  },
+  "HONOR X9D 5G 12/255 GOLD": {
+    "parsed_name": [
+      "HONOR X9D 12/255Gb gold"
+    ]
+  },
+  "HONOR 400 LITE 5G 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR 400 Lite 8/256Gb black"
+    ]
+  },
+  "TECNO SPARK 50 4/128 BLACK": {
+    "parsed_name": [
+      "Tecno Spark 50 4/128Gb black"
+    ]
+  },
+  "TECNO SPARK 50 8/128 BLACK": {
+    "parsed_name": [
+      "Tecno Spark 50 8/128Gb black"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 8/256": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 8/256Gb"
+    ]
+  },
+  "INFINIX NOTE 60 PRO 8/256 TITANIUM": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 8/256Gb titanium"
+    ]
+  },
+  "REALME NOTE 60X 3/64 GREEN": {
+    "parsed_name": [
+      "Realme Note 60X 3/64Gb green"
+    ]
+  },
+  "REALME NOTE 80 4/64 BLACK": {
+    "parsed_name": [
+      "Realme Note 80 4/64Gb black"
+    ]
+  },
+  "REALME NOTE 80 4/64 BLUE": {
+    "parsed_name": [
+      "Realme Note 80 4/64Gb blue"
+    ]
+  },
+  "SAMSUNG A17 6/128 GRAY": {
+    "parsed_name": [
+      "Samsung A17 6/128Gb grey"
+    ]
+  },
+  "SANSUNG A37 5G 12/256 GRAYGREEN": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb green"
+    ]
+  },
+  "SAMSUBG A57 5G 8/256 NAVY": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb navy"
+    ]
+  },
+  "SMASUNG A57 5G 12/256 BLUE": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb blue"
+    ]
+  },
+  "INFINX NOTE 60 PRO 8/256 TITANIUM": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 8/256Gb titanium"
+    ]
+  },
+  "SAMSUNG A07 4/64 BLACK": {
+    "parsed_name": [
+      "Samsung A07 4/64Gb black"
+    ]
+  },
+  "HONOR X9D 5G 12/256 BLACK": {
+    "parsed_name": [
+      "HONOR X9D 12/256Gb black"
+    ]
+  },
+  "HONOR X9D 5G 12/256 BROWN": {
+    "parsed_name": [
+      "HONOR X9D 12/256Gb brown"
+    ]
+  },
+  "HONOR X9D 5G 12/256 GOLD": {
+    "parsed_name": [
+      "HONOR X9D 12/256Gb gold"
+    ]
+  },
+  "REALME C85 6/128 PURPLE": {
+    "parsed_name": [
+      "Realme C85 6/128Gb violet"
+    ]
+  },
+  "REALME C85 6/128 GREEN": {
+    "parsed_name": [
+      "Realme C85 6/128Gb green"
+    ]
+  },
+  "REALME C85 8/256 BLACK": {
+    "parsed_name": [
+      "Realme C85 8/256Gb black"
+    ]
+  },
+  "REALME C85 8/256 GREEN": {
+    "parsed_name": [
+      "Realme C85 8/256Gb green"
+    ]
+  },
+  "REALME C85 8/256 PURPLE": {
+    "parsed_name": [
+      "Realme C85 8/256Gb violet"
+    ]
+  },
+  "REALME C85 PRO 6/128 GREEN": {
+    "parsed_name": [
+      "Realme C85 Pro 6/128Gb green"
+    ]
+  },
+  "REALME C85 PRO 6/128 PURPLE": {
+    "parsed_name": [
+      "Realme C85 Pro 6/128Gb violet"
+    ]
+  },
+  "REALME C85 PRO 8/256 GREEN": {
+    "parsed_name": [
+      "Realme C85 Pro 8/256Gb green"
+    ]
+  },
+  "REALME C85 PRO 8/256 PURPLE": {
+    "parsed_name": [
+      "Realme C85 Pro 8/256Gb violet"
+    ]
+  },
+  "SAMSUNG A17 4/128 BLUE": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb blue"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 BLACK": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 WHITE": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb white"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 GREEN": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb green"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 LAVANDER": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb violet"
+    ]
+  },
+  "SAMSUNG S25 ULTRA 5G 12/256 GRAY": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb grey"
+    ]
+  },
+  "REDMI NOTE 15 6/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb black"
+    ]
+  },
+  "REDMI NOTE 15 6/128 BLUE": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb blue"
+    ]
+  },
+  "REDMI NOTE 15 8/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/128Gb black"
+    ]
+  },
+  "REDMI NOTE 15 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb black"
+    ]
+  },
+  "REDMI NOTE 15 8/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb blue"
+    ]
+  },
+  "POCO X8 PRO 8/256 GREEN": {
+    "parsed_name": [
+      "Poco X8 Pro 8/256Gb green"
+    ]
+  },
+  "HONOR X7D 8/128 BLACK": {
+    "parsed_name": [
+      "HONOR X7D 8/128Gb black"
+    ]
+  },
+  "HONOR X7D 8/128 GOLD": {
+    "parsed_name": [
+      "HONOR X7D 8/128Gb gold"
+    ]
+  },
+  "HONOR X7D 8/128 GRAY": {
+    "parsed_name": [
+      "HONOR X7D 8/128Gb silver"
+    ]
+  },
+  "TECNO SPARK 50 4/128 BLUE": {
+    "parsed_name": [
+      "Tecno Spark 50 4/128Gb blue"
+    ]
+  },
+  "TECNO SPARK 50 6/128 BLUE": {
+    "parsed_name": [
+      "Tecno Spark 50 6/128Gb blue"
+    ]
+  },
+  "INFINIX SMART 20 4/64 BLACK": {
+    "parsed_name": [
+      "Infinix Smart 20 4/64Gb black"
+    ]
+  },
+  "INFINIX SMART 20 4/64 TITANIUM": {
+    "parsed_name": [
+      "Infinix Smart 20 4/64Gb titanium"
+    ]
+  },
+  "INFINIX SMART 20 4/64 BLUE": {
+    "parsed_name": [
+      "Infinix Smart 20 4/64Gb blue"
+    ]
+  },
+  "REALME P3 LITE 4/128 WHITE": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb white"
+    ]
+  },
+  "REALME P3 LITE 4/128 GREEN": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb green"
+    ]
+  },
+  "SAMSUNG A57 5G 8/128 NAVY": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb navy"
+    ]
+  },
+  "SAMSUNG A57 5G 8/128 GRAY": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb grey"
+    ]
+  },
+  "SAMSUNG A57 5G 8/128 BLUE": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb blue"
+    ]
+  },
+  "SAMSUNG A57 5G 8/128 LILAC": {
+    "parsed_name": [
+      "Samsung A57 8/128Gb violet"
+    ]
+  },
+  "SAMSUNG A57 5G 12/256 BLUE": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb blue"
+    ]
+  },
+  "REDMI A3 4/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi A3 4/128Gb black"
+    ]
+  },
+  "REDMI A3 4/128 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi A3 4/128Gb blue"
+    ]
+  },
+  "TECNO CAMON 40 PRO 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 40 Pro 5G 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 CHARCOAL": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 LAVENDER": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb violet"
+    ]
+  },
+  "XIAOMI 17T 5G 12/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb black"
+    ]
+  },
+  "XIAOMI 17T 5G 12/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb blue"
+    ]
+  },
+  "XIAOMI 17T 5G PRO 12/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17 Pro 12/256Gb black"
+    ]
+  },
+  "XIAOMI 17T 5G PRO 12/256 VIOLET": {
+    "parsed_name": [
+      "Xiaomi Mi 17 Pro 12/256Gb violet"
+    ]
+  },
+  "XIAOMI 17T PRO 5G 12/512 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "XIAOMI 17T PRO 5G 12/1TB BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB black"
+    ]
+  },
+  "HONOR X9D 5G 12/256 GREEN": {
+    "parsed_name": [
+      "HONOR X9D 12/256Gb green"
+    ]
+  },
+  "REALME C85 8/256 BLUE": {
+    "parsed_name": [
+      "Realme C85 8/256Gb blue"
+    ]
+  },
+  "SAMSUNG A56 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb black"
+    ]
+  },
+  "SAMSUNG S25 FE 5G 8/256 NAVY": {
+    "parsed_name": [
+      "Samsung S25 FE 8/256Gb navy"
+    ]
+  },
+  "REALME NOTE 60X 3/64 BLACK": {
+    "parsed_name": [
+      "Realme Note 60X 3/64Gb black"
+    ]
+  },
+  "SAMSUNG A17 8/256 GREY": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb grey"
+    ]
+  },
+  "HONOR X7E 6/256 BLACK -": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb black"
+    ]
+  },
+  "HONOR X7E 6/256 BLUE -": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb blue"
+    ]
+  },
+  "HONOR X7E 6/256 ORANGE -": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb orange"
+    ]
+  },
+  "TECNO SPARK GO3 4/128 BLACK": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb black"
+    ]
+  },
+  "INFINIX NOTE  EDGE 5G 8/256  BLACK": {
+    "parsed_name": [
+      "Infinix Note Edge 8/256Gb black"
+    ]
+  },
+  "TECNO CAMON 40 12/256 White": {
+    "parsed_name": [
+      "Tecno Camon 40 12/256Gb white"
+    ]
+  },
+  "TECNO CAMON 40 8/256 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 40 8/256Gb titanium"
+    ]
+  },
+  "TECNO CAMON 40 8/256 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 40 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A16 4/128GB  GRAY": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb grey"
+    ]
+  },
+  "SAMSUNG A16 4/128GB GREEN": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb green"
+    ]
+  },
+  "SAMSUNG A16 4/128GB BLACK": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb black"
+    ]
+  },
+  "SAMSUNG S25 ULTRA 5G 12/256 BLUE": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb blue"
+    ]
+  },
+  "SAMSUNG S26 ULTRA 5G 12/256 VIOLET": {
+    "parsed_name": [
+      "Samsung S26 Ultra 12/256Gb violet"
+    ]
+  },
+  "POCO F8 PRO 12/256 BLACK": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb black"
+    ]
+  },
+  "POCO F8 PRO 12/256 SILVER": {
+    "parsed_name": [
+      "Poco F8 Pro 12/256Gb silver"
+    ]
+  },
+  "HONOR X7E 6/256 BLACK": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb black"
+    ]
+  },
+  "HONOR X7E 6/256 BLUE": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb blue"
+    ]
+  },
+  "HONOR X7E 6/256 ORANGE": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb orange"
+    ]
+  },
+  "INFINX SMART 10 3/64 BLACK": {
+    "parsed_name": [
+      "Infinix Smart 10 3/64Gb black"
+    ]
+  },
+  "INFINIX SMART 10 3/64 SILVER": {
+    "parsed_name": [
+      "Infinix Smart 10 3/64Gb silver"
+    ]
+  },
+  "TECNO CAMON 40 8/256 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 40 8/256Gb green"
+    ]
+  },
+  "TECNO CAMON 40 12/256 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 40 12/256Gb titanium"
+    ]
+  },
+  "REALME P3 LITE 8/256 WHITE": {
+    "parsed_name": [
+      "Realme P3 Lite 8/256Gb white"
+    ]
+  },
+  "REALME P3 LITE 8/256  GREEN": {
+    "parsed_name": [
+      "Realme P3 Lite 8/256Gb green"
+    ]
+  },
+  "REDMI 17 4/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/128Gb black"
+    ]
+  },
+  "POCO C71 4/128 BLUE": {
+    "parsed_name": [
+      "Poco C71 4/128Gb blue"
+    ]
+  },
+  "POCO C71 4/128 GOLD": {
+    "parsed_name": [
+      "Poco C71 4/128Gb gold"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 CHARGOAL": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 8/128 GRAYGREEN": {
+    "parsed_name": [
+      "Samsung A37 8/128Gb green"
+    ]
+  },
+  "TECNO CAMON 40 8/256 WHITE": {
+    "parsed_name": [
+      "Tecno Camon 40 8/256Gb white"
+    ]
+  },
+  "TECNO CAMON 40 12/256 WHITE": {
+    "parsed_name": [
+      "Tecno Camon 40 12/256Gb white"
+    ]
+  },
+  "REALME C85 PRO 8/255 GREEN": {
+    "parsed_name": [
+      "Realme C85 Pro 8/256Gb green"
+    ]
+  },
+  "SAMSUNG A56 5G 12/255 GRAPHITE": {
+    "parsed_name": [
+      "Samsung A56 12/255Gb grey"
+    ]
+  },
+  "SAMSUNG A56 5G 12/255 OLIVE": {
+    "parsed_name": [
+      "Samsung A56 12/255Gb green"
+    ]
+  },
+  "POCO C85 8/256 BLACK": {
+    "parsed_name": [
+      "Poco C85 8/256Gb black"
+    ]
+  },
+  "TECNO SPARK 50 6/128 BLACK": {
+    "parsed_name": [
+      "Tecno Spark 50 6/128Gb black"
+    ]
+  },
+  "SAMSUNG A16 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung A16 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A27 5G 6/128 BLACK": {
+    "parsed_name": [
+      "Samsung A27 6/128Gb black"
+    ]
+  },
+  "SAMSUNG A27 5G 6/128 BLUE": {
+    "parsed_name": [
+      "Samsung A27 6/128Gb blue"
+    ]
+  },
+  "SAMSUNG A27 5G 6/128 PINK": {
+    "parsed_name": [
+      "Samsung A27 6/128Gb pink"
+    ]
+  },
+  "SAMSUNG A27 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung A27 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A27 5G 8/256 BLUE": {
+    "parsed_name": [
+      "Samsung A27 8/256Gb blue"
+    ]
+  },
+  "SAMSUNG A27 5G 8/256 PINK": {
+    "parsed_name": [
+      "Samsung A27 8/256Gb pink"
+    ]
+  },
+  "XIAOMI 17T 12/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb black"
+    ]
+  },
+  "XIAOMI 17T 12/512 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb black"
+    ]
+  },
+  "XIAOMI 17T PRO 12/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb black"
+    ]
+  },
+  "XIAOMI 17T PRO 12/512 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb black"
+    ]
+  },
+  "HONOR X9D 5G 8/256 BROWN": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb brown"
+    ]
+  },
+  "HONOR X9D 5G 8/256 GOLD": {
+    "parsed_name": [
+      "HONOR X9D 8/256Gb gold"
+    ]
+  },
+  "TECNO POVA 7 5G 8/128 BLACK": {
+    "parsed_name": [
+      "Tecno Pova 7 8/128Gb black"
+    ]
+  },
+  "TECNO CAMON 50 8/128 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 50 8/128Gb black"
+    ]
+  },
+  "TECNO CAMON 50 8/128 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 8/128Gb titanium"
+    ]
+  },
+  "SAMSUNG A27 5G 8/256 NAVY": {
+    "parsed_name": [
+      "Samsung A27 8/256Gb navy"
+    ]
+  },
+  "SASMUNG A57 5G 12/256 LILAC": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb violet"
+    ]
+  },
+  "SAMSUNG A16 4/128 BLACK": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A16 4/128 GRAY": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb grey"
+    ]
+  },
+  "SAMSUNG A16 4/128 GREEN": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb green"
+    ]
+  },
+  "REDMI NOTE 15 PRO PLUS 12/512 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro Plus 5G 12/512Gb black"
+    ]
+  },
+  "HONOR 600 PRO 12/256 BLACK": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb black"
+    ]
+  },
+  "HONOR 600 PRO 12/512 GOLD": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb gold"
+    ]
+  },
+  "HONOR 600 PRO 12/512 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb orange"
+    ]
+  },
+  "HONOR 600 5G 12/256 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb orange"
+    ]
+  },
+  "HONOR 600 PRO 5G 12/256 BLACK": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb black"
+    ]
+  },
+  "HONOR 600 PRO 5G 12/512 BLACK": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb black"
+    ]
+  },
+  "REDMI A3 PRO 4/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi A3 Pro 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A07 4/128 VIOLET": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb violet"
+    ]
+  },
+  "SAMSUNG A17 8/255 GRAY": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb grey"
+    ]
+  },
+  "SASMUNG A57 5G 12/256 NAVY": {
+    "parsed_name": [
+      "Samsung A57 12/256Gb navy"
+    ]
+  },
+  "REDMI A7 PRO 4/64 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi A7 Pro 4/64Gb blue"
+    ]
+  },
+  "HONOR X7D 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb black"
+    ]
+  },
+  "HONOR 600 PRO 5G 12/512 GOLD": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb gold"
+    ]
+  },
+  "HONOR 600 PRO 5G 12/512 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb orange"
+    ]
+  },
+  "SAMSUNG A07 4/128 GREEN": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb green"
+    ]
+  },
+  "XIAOMI 17T 12/256 VIOLET": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb violet"
+    ]
+  },
+  "HONOR TURBO 5G 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb black"
+    ]
+  },
+  "HONOR TURBO 5G 8/256 GREEN": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb green"
+    ]
+  },
+  "REALME 16 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Realme 16 8/256Gb black"
+    ]
+  },
+  "REALME 16 5G 8/256 WHITE": {
+    "parsed_name": [
+      "Realme 16 8/256Gb white"
+    ]
+  },
+  "SAMSUNG S26 12/256 VIOLET": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb violet"
+    ]
+  },
+  "SAMSUNG S26 12/256 WHITE": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb white"
+    ]
+  },
+  "SAMSUNG S26 12/256 SKY BLUE": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb blue"
+    ]
+  },
+  "TECNO CAMON 40 8/128 BLACK": {
+    "parsed_name": [
+      "Tecno Camon 40 8/128Gb black"
+    ]
+  },
+  "TECNO CAMON 40 8/128 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 40 8/128Gb green"
+    ]
+  },
+  "TECNO CAMON 40 8/128 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 40 8/128Gb titanium"
+    ]
+  },
+  "TECNO CAMON 50 8/256 TITANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb titanium"
+    ]
+  },
+  "SAMSUNG S26 12/256 BLACK": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb black"
+    ]
+  },
+  "POCO X8 PRO 12/512 BLACK": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb black"
+    ]
+  },
+  "SAMSUNG A26 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung A26 8/256Gb black"
+    ]
+  },
+  "SMASUNG S25 ULTRA 5G 12/256 JETBLACK": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb JetBlack"
+    ]
+  },
+  "SAMSUNG S25 ULTRA 5G 12/256 SILVERBLUE": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb SilverBlue"
+    ]
+  },
+  "SMASUNG S25 ULTRA 5G 12/256 WHITESILVER": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb WhiteSilver"
+    ]
+  },
+  "POCO X8 PRO 12/512 YELLOW": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb yellow"
+    ]
+  },
+  "HONOR X9D 5G 12/255 BROWN": {
+    "parsed_name": [
+      "HONOR X9D 12/255Gb brown"
+    ]
+  },
+  "REALME C85 6/128 BLACK": {
+    "parsed_name": [
+      "Realme C85 6/128Gb black"
+    ]
+  },
+  "REALME C85 6/128 BLUE": {
+    "parsed_name": [
+      "Realme C85 6/128Gb blue"
+    ]
+  },
+  "HONOR TURBO 5G 8/256 GOLD": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb gold"
+    ]
+  },
+  "REDMI NOTE 15 6/128 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 15 6/128Gb violet"
+    ]
+  },
+  "REDMI NOTE 15 PRO 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb black"
+    ]
+  },
+  "HONOR 600 5G 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR 600 8/256Gb black"
+    ]
+  },
+  "HONOR 600 5G 12/256 BLACK": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb black"
+    ]
+  },
+  "SANSUNG S26 12/256 WHITE": {
+    "parsed_name": [
+      "Samsung S26 12/256Gb white"
+    ]
+  },
+  "HONOR 600 LITE 5G 8/256 BLACK+": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb black"
+    ]
+  },
+  "HONOR 600 LITE 5G 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb black"
+    ]
+  },
+  "HONOR X7e 6/256 BLACK": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb black"
+    ]
+  },
+  "HONOR X7e 6/256 ORANGE": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb orange"
+    ]
+  },
+  "REDMI 17 4/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/256Gb black"
+    ]
+  },
+  "REDMI 17 4/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/256Gb blue"
+    ]
+  },
+  "REDMI NOTE 17 8/256 SKY TEAL": {
+    "parsed_name": [
+      "Xiaomi Note 17 8/256Gb Teal"
+    ]
+  },
+  "HONOR X5G PLUS 4/128 BLACK": {
+    "parsed_name": [
+      "HONOR X5G Plus 4/128Gb black"
+    ]
+  },
+  "HONOR X5D PLUS 4/128 BLUE": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/128Gb blue"
+    ]
+  },
+  "HONOR X5D PLUS 4/128 GRAY": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/128Gb grey"
+    ]
+  },
+  "HONOR X5D PLUS 4/256 BLACK": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/256Gb black"
+    ]
+  },
+  "HONOR X5D PLUS 4/256 BLUE": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/256Gb blue"
+    ]
+  },
+  "REDMI 17 4/128 GREN": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/128Gb green"
+    ]
+  },
+  "REDMI 17 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 8/256Gb black"
+    ]
+  },
+  "TECNO SPARK 50 8/128 BLUE": {
+    "parsed_name": [
+      "Tecno Spark 50 8/128Gb blue"
+    ]
+  },
+  "TECNO SPARK 50 8/128 GRAY": {
+    "parsed_name": [
+      "Tecno Spark 50 8/128Gb grey"
+    ]
+  },
+  "SAMSUNG A37 5G 12/256 LAVANDER": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb violet"
+    ]
+  },
+  "REDMI 15C 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 8/256Gb black"
+    ]
+  },
+  "REDMI 17 4/128 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/128Gb blue"
+    ]
+  },
+  "REDMI NOTE 17 6/256 SKY TEAL": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb Teal"
+    ]
+  },
+  "REDMI NOTE 17 6/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb violet"
+    ]
+  },
+  "REDMI NOTE 17 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 8/256Gb black"
+    ]
+  },
+  "REDMI NOTE 17 8/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 8/256Gb violet"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G 8/512 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb black"
+    ]
+  },
+  "REDMI NOTE 17 PRO MAX 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/256Gb black"
+    ]
+  },
+  "REDMI NOTE 17 PRO MAX 5G 8/256 CLOUD BLUSH": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/256Gb blue"
+    ]
+  },
+  "REDMI NOTE 17 PRO MAX 5G 8/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/256Gb violet"
+    ]
+  },
+  "REDMI NOTE 17 PRO MAX 5G 8/512 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb black"
+    ]
+  },
+  "REDMI NOTE 17 PRO MAX 5G 8/512 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb violet"
+    ]
+  },
+  "POCO F9 PRO 5G 12/256 BLACK": {
+    "parsed_name": [
+      "Poco F9 Pro 12/256Gb black"
+    ]
+  },
+  "POCO F9 PRO 5G 12/256 WHITE": {
+    "parsed_name": [
+      "Poco F9 Pro 12/256Gb white"
+    ]
+  },
+  "POCO F9 PRO 5G 12/256 GREEN": {
+    "parsed_name": [
+      "Poco F9 Pro 12/256Gb green"
+    ]
+  },
+  "POCO F9 PRO 5G 12/512 BLACK": {
+    "parsed_name": [
+      "Poco F9 Pro 12/512Gb black"
+    ]
+  },
+  "POCO F9 PRO 5G 12/512 WHITE": {
+    "parsed_name": [
+      "Poco F9 Pro 12/512Gb white"
+    ]
+  },
+  "POCO F9 PRP 5G 12/512 GREEN": {
+    "parsed_name": [
+      "Poco F9 Pro 12/512Gb green"
+    ]
+  },
+  "POCO F9 ULTRA 5G 12/256 BLACK": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/256Gb black"
+    ]
+  },
+  "POCO F9 ULTRA 5G 12/256 DARK CHERRY": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/256Gb red"
+    ]
+  },
+  "POCO F9 ULTRA 5G 12/512 BLACK": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/512Gb black"
+    ]
+  },
+  "POCO F9 ULTRA 5G 12/512 DARK CHERRRY": {
+    "parsed_name": [
+      "Poco F9 Ultra 12/512Gb red"
+    ]
+  },
+  "HONOR PLAY 10 3/64 BLACK": {
+    "parsed_name": [
+      "HONOR Play 10 3/64Gb black"
+    ]
+  },
+  "HONOR PLAY 10 3/64 OCEAN CYAN": {
+    "parsed_name": [
+      "HONOR Play 10 3/64Gb blue"
+    ]
+  },
+  "HONOR X5DPLUS 4/128 BLACK": {
+    "parsed_name": [
+      "HONOR X5D Plus 4/128Gb black"
+    ]
+  },
+  "INFINIX NOTE 60 PRO 12/256 TITANIUM": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 12/256Gb titanium"
+    ]
+  },
+  "XIAOMI 17T PRO 12/512 VIOLET": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb violet"
+    ]
+  },
+  "XIAOMI 17T PRO 12/1TB BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB black"
+    ]
+  },
+  "XIAOMI 17T PRO 12/1TB BLUE": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/1TB blue"
+    ]
+  },
+  "POCO X8 PRO 8/256 YELLOW": {
+    "parsed_name": [
+      "Poco X8 Pro 8/256Gb yellow"
+    ]
+  },
+  "HONOR 600 LITE 5G 8/256 GOLD": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb gold"
+    ]
+  },
+  "POCO C81 PRO 4/128 GREEN": {
+    "parsed_name": [
+      "Poco C81 Pro 4/128Gb green"
+    ]
+  },
+  "POCO M8s 5G 6/128 BLACK": {
+    "parsed_name": [
+      "Poco M8S 6/128Gb black"
+    ]
+  },
+  "SMASUNG A17 8/255 GRAY": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb grey"
+    ]
+  },
+  "SAMSUNG A37 5G 8/255 CHARCOAL": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A37 5G 12/256 GRAY GREEN": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb green"
+    ]
+  },
+  "SAMSUNG A37 5G 12/256 LAVENDER": {
+    "parsed_name": [
+      "Samsung A37 12/256Gb violet"
+    ]
+  },
+  "SAMSUNG A57 5G 8/255 GRAY": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb grey"
+    ]
+  },
+  "XIAOMI 17T 12/512 VIOLET": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb violet"
+    ]
+  },
+  "XIAOMI 17T PRO 12/512 BLUE": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/512Gb blue"
+    ]
+  },
+  "NOTE 15 PRO 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb black"
+    ]
+  },
+  "REDMI 17 8/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 8/256Gb blue"
+    ]
+  },
+  "REDMI NOTE 17 4/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 4/128Gb black"
+    ]
+  },
+  "REFMI NOTE 17 4/128 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 4/128Gb violet"
+    ]
+  },
+  "REDMI NOTE 17 PRO MAX 5G 8/512 GREEN": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb green"
+    ]
+  },
+  "REDMI NOTE 17 PRO MAX 5G 8/512 CLOUD BLUSH": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro Max 8/512Gb blue"
+    ]
+  },
+  "POCO C81 PRO 4/256 GREEN": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb green"
+    ]
+  },
+  "POCO C81 PRO 4/256 GOLD": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb gold"
+    ]
+  },
+  "POCO C85 6/128 BLACK": {
+    "parsed_name": [
+      "Poco C85 6/128Gb black"
+    ]
+  },
+  "POCO C85 6/128 PURPLE": {
+    "parsed_name": [
+      "Poco C85 6/128Gb violet"
+    ]
+  },
+  "POCO C85 8/256 GREEN": {
+    "parsed_name": [
+      "Poco C85 8/256Gb green"
+    ]
+  },
+  "POCO C85 8/256 PURPLE": {
+    "parsed_name": [
+      "Poco C85 8/256Gb violet"
+    ]
+  },
+  "POCO M7 6/128 BLACK": {
+    "parsed_name": [
+      "Poco M7 6/128Gb black"
+    ]
+  },
+  "INFINIX NOTE 60 8/256 TUTANIUM": {
+    "parsed_name": [
+      "Infinix Note 60 8/256Gb"
+    ]
+  },
+  "INFINIX NOTE 60 PRO 8/256 BLUE": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 8/256Gb blue"
+    ]
+  },
+  "INFINIX NOTE 60 PRO 12/256 BLUE": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 12/256Gb blue"
+    ]
+  },
+  "TECNO CAMON 50 8/128 GREEN": {
+    "parsed_name": [
+      "Tecno Camon 50 8/128Gb green"
+    ]
+  },
+  "HONOR TURBO 5G 8/255 BLACK": {
+    "parsed_name": [
+      "HONOR Turbo 8/256Gb black"
+    ]
+  },
+  "REDMI 15C 4/128 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/128Gb black"
+    ]
+  },
+  "REDMI 15C 4/128 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/128Gb green"
+    ]
+  },
+  "REDMI 15C 4/128 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/128Gb blue"
+    ]
+  },
+  "REDMI NOTE 17 4/128 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 4/128Gb violet"
+    ]
+  },
+  "REDMI NOTE 17 6/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/256Gb black"
+    ]
+  },
+  "POCO C85 6/128 GREEN": {
+    "parsed_name": [
+      "Poco C85 6/128Gb green"
+    ]
+  },
+  "POCO X8 PRO 8/256 WHITE": {
+    "parsed_name": [
+      "Poco X8 Pro 8/256Gb white"
+    ]
+  },
+  "HONOR X6E 4/128 BLACK": {
+    "parsed_name": [
+      "HONOR X6E 4/128Gb black"
+    ]
+  },
+  "HONOR X6D 4/128 BLACK": {
+    "parsed_name": [
+      "HONOR X6D 4/128Gb black"
+    ]
+  },
+  "HONOR X6D 4/128 CYAN": {
+    "parsed_name": [
+      "HONOR X6D 4/128Gb blue"
+    ]
+  },
+  "HONOR 600 5G 8/256 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 8/256Gb orange"
+    ]
+  },
+  "HONOR 600 LITE 5G 8/256 GREEN": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb green"
+    ]
+  },
+  "SAMSUNG A07 4/64 GREEN": {
+    "parsed_name": [
+      "Samsung A07 4/64Gb green"
+    ]
+  },
+  "SAMSUNG A07 4/64 VIOLET": {
+    "parsed_name": [
+      "Samsung A07 4/64Gb violet"
+    ]
+  },
+  "SAMSUNG A56 5G 8/256 GRAPHITE": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb grey"
+    ]
+  },
+  "SAMSUNG S25 ULTRA 5G 12/255 GRAY": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/255Gb grey"
+    ]
+  },
+  "XIAOMI 17T PRO 12/256 VIOLET": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb violet"
+    ]
+  },
+  "REDMI PAD 2 4/128 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "REDMI PAD 2 4/128 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb green"
+    ]
+  },
+  "REDMI PAD 2 4/256 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb grey"
+    ]
+  },
+  "REDMI PAD 2 4/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb green"
+    ]
+  },
+  "REDMI PAD 2 4/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb violet"
+    ]
+  },
+  "REDMI PAD 2 8/256 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "REDMI PAD 2 8/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 8/256Gb violet"
+    ]
+  },
+  "REDMI PAD 2 4G 4/128 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/128Gb green"
+    ]
+  },
+  "REDMI PAD 2 4G 4/256 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/256Gb grey"
+    ]
+  },
+  "REDMI PAD 2 4G 4/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/256Gb green"
+    ]
+  },
+  "REDMI PAD 2 4G 8/256 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 8/256Gb grey"
+    ]
+  },
+  "REDMI PAD 2 4G 8/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 8/256Gb green"
+    ]
+  },
+  "POCO C71 4/64 BLUE": {
+    "parsed_name": [
+      "Poco C71 4/64Gb blue"
+    ]
+  },
+  "POCO C71 4/128 BLACK": {
+    "parsed_name": [
+      "Poco C71 4/128Gb black"
+    ]
+  },
+  "POCO C81 PRO 4/128 BLACK": {
+    "parsed_name": [
+      "Poco C81 Pro 4/128Gb black"
+    ]
+  },
+  "POCO C81 PRO 4/256 BLACK": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb black"
+    ]
+  },
+  "POCO F7 ULTRA 12/256 BLACK": {
+    "parsed_name": [
+      "Poco F7 Ultra 12/256Gb black"
+    ]
+  },
+  "HONOR 400 5G 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR 400 8/256Gb black"
+    ]
+  },
+  "HONOR 600 5G 8/512 BLACK": {
+    "parsed_name": [
+      "HONOR 600 8/512Gb black"
+    ]
+  },
+  "HONOR 600 5G 8/512 GOLD": {
+    "parsed_name": [
+      "HONOR 600 8/512Gb gold"
+    ]
+  },
+  "HONOR 600 5G 8/512 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 8/512Gb orange"
+    ]
+  },
+  "INFINIX NOTE 60 8/256 TITANIUM": {
+    "parsed_name": [
+      "Infinix Note 60 8/256Gb titanium"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb black"
+    ]
+  },
+  "SMASUNG A16 4/128 GRAY": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb grey"
+    ]
+  },
+  "SAMSUNG A36 5G 8/256 WHITE": {
+    "parsed_name": [
+      "Samsung A36 8/256Gb white"
+    ]
+  },
+  "REDMI NOTE 15 8/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 15 8/256Gb violet"
+    ]
+  },
+  "REALME C100X 4/128 WHITE": {
+    "parsed_name": [
+      "Realme C100X 4/128Gb white"
+    ]
+  },
+  "REALME C100X 4/128 BLUE": {
+    "parsed_name": [
+      "Realme C100X 4/128Gb blue"
+    ]
+  },
+  "SAMSUNG A07 4/64 BIOLET": {
+    "parsed_name": [
+      "Samsung A07 4/64Gb violet"
+    ]
+  },
+  "SASMUNG A57 5G 8/256 LILAC": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb violet"
+    ]
+  },
+  "REDMI NOTE 15 PRO 8/256 TITANIUM": {
+    "parsed_name": [
+      "Xiaomi Note 15 Pro 8/256Gb titanium"
+    ]
+  },
+  "REDMI PAD 2 4G 4/128 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/128Gb grey"
+    ]
+  },
+  "POCO PAD M1 8/256 GRAY": {
+    "parsed_name": [
+      "Poco Pad M1 Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "POCO PAD M1 8/256 BLUE": {
+    "parsed_name": [
+      "Poco Pad M1 Wi-Fi 8/256Gb blue"
+    ]
+  },
+  "HONOR X7e 6/256 BLUE": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb blue"
+    ]
+  },
+  "SAMSUNG A08 4/128 BLUE": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb DarkBlue"
+    ]
+  },
+  "SAMSUNG A08 6/128 BLUE": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb DarkBlue"
+    ]
+  },
+  "HONOR X7Е 6/256 BLUE": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb blue"
+    ]
+  },
+  "HONOR X7Е 6/256 ORANGE": {
+    "parsed_name": [
+      "HONOR X7E 6/256Gb orange"
+    ]
+  },
+  "POCO M7 8/256 BLACK": {
+    "parsed_name": [
+      "Poco M7 8/256Gb black"
+    ]
+  },
+  "POCO M7 8/256 SILVER": {
+    "parsed_name": [
+      "Poco M7 8/256Gb silver"
+    ]
+  },
+  "XIAOMI 17T 12/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/256Gb blue"
+    ]
+  },
+  "XIAOMI 17T 12/512 BLUE": {
+    "parsed_name": [
+      "Xiaomi Mi 17T 12/512Gb blue"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ СТРИТ ЧЕРНИЙ": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Чёрный"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ СТРИТ ФИОЛЕТОВЫЙ": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Фиолетовый"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ СТРИТ ОРАНЖЕВЫЙ": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Оранжевый"
+    ]
+  },
+  "HONOR X9Е PRO 5G 6/256 BLACK": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb black"
+    ]
+  },
+  "HONOR X9E PRO 5G 6/256 BROWN": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb brown"
+    ]
+  },
+  "HONOR X9E PRO 5G 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb black"
+    ]
+  },
+  "HONOR X9E PRO 5G 8/256 BROWN": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb brown"
+    ]
+  },
+  "HONOR X9E PRO 5G 8/256 GOLD": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb gold"
+    ]
+  },
+  "HONOR X9E PRO 5G 8/256 PURPLE": {
+    "parsed_name": [
+      "HONOR X9E Pro 8/256Gb violet"
+    ]
+  },
+  "SAMSUNG A36 5G 8/256 VIOLET": {
+    "parsed_name": [
+      "Samsung A36 8/256Gb violet"
+    ]
+  },
+  "REALME P4 LITERALLY 4/64 GRAY": {
+    "parsed_name": [
+      "Realme P4 Lite 4/64Gb grey"
+    ]
+  },
+  "SAMSUNG A18 4/128 BLACK": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A18 4/128 SILVER": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb silver"
+    ]
+  },
+  "SAMSUNG A18 4/128 BLUE": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb blue"
+    ]
+  },
+  "SMASUNG A57 5G 8/256 LILAC": {
+    "parsed_name": [
+      "Samsung A57 8/256Gb violet"
+    ]
+  },
+  "REDMI PAD 2 4G 4/256 GREERN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 LTE 4/256Gb"
+    ]
+  },
+  "HUAWEI MATEPAD 11.5 WIFI 8/256 GRAY": {
+    "parsed_name": [
+      "Huawei MatePad 11.5” Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "HONOR X9E PRO 5G 6/256 BLACK": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb black"
+    ]
+  },
+  "HONOR X9E PRO 5G 6/256 GOLD": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb gold"
+    ]
+  },
+  "HONOR X9E PRO 5G 6/256 PURPLE": {
+    "parsed_name": [
+      "HONOR X9E Pro 6/256Gb violet"
+    ]
+  },
+  "INFINIX GT 30 8/256 BLACK": {
+    "parsed_name": [
+      "Infinix GT30 8/256Gb black"
+    ]
+  },
+  "INFINIX GT 30 8/266 WHITE": {
+    "parsed_name": [
+      "Infinix GT30 8/266Gb white"
+    ]
+  },
+  "REALME P4 LITE 4/64 VIOLET": {
+    "parsed_name": [
+      "Realme P4 Lite 4/64Gb violet"
+    ]
+  },
+  "REALME P4 LITE 4/64 GRAY": {
+    "parsed_name": [
+      "Realme P4 Lite 4/64Gb grey"
+    ]
+  },
+  "TECNO SPARK GO3 4/128 GRAY": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb grey"
+    ]
+  },
+  "TECNO SPARK GO3 4/128 BLUE": {
+    "parsed_name": [
+      "Tecno Spark GO 3 4/128Gb blue"
+    ]
+  },
+  "SAMSUNG A08 4/128 SILVER": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb silver"
+    ]
+  },
+  "SAMSUNG A08 4/128 GREEN": {
+    "parsed_name": [
+      "Samsung A08 4/128Gb green"
+    ]
+  },
+  "SAMSUNG A08 6/128 SILVER": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb silver"
+    ]
+  },
+  "SAMSUNG A08 6/128 GREEN": {
+    "parsed_name": [
+      "Samsung A08 6/128Gb green"
+    ]
+  },
+  "HUAWEI MATEPAD 11.5 8/256 GRAY": {
+    "parsed_name": [
+      "Huawei MatePad 11.5” Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "HONOR X5ES 4/64 BLACK": {
+    "parsed_name": [
+      "HONOR X5Es 4/64Gb black"
+    ]
+  },
+  "XIAOMI 17T PRO 12/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Mi 17T Pro 12/256Gb blue"
+    ]
+  },
+  "SMASUNG A57 5G 12/512 NAVY": {
+    "parsed_name": [
+      "Samsung A57 12/512Gb navy"
+    ]
+  },
+  "HONOR X6Е 4/256 BLACK": {
+    "parsed_name": [
+      "HONOR X6E 4/256Gb black"
+    ]
+  },
+  "HONOR X6Е 4/256 GOLD": {
+    "parsed_name": [
+      "HONOR X6E 4/256Gb gold"
+    ]
+  },
+  "REDMI PAD 2 8/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 8/256Gb green"
+    ]
+  },
+  "SAMSUNG A26 5G 6/128 BLACK": {
+    "parsed_name": [
+      "Samsung A26 6/128Gb black"
+    ]
+  },
+  "SAMSUNG A26 5G 6/128 PINK": {
+    "parsed_name": [
+      "Samsung A26 6/128Gb pink"
+    ]
+  },
+  "SMASUNG A37 5G 8/256 GRAYGREEN": {
+    "parsed_name": [
+      "Samsung A37 8/256Gb green"
+    ]
+  },
+  "SAMSUNG M56 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung M56 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A56 5G 12/256 OLIVE": {
+    "parsed_name": [
+      "Samsung A56 12/256Gb green"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G 8/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb blue"
+    ]
+  },
+  "REDMI PAD 2 4/128 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/128Gb violet"
+    ]
+  },
+  "REDMI PAD 2 9,7 4/128 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 9.7 Wi-Fi 4/128Gb grey"
+    ]
+  },
+  "HONOR X7E 6/128 BLACK": {
+    "parsed_name": [
+      "HONOR X7E 6/128Gb black"
+    ]
+  },
+  "HONOR X7E 6/128 BLUE": {
+    "parsed_name": [
+      "HONOR X7E 6/128Gb blue"
+    ]
+  },
+  "HONOR X7E 6/128 ORANGE": {
+    "parsed_name": [
+      "HONOR X7E 6/128Gb orange"
+    ]
+  },
+  "POCO X8 PRO 12/512 WHITE": {
+    "parsed_name": [
+      "Poco X8 Pro 12/512Gb white"
+    ]
+  },
+  "HONOR X7E 8/256 BLACK": {
+    "parsed_name": [
+      "HONOR X7E 8/256Gb black"
+    ]
+  },
+  "HONOR X7E 8/256 BLUE": {
+    "parsed_name": [
+      "HONOR X7E 8/256Gb blue"
+    ]
+  },
+  "HONOR X7E 8/256 ORANGE": {
+    "parsed_name": [
+      "HONOR X7E 8/256Gb orange"
+    ]
+  },
+  "HONOR 600 5G 12/512 BLACK": {
+    "parsed_name": [
+      "HONOR 600 12/512Gb black"
+    ]
+  },
+  "HONOR 600 5G 12/512 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 12/512Gb orange"
+    ]
+  },
+  "HONOR 600 PRO 5G 12/512 WHITE": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/512Gb white"
+    ]
+  },
+  "POCO C71 4/64 BLACK": {
+    "parsed_name": [
+      "Poco C71 4/64Gb black"
+    ]
+  },
+  "REDMI PAD 2 PRO 6/128 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro Wi-Fi 6/128Gb grey"
+    ]
+  },
+  "REDMI PAD 2 PRO 6/128 SILVER": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro Wi-Fi 6/128Gb silver"
+    ]
+  },
+  "REDMI PAD 2 PRO 5G 6/128 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro LTE 6/128Gb grey"
+    ]
+  },
+  "REDMI PAD PRO 5G 6/128 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad Pro 12.1” LTE 6/128Gb grey"
+    ]
+  },
+  "POCO M7 6/128 BLUE": {
+    "parsed_name": [
+      "Poco M7 6/128Gb blue"
+    ]
+  },
+  "SAMSUNG A07s 4/64 BLACK": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb black"
+    ]
+  },
+  "SAMSUNG A07s 4/64 GREEN": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb green"
+    ]
+  },
+  "SAMSUNG A07s 4/64 VOLET": {
+    "parsed_name": [
+      "Samsung A07S 4/64Gb"
+    ]
+  },
+  "POCO M8 PRO 12/512 BLACK": {
+    "parsed_name": [
+      "Poco M8 Pro 12/512Gb black"
+    ]
+  },
+  "POCO M8 PRO 12/512 GREEN": {
+    "parsed_name": [
+      "Poco M8 Pro 12/512Gb green"
+    ]
+  },
+  "HONOR PLAY 10 3/64 CYAN": {
+    "parsed_name": [
+      "HONOR Play 10 3/64Gb blue"
+    ]
+  },
+  "HONOR PLAY 10 4/128 BLACK": {
+    "parsed_name": [
+      "HONOR Play 10 4/128Gb black"
+    ]
+  },
+  "HONOR PLAY 10 4/182 CYAN": {
+    "parsed_name": [
+      "HONOR Play 10 4/182Gb blue"
+    ]
+  },
+  "HONOR X9D 5G 12/512 BLACK": {
+    "parsed_name": [
+      "HONOR X9D 12/512Gb black"
+    ]
+  },
+  "HONOR C9D 5G 12/512 BROWN": {
+    "parsed_name": [
+      "HONOR C9D 12/512Gb brown"
+    ]
+  },
+  "REALME C85 8/256 VIOLET": {
+    "parsed_name": [
+      "Realme C85 8/256Gb violet"
+    ]
+  },
+  "HONOR PAD X9A 8/256 GRAY": {
+    "parsed_name": [
+      "HONOR Pad X9A 11.5” Wi-Fi 8/256Gb grey"
+    ]
+  },
+  "POCO C95 PRO 8/256 BLACK": {
+    "parsed_name": [
+      "Poco C95 Pro 8/256Gb black"
+    ]
+  },
+  "POCO C95 PRO 8/256 GREN": {
+    "parsed_name": [
+      "Poco C95 Pro 8/256Gb green"
+    ]
+  },
+  "POCO C95 PRO 8/256 BLUE": {
+    "parsed_name": [
+      "Poco C95 Pro 8/256Gb blue"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G 8/256 ORANGE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb orange"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G 8/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb violet"
+    ]
+  },
+  "HONOR X7D 8/256 GRAY": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb grey"
+    ]
+  },
+  "INFINIX NOTE 60 PRO 8/256 BLUR": {
+    "parsed_name": [
+      "Infinix Note 60 Pro 8/256Gb"
+    ]
+  },
+  "SAMSUNG A36 5G 8/256 LACANDER": {
+    "parsed_name": [
+      "Samsung A36 8/256Gb"
+    ]
+  },
+  "SAMSUNG A56 5G GRAPHITE": {
+    "parsed_name": [
+      "Samsung A56 grey"
+    ]
+  },
+  "POCO C71 3/64 BLUE": {
+    "parsed_name": [
+      "Poco C71 3/64Gb blue"
+    ]
+  },
+  "POCO C95 PRO 6/128 BLACK": {
+    "parsed_name": [
+      "Poco C95 Pro 6/128Gb black"
+    ]
+  },
+  "POCO C95 PRO 6/128 GREEN": {
+    "parsed_name": [
+      "Poco C95 Pro 6/128Gb green"
+    ]
+  },
+  "POCO C95 PRO 6/128 BLUE": {
+    "parsed_name": [
+      "Poco C95 Pro 6/128Gb blue"
+    ]
+  },
+  "POCO C95 PRO 8/256 GREEN": {
+    "parsed_name": [
+      "Poco C95 Pro 8/256Gb green"
+    ]
+  },
+  "HONOR X9D 5G 12/512 BROWN": {
+    "parsed_name": [
+      "HONOR X9D 12/512Gb brown"
+    ]
+  },
+  "REALME P4 LITE 4/128 GREEN": {
+    "parsed_name": [
+      "Realme P4 Lite 4/128Gb green"
+    ]
+  },
+  "REALME P4 LITE 4/128 GRAY": {
+    "parsed_name": [
+      "Realme P4 Lite 4/128Gb grey"
+    ]
+  },
+  "REALME C85 6/128 VIOLET": {
+    "parsed_name": [
+      "Realme C85 6/128Gb violet"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ ЛАЙТ 2 БЕЗ ЧАСОВ ЧЁРНИЙ": {
+    "parsed_name": [
+      "Яндекс Станция Лайт 2 Без Часов Чёрный"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ ЛАЙТ 2 БЕЗ ЧАСОВ ФИОЛЕТОВЫЙ": {
+    "parsed_name": [
+      "Яндекс Станция Лайт 2 Без Часов Фиолетовый"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ ЛАЙТ 2 БЕЗ ЧАСОВ КОРАЛЛОВАЯ": {
+    "parsed_name": [
+      "Яндекс Станция Лайт 2 Без Часов Коралловый"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ ЛАЙТ 2 БЕЗ ЧАСОВ СИНИЙ": {
+    "parsed_name": [
+      "Яндекс Станция Лайт 2 Без Часов Синий"
+    ]
+  },
+  "SASMUNG A17 4/128 GRAY": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb grey"
+    ]
+  },
+  "REDMI 17 4/128 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/128Gb green"
+    ]
+  },
+  "REALME C100i 4/128 GRAY": {
+    "parsed_name": [
+      "Realme C100i 4/128Gb grey"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G 8/512 ORANGE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb orange"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G 8/512 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/512Gb violet"
+    ]
+  },
+  "POCO C81 PRO 4/256GB BLACK": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb black"
+    ]
+  },
+  "POCO C81 PRO 4/256GB GOLD": {
+    "parsed_name": [
+      "Poco C81 Pro 4/256Gb gold"
+    ]
+  },
+  "POCO C85 8/266 GREEN": {
+    "parsed_name": [
+      "Poco C85 8/266Gb green"
+    ]
+  },
+  "HONOR X5eS 4/64 BLACK": {
+    "parsed_name": [
+      "HONOR X5Es 4/64Gb black"
+    ]
+  },
+  "HONOR X5eS 4/64 BLUE": {
+    "parsed_name": [
+      "HONOR X5Es 4/64Gb blue"
+    ]
+  },
+  "HONOR 400 PRO 5G 12/512 GRAY": {
+    "parsed_name": [
+      "HONOR 400 Pro 12/512Gb grey"
+    ]
+  },
+  "HONOR 400 PRO 5G 12/512 BLUE": {
+    "parsed_name": [
+      "HONOR 400 Pro 12/512Gb blue"
+    ]
+  },
+  "HONOR 600 5G 8/256 WHITE": {
+    "parsed_name": [
+      "HONOR 600 8/256Gb white"
+    ]
+  },
+  "HONOR 600 5G 12/256 WHITE": {
+    "parsed_name": [
+      "HONOR 600 12/256Gb white"
+    ]
+  },
+  "HONOR 600 5G 12/512 WHITE": {
+    "parsed_name": [
+      "HONOR 600 12/512Gb white"
+    ]
+  },
+  "HONOR 600 PRO 5G 12/256 WHITE": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/256Gb white"
+    ]
+  },
+  "HONOR 600 PRO 5G 12/266 ORANGE": {
+    "parsed_name": [
+      "HONOR 600 Pro 12/266Gb orange"
+    ]
+  },
+  "HONOR X8E 6/256 GOLD": {
+    "parsed_name": [
+      "HONOR X8E 6/256Gb gold"
+    ]
+  },
+  "SAMSUNG A07s 4/128 BLACK": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A07s 4/128 GREEN": {
+    "parsed_name": [
+      "Samsung A07S 4/128Gb green"
+    ]
+  },
+  "SASMUNG A17 4/128 BLUE": {
+    "parsed_name": [
+      "Samsung A17 4/128Gb blue"
+    ]
+  },
+  "REDMI 17 4/128 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/128Gb violet"
+    ]
+  },
+  "REDMI 17 4/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/256Gb green"
+    ]
+  },
+  "REDMI 17 4/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi 17 4/256Gb violet"
+    ]
+  },
+  "REDMI NOTE 17 6/128 BLACK 1": {
+    "parsed_name": [
+      "Xiaomi Note 17 6/128Gb black"
+    ]
+  },
+  "REMDI NOTE 17 PRO NFC 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb black"
+    ]
+  },
+  "REDMI NOTE 17 PRO NFC 5G 8/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb blue"
+    ]
+  },
+  "POCO M8 PRO 5G 8/256 BLACK": {
+    "parsed_name": [
+      "Poco M8 Pro 8/256Gb black"
+    ]
+  },
+  "TECNO SPARK GO3 3/64 BLACK": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb black"
+    ]
+  },
+  "HONOR X7D 6/128 GOLD": {
+    "parsed_name": [
+      "HONOR X7D 6/128Gb gold"
+    ]
+  },
+  "REDMI NOTE 17 4/128 GREEN": {
+    "parsed_name": [
+      "Xiaomi Note 17 4/128Gb green"
+    ]
+  },
+  "POCO C81 PRO 4/128 GOLD": {
+    "parsed_name": [
+      "Poco C81 Pro 4/128Gb gold"
+    ]
+  },
+  "HONOR X6E 4/256 BLACK": {
+    "parsed_name": [
+      "HONOR X6E 4/256Gb black"
+    ]
+  },
+  "HONOR X6E 4/256 GOLD": {
+    "parsed_name": [
+      "HONOR X6E 4/256Gb gold"
+    ]
+  },
+  "REDMI NOTE 14S 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 14S 8/256Gb black"
+    ]
+  },
+  "REDMI NOTE 14S 8/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Note 14S 8/256Gb blue"
+    ]
+  },
+  "POCO C71 4/64 GOLD": {
+    "parsed_name": [
+      "Poco C71 4/64Gb gold"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ СТРИТ ФИОЛЕТОВЫЙ1": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Фиолетовый"
+    ]
+  },
+  "ЯНДЕКС СТАНЦИЯ СТРИТ ОРАНЖЕВЫЙ1": {
+    "parsed_name": [
+      "Яндекс Станция Стрит Оранжевый"
+    ]
+  },
+  "HONOR 400 PRO 5G 12/512 BLACK": {
+    "parsed_name": [
+      "HONOR 400 Pro 12/512Gb black"
+    ]
+  },
+  "REALME C100i 4/128 PURPLE": {
+    "parsed_name": [
+      "Realme C100i 4/128Gb violet"
+    ]
+  },
+  "TECNO SPARK GO3 3/64 BLUE": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb blue"
+    ]
+  },
+  "SAMSUNG A17 8/256 BLACK1": {
+    "parsed_name": [
+      "Samsung A17 8/256Gb black"
+    ]
+  },
+  "HONOR 600 LITE 5G 8/256 GRAY1": {
+    "parsed_name": [
+      "HONOR 600 Lite 8/256Gb grey"
+    ]
+  },
+  "REALME P3 LITE 4/128 WHITE1": {
+    "parsed_name": [
+      "Realme P3 Lite 4/128Gb white"
+    ]
+  },
+  "REALME C100i 4/64 GRAY": {
+    "parsed_name": [
+      "Realme C100i 4/64Gb grey"
+    ]
+  },
+  "REALME C100X 4/256 BLUE": {
+    "parsed_name": [
+      "Realme C100X 4/256Gb blue"
+    ]
+  },
+  "SAMSUNG S25 ULTRA 5G 12/256 WHITESILVER": {
+    "parsed_name": [
+      "Samsung S25 Ultra 12/256Gb WhiteSilver"
+    ]
+  },
+  "REDMI NOTE 17 8/256 BLUE": {
+    "parsed_name": [
+      "Xiaomi Note 17 8/256Gb blue"
+    ]
+  },
+  "REDMI NOTE 17 PRO 5G NFC 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A18 8/256 BLACK": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb black"
+    ]
+  },
+  "SAMSUNG A18 8/256 SILVER": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb silver"
+    ]
+  },
+  "SAMSUNG A18 8/256 BLUE": {
+    "parsed_name": [
+      "Samsung A18 8/256Gb blue"
+    ]
+  },
+  "SAMSUBG A26 5G 6/128 BLACK": {
+    "parsed_name": [
+      "Samsung A26 6/128Gb black"
+    ]
+  },
+  "HONOR X7D 8/256 GOLD1": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb gold"
+    ]
+  },
+  "HONOR PLAY 10 3/64 PURPLE": {
+    "parsed_name": [
+      "HONOR Play 10 3/64Gb violet"
+    ]
+  },
+  "HONOR CHOICE T10 4/64 BLACK": {
+    "parsed_name": [
+      "HONOR Choice T10 4/64Gb black"
+    ]
+  },
+  "HONOR CHOICE T10 4/64 SILVER": {
+    "parsed_name": [
+      "HONOR Choice T10 4/64Gb silver"
+    ]
+  },
+  "HONOR X9D 5G 12/512 GREEN": {
+    "parsed_name": [
+      "HONOR X9D 12/512Gb green"
+    ]
+  },
+  "HONOR X9D 5G 12/512 GOLD": {
+    "parsed_name": [
+      "HONOR X9D 12/512Gb gold"
+    ]
+  },
+  "TECNO CAMON 50 ULTRA 5G 12/256 TITAIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 Ultra 12/256Gb titanium"
+    ]
+  },
+  "SMASUNG A07 4/64 GREEN": {
+    "parsed_name": [
+      "Samsung A07 4/64Gb green"
+    ]
+  },
+  "SMASUNG A07 4/64 VIOLET": {
+    "parsed_name": [
+      "Samsung A07 4/64Gb violet"
+    ]
+  },
+  "SMASUNG A07 4/128 GREEN": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb green"
+    ]
+  },
+  "SMASUNG A07 4/128 VIOLET": {
+    "parsed_name": [
+      "Samsung A07 4/128Gb violet"
+    ]
+  },
+  "SAMSUNG A17 4/182 GRAY": {
+    "parsed_name": [
+      "Samsung A17 4/182Gb grey"
+    ]
+  },
+  "SAMSUNG A27 5G 6/128 BALCK": {
+    "parsed_name": [
+      "Samsung A27 6/128Gb"
+    ]
+  },
+  "SAMSUNG A27 5G 6/182 BLUE": {
+    "parsed_name": [
+      "Samsung A27 6/182Gb blue"
+    ]
+  },
+  "SAMSUNG A27 5G 8/255 PINK": {
+    "parsed_name": [
+      "Samsung A27 8/255Gb pink"
+    ]
+  },
+  "REDMI 15C 4/182 BLUE": {
+    "parsed_name": [
+      "Xiaomi Redmi 15C 4/182Gb blue"
+    ]
+  },
+  "REDMI PAD 2 PRO 6/128 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro Wi-Fi 6/128Gb violet"
+    ]
+  },
+  "REDMI PAD 2 PRO 5G 6/128 SILVER": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro LTE 6/128Gb silver"
+    ]
+  },
+  "SAMSUNG A27 5G 6/182 PINK": {
+    "parsed_name": [
+      "Samsung A27 6/182Gb pink"
+    ]
+  },
+  "HONOR X5eS 4/128 BLACK": {
+    "parsed_name": [
+      "HONOR X5Es 4/128Gb black"
+    ]
+  },
+  "HONOR X5eS 4/128 PURPLE": {
+    "parsed_name": [
+      "HONOR X5Es 4/128Gb violet"
+    ]
+  },
+  "SAMSUNG A17 6/182 BLUE": {
+    "parsed_name": [
+      "Samsung A17 6/182Gb blue"
+    ]
+  },
+  "SAMSUNG A18 6/128 BLACK": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb black"
+    ]
+  },
+  "SAMSUNG A18 6/128 SILVER": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb silver"
+    ]
+  },
+  "SAMSUNG A18 6/128 BLUE": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb blue"
+    ]
+  },
+  "INFINIX HOT 70 4/128 BLACK": {
+    "parsed_name": [
+      "Infinix HOT 70 4/128Gb black"
+    ]
+  },
+  "INFINIX HOT 70 4/128 BLUE": {
+    "parsed_name": [
+      "Infinix HOT 70 4/128Gb blue"
+    ]
+  },
+  "TECNO SPARK GO3 3/64 GRAY": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb grey"
+    ]
+  },
+  "TECNO SPARK GO3 3/64 PURPLE": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb violet"
+    ]
+  },
+  "SAMSUNG A16 4/128GB GRAY": {
+    "parsed_name": [
+      "Samsung A16 4/128Gb grey"
+    ]
+  },
+  "SMASUNG A17 4/182 GRAY": {
+    "parsed_name": [
+      "Samsung A17 4/182Gb grey"
+    ]
+  },
+  "SAMSUNG A18 6/128 BLUE1": {
+    "parsed_name": [
+      "Samsung A18 6/128Gb blue"
+    ]
+  },
+  "SMASUNG A56 5G 8/256 GRAPHITE": {
+    "parsed_name": [
+      "Samsung A56 8/256Gb grey"
+    ]
+  },
+  "REDMI 15 8/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Redmi 15 8/256Gb black"
+    ]
+  },
+  "REDMI 15 8/256 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi 15 8/256Gb grey"
+    ]
+  },
+  "REDMI 15 8/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi 15 8/256Gb violet"
+    ]
+  },
+  "REMDI NOTE 17 PRO 5G 8/256 ORANGE": {
+    "parsed_name": [
+      "Xiaomi Note 17 Pro 8/256Gb orange"
+    ]
+  },
+  "REMDI PAD 2 4/256 GRAY": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb grey"
+    ]
+  },
+  "REMDI PAD 2 4/256 GREEN": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb green"
+    ]
+  },
+  "REMDI PAD 2 4/256 PURPLE": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Wi-Fi 4/256Gb violet"
+    ]
+  },
+  "REDMI PAD 2 PRO 5G 8/256 SILVER": {
+    "parsed_name": [
+      "Xiaomi Redmi Pad 2 Pro LTE 8/256Gb silver"
+    ]
+  },
+  "HONOR PLAY20C 4/64GB BLACK": {
+    "parsed_name": [
+      "HONOR Play 20c 4/64Gb black"
+    ]
+  },
+  "HONOR PLAY20C 4/64GB GREEN": {
+    "parsed_name": [
+      "HONOR Play 20c 4/64Gb green"
+    ]
+  },
+  "HONOR X7D 8/256 BLACK1": {
+    "parsed_name": [
+      "HONOR X7D 8/256Gb black"
+    ]
+  },
+  "HONOR X8E 6/256 BLACK": {
+    "parsed_name": [
+      "HONOR X8E 6/256Gb black"
+    ]
+  },
+  "HONOR 200 5G 12/256 WHITE1": {
+    "parsed_name": [
+      "HONOR 200 12/256Gb white"
+    ]
+  },
+  "TECNO SPARK GO3 3/64 WHITE": {
+    "parsed_name": [
+      "Tecno Spark GO 3 3/64Gb white"
+    ]
+  },
+  "TECNO CAMON 50 8/256 TUTANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 8/256Gb titanium"
+    ]
+  },
+  "TECNO CAMON 50 12/256 TUTANIUM": {
+    "parsed_name": [
+      "Tecno Camon 50 12/256Gb titanium"
+    ]
+  },
+  "SAMSUNG A18 4/128GB BLACK": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb black"
+    ]
+  },
+  "SAMSUNG A18 4/128GB SILVER": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb silver"
+    ]
+  },
+  "SAMSUNG A18 4/128GB BLUE": {
+    "parsed_name": [
+      "Samsung A18 4/128Gb blue"
+    ]
+  },
+  "XIAOMI 18 PRO MAX 12/256 BLACK": {
+    "parsed_name": [
+      "Xiaomi Mi 18 Pro Max 12/256Gb black"
+    ]
+  },
+  "XIAOMI 18 PRO MAX 12/256 VELVET RED": {
+    "parsed_name": [
+      "Xiaomi Mi 18 Pro Max 12/256Gb red"
+    ]
+  },
+  "HONOR PLAY20C 4/64GB GOLD": {
+    "parsed_name": [
+      "HONOR Play 20c 4/64Gb gold"
+    ]
+  },
+  "HONOR X8E 6/256 ORANGE": {
+    "parsed_name": [
+      "HONOR X8E 6/256Gb orange"
+    ]
+  },
+  "POCO M8 5G 12/512 SILVER": {
+    "parsed_name": [
+      "Poco M8 12/512Gb silver"
+    ]
+  }
 }
